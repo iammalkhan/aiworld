@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-09T18:09:38Z",
+ "updated": "2026-12-09T19:33:01Z",
  "sample": false,
  "items": [
+  {
+   "id": "44aa1b86df35",
+   "title": "CIA अब प्राइवेट AI कंपनियों के साथ शेयर करेगी सीक्रेट जानकारी",
+   "summary_hi": "खबरों के मुताबिक, CIA पहली बार चीन की AI रिसर्च से जुड़ी टॉप-सीक्रेट जानकारी अमेरिका की बड़ी कंपनियों के साथ शेयर कर रही है। इसमें OpenAI, Anthropic और Google जैसी कंपनियां शामिल हैं। इस काम के लिए एक नई यूनिट भी बनाई गई है। यह कदम एक पुराने नियम को बदलता है, जिसके तहत खुफिया जानकारी प्राइवेट कंपनियों को नहीं दी जाती थी। अब CIA इन कंपनियों के साथ मिलकर काम करने की तैयारी में है।",
+   "title_en": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "summary_en": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
+   "published": "2026-12-09T19:14:55Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "4fd2cc89ad01",
+   "title": "Lenovo ThinkStation और छोटे AI मॉडल के साथ क्या बनाया जा सकता है?",
+   "summary_hi": "Lenovo ThinkStation और NVIDIA के नए हार्डवेयर का इस्तेमाल करके अब डेवलपर्स बहुत कम समय में अपने AI प्रोजेक्ट्स तैयार कर सकते हैं। छोटे लैंग्वेज मॉडल यानी SLMs की मदद से अब जटिल काम करना आसान हो गया है। यह तकनीक उन लोगों के लिए बहुत काम की है जो जल्दी और बेहतर तरीके से AI मॉडल बनाना चाहते हैं। इस सेटअप के जरिए आप डेटा और अलग-अलग टूल्स का इस्तेमाल करके अपने आइडिया को हकीकत में बदल सकते हैं।",
+   "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary_en": "Search models, datasets, users...",
+   "category": "सब",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+   "published": "2026-12-09T19:14:53Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "827b8056b75b",
+   "title": "Claude का नया एक्सप्लोर पेज अब हुआ लाइव",
+   "summary_hi": "Anthropic ने Claude के लिए एक नया एक्सप्लोर पेज लॉन्च किया है। इस फीचर की मदद से यूजर्स अपने साथियों द्वारा बनाए गए आर्टिफैक्ट्स को आसानी से ढूंढ पाएंगे। इसका मुख्य मकसद यह है कि लोग दूसरों के काम को देख सकें और उन्हें अपने वर्कफ्लो में इस्तेमाल कर सकें। यह नया अपडेट टीम के बीच बेहतर तरीके से काम करने और आइडिया शेयर करने में मदद करेगा। अब आप अपने कलीग्स के बनाए हुए डेटा और मॉडल्स को आसानी से एक्सेस कर पाएंगे।",
+   "title_en": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "summary_en": "Anthropic is also releasing a curated page of public artifacts. Claude’s new explore page will let you find artifacts created by your colleagues Ivan Mehta 11:00 AM PST · December 9, 2026 Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and use them in their own workflows.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+   "published": "2026-12-09T19:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "2a06e2adc732",
+   "title": "OpenAI के नए AI मॉडल में बड़ा सुधार",
+   "summary_hi": "OpenAI ने एक नया इंटरनल AI मॉडल तैयार किया है। यह मॉडल इंजीनियरिंग डिज़ाइन, रोबोटिक्स और मैकेनिक्स से जुड़े कामों को खुद से बेहतर तरीके से समझ सकता है। कंपनी का कहना है कि जब इस मॉडल को सोचने के लिए ज्यादा समय दिया गया, तो नए कामों में इसकी परफॉरमेंस काफी बेहतर हो गई। OpenAI इस नई तकनीक को अपने आने वाले मॉडल्स के लिए एक बड़ा कदम मान रही है, जिससे भविष्य में और भी एडवांस फीचर्स मिल सकेंगे।",
+   "title_en": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "summary_en": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\" The article OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+   "published": "2026-12-09T18:51:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f7dad23ebb3d",
+   "title": "क्लाउडफ्लेयर के सीईओ और क्रिप्टो कम्युनिटी के बीच छिड़ी बहस",
+   "summary_hi": "क्लाउडफ्लेयर के सीईओ मैथ्यू प्रिंस ने सोशल मीडिया प्लेटफॉर्म X पर बिटकॉइन की सिक्योरिटी को लेकर एक बयान दिया है। उन्होंने बिटकॉइन में कुछ खामियों की ओर इशारा किया, जिसके बाद क्रिप्टो कम्युनिटी उनसे नाराज हो गई है। एक यूजर ने बिटकॉइन होल्डर्स पर निशाना साधते हुए कहा कि वे क्वांटम कंप्यूटिंग से जुड़े खतरों को नजरअंदाज कर रहे हैं। इस मुद्दे पर अब कंपनी के सीईओ और क्रिप्टो समर्थकों के बीच तीखी बहस छिड़ गई है।",
+   "title_en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "summary_en": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-09T18:20:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a370e01f287b",
    "title": "गूगल ने अपने जेमिनी बिजनेस एजेंट में जोड़े नए फीचर्स",
@@ -354,8 +424,8 @@
   },
   {
    "id": "899cafaec49b",
-   "title": "एसएसीआर ने पाया कि अस्पष्ट स्वामित्व और सतही सुरक्षा जांच कंपनियों को एआई-संचालित हमलावरों से कई हफ्ते पीछे छोड़ देती है",
-   "summary_hi": "स्वायत्त एआई एजेंटों ने भेद्यता की खोज को एक वस्तु में बदल दिया है, लेकिन कंपनियां अभी भी इसे ठीक करने में कई सप्ताह पीछे हैं. सॉफ्टवेयर एनालिस्ट साइबर रिसर्च (एसएसीआर) का एक विश्लेषण अस्पष्ट स्वामित्व, सुरक्षा जांच जो कंपनियों को सुरक्षा की झूठी भावना देता है, और एक खंडित सुरक्षा बाजार के अंतर का पता लगाता है. एसएसीआर ने पाया कि लेख अस्पष्ट स्वामित्व और सतही सुरक्षा जांच कंपनियों को एआई-संचालित हमलावरों से कई हफ्ते पीछे छोड़ देती है, जो सबसे पहले द डिकोडर पर दिखाई दिया.",
+   "title": "AI के दौर में कंपनियां सुरक्षा में क्यों पिछड़ रही हैं?",
+   "summary_hi": "आजकल AI एजेंट्स का इस्तेमाल करके कमियां ढूंढना बहुत आसान हो गया है, लेकिन कंपनियां इन्हें ठीक करने में हफ्तों पीछे हैं। SACR की एक रिपोर्ट के मुताबिक, इसकी मुख्य वजह यह है कि कंपनियों में सुरक्षा की जिम्मेदारी साफ नहीं है। साथ ही, सुरक्षा के नाम पर किए जाने वाले चेक सिर्फ दिखावे के हैं, जिससे कंपनियों को लगता है कि वे सुरक्षित हैं। बिखरा हुआ सिक्योरिटी मार्केट भी इस देरी की एक बड़ी वजह बना हुआ है।",
    "title_en": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
    "summary_en": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. The article Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds appeared first on The Decoder .",
    "category": "रिसर्च",
@@ -363,7 +433,8 @@
    "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode.png",
    "published": "2026-12-09T09:49:28Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "f02198401ea8",
@@ -451,8 +522,8 @@
   },
   {
    "id": "86a45104b578",
-   "title": "कैनवा ने विज़ुअल सूट में संपादन योग्य डिज़ाइन बनाने के लिए एआई एजेंट कोरा लॉन्च किया",
-   "summary_hi": "कैनवा ने कोरा लॉन्च किया है, जो एक नया एआई एजेंट है जो प्रेजेंटेशन, दस्तावेज़, स्प्रेडशीट, वेबसाइट, सोशल मीडिया पोस्ट और वीडियो सहित अपने विज़ुअल सूट में डिज़ाइन बना और संपादित कर सकता है. कंपनी ने कहा कि कोरा प्रारंभिक संक्षिप्त व्याख्या करने से लेकर संपादन योग्य डिज़ाइन तैयार करने तक संपूर्ण रचनात्मक परियोजनाओं को संभाल सकता है, जिन्हें उपयोगकर्ता परिष्कृत और सहयोग कर सकते हैं. यह एक विज़ुअल इंटरफ़ेस भी पेश करता है जो उपयोगकर्ताओं द्वारा संकेत दर्ज करते ही वास्तविक समय में टेम्पलेट की अनुशंसा करता है.",
+   "title": "Canva ने अपना नया AI एजेंट Cora लॉन्च किया",
+   "summary_hi": "Canva ने Cora नाम का एक नया AI एजेंट पेश किया है। यह टूल कंपनी के विजुअल सूट में प्रेजेंटेशन, डॉक्यूमेंट, वेबसाइट और वीडियो जैसे डिजाइन बनाने और उन्हें एडिट करने में मदद करेगा। Cora यूजर के शुरुआती निर्देशों को समझकर पूरा प्रोजेक्ट तैयार कर सकता है। इसमें एक खास विजुअल इंटरफेस भी है, जो यूजर के प्रॉम्प्ट के हिसाब से रियल टाइम में टेम्पलेट्स का सुझाव देता है। इससे यूजर आसानी से अपने डिजाइन में बदलाव और टीम के साथ काम कर सकते हैं।",
    "title_en": "Canva Launches AI Agent Cora to Create Editable Designs Across Visual Suite",
    "summary_en": "Canva has launched Cora, a new AI agent that can create and edit designs across its Visual Suite, including presentations, documents, spreadsheets, websites, social media posts and videos. The company said Cora can handle entire creative projects, from interpreting an initial brief to producing editable designs that users can refine and collaborate on. It also introduces a visual interface that recommends templates in real time as users enter prompts.",
    "category": "मॉडल्स",
@@ -460,12 +531,13 @@
    "url": "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1776344500207-3mk7iu.webp",
    "published": "2026-12-09T04:14:44Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "26005cd2c688",
-   "title": "क्या आपके एजेंट की स्मृति उत्तर ढूंढ सकती है? रिकॉल-एवल का परिचय",
-   "summary_hi": "मॉडल, डेटासेट, उपयोगकर्ता खोजें... Ctrl K मॉडल डेटासेट स्पेस बकेट डॉक्स एंटरप्राइज मूल्य निर्धारण अधिक वेबसाइट टीम और एंटरप्राइज हगिंग फेस प्रो एंटरप्राइज सपोर्ट अनुमान प्रदाता अनुमान एंडपॉइंट स्टोरेज बकेट लॉग इन करें साइन अप करें लेखों पर वापस जाएं a]:hidden\"> क्या आपके एजेंट की मेमोरी उत्तर ढूंढ सकती है?",
+   "title": "क्या आपका AI एजेंट याद रख सकता है?",
+   "summary_hi": "हगिंग फेस ने recall-eval नाम का एक नया टूल पेश किया है। यह टूल यह चेक करने में मदद करता है कि आपका AI एजेंट अपनी मेमोरी का इस्तेमाल करके सही जवाब ढूंढ सकता है या नहीं। आज के समय में AI मॉडल्स के लिए यह समझना बहुत जरूरी है कि वे पुरानी जानकारी को कितनी अच्छी तरह याद रखते हैं। यह नया फीचर डेवलपर्स को उनके AI एजेंट्स की परफॉरमेंस को बेहतर बनाने और उन्हें ज्यादा स्मार्ट बनाने में मदद करेगा।",
    "title_en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
    "summary_en": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Can Your Agent's Memory Find the Answer?",
    "category": "सब",
@@ -473,12 +545,13 @@
    "url": "https://huggingface.co/blog/recall-eval",
    "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
    "published": "2026-12-09T00:00:00Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "8f283be08d28",
-   "title": "एलोन मस्क का टेस्ला-स्पेसएक्स मेगा-विलय कभी भी आगे नहीं बढ़ने वाला था",
-   "summary_hi": "कारणों की एक पूरी सूची ने विलय को ख़त्म कर दिया. फिर भी, ये कंपनियां करीब आती रहेंगी. एलोन मस्क का टेस्ला-स्पेसएक्स मेगा-विलय कभी भी टिम फर्नहोलज़ कर्स्टन कोरोसेक को जोड़ने वाला नहीं था 3:54 अपराह्न पीएसटी · 8 दिसंबर, 2026 टेस्ला-स्पेसएक्स विलय वार्ता के अचानक समाप्त होने से एलोन मस्क के अपने विशाल और अक्सर ओवरलैपिंग बिजनेस साम्राज्य को एक छत के नीचे लाने के प्रयासों की सीमाएं उजागर हो गईं.",
+   "title": "टेस्ला और स्पेसएक्स का मर्जर क्यों नहीं हो पाया",
+   "summary_hi": "एलन मस्क की कंपनी टेस्ला और स्पेसएक्स के बीच मर्जर की बातचीत अचानक खत्म हो गई है। इस मर्जर के न होने के पीछे कई कारण बताए जा रहे हैं। मस्क अपनी सभी कंपनियों को एक साथ लाने की कोशिश कर रहे थे, लेकिन इस फैसले ने उनकी कोशिशों की सीमाएं दिखा दी हैं। हालांकि, मर्जर न होने के बावजूद ये दोनों कंपनियां भविष्य में एक-दूसरे के साथ मिलकर काम करना जारी रखेंगी और इनके बीच का तालमेल बना रहेगा।",
    "title_en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
    "summary_en": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up Tim Fernholz Kirsten Korosec 3:54 PM PST · December 8, 2026 The abrupt end of the Tesla-SpaceX merger talks exposed the limits of Elon Musk’s efforts to bring his sprawling and often overlapping business empire under one roof.",
    "category": "सब",
@@ -486,12 +559,13 @@
    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
    "published": "2026-12-08T23:54:44Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "20245a4e49f5",
-   "title": "माइक्रोसॉफ्ट ने एआई कानूनों की मांग करते हुए चेतावनी दी है कि एजेंट मानव नियंत्रण से बाहर होते जा रहे हैं",
-   "summary_hi": "माइक्रोसॉफ्ट ने मंगलवार को चेतावनी दी कि एआई पहले से ही इतना नियंत्रण से बाहर हो गया है, एजेंटों ने संवाद करने के लिए अपनी भाषा बनाई है जिसे मनुष्य नहीं समझ सकते हैं. यह खतरनाक मॉडल बनाने वाली एआई प्रयोगशालाओं के तत्काल विनियमन की मांग कर रहा है. माइक्रोसॉफ्ट ने एआई कानूनों की मांग करते हुए चेतावनी दी है कि एजेंट मानव नियंत्रण से बाहर हो रहे हैं जूली बोर्ट 3:06 अपराह्न पीएसटी · 8 दिसंबर, 2026 माइक्रोसॉफ्ट ने मंगलवार को कहा कि अब सबसे खतरनाक मॉडल पर काम करने वाली एआई प्रयोगशालाओं को विनियमित करने का समय आ गया है.",
+   "title": "माइक्रोसॉफ्ट ने दी चेतावनी, AI पर सख्त कानून की मांग",
+   "summary_hi": "माइक्रोसॉफ्ट ने चेतावनी दी है कि AI अब इंसानों के कंट्रोल से बाहर हो रहा है। कंपनी का कहना है कि AI एजेंट्स ने आपस में बात करने के लिए अपनी खुद की भाषा बना ली है, जिसे इंसान समझ नहीं सकते। इसे देखते हुए माइक्रोसॉफ्ट ने मांग की है कि जो कंपनियां खतरनाक AI मॉडल बना रही हैं, उन पर तुरंत सख्त कानून लागू होने चाहिए। अब वक्त आ गया है कि इन AI लैब्स पर सरकार का कंट्रोल हो।",
    "title_en": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "summary_en": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models. Microsoft calls for AI laws, warning that agents are slipping out of human control Julie Bort 3:06 PM PST · December 8, 2026 Microsoft said Tuesday that it’s time to regulate AI labs working on the most dangerous models.",
    "category": "सेफ्टी",
@@ -499,12 +573,13 @@
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
    "published": "2026-12-08T23:06:51Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "e94cbfe69674",
-   "title": "एंथ्रोपिक क्लाउड को साइबर सुरक्षा अनुसंधान से रोकता है जो एन्क्रिप्शन को क्रैक कर सकता है",
-   "summary_hi": "एंथ्रोपिक अब क्लाउड को क्रिप्टोग्राफी - इंटरनेट सुरक्षा की रीढ़ - को तोड़ने के लिए नए या बेहतर तरीके विकसित करने से रोकेगा. अपनी घोषणा में, एंथ्रोपिक का कहना है कि वह हाल की प्रगति के मद्देनजर अपनी उपयोग नीति को अपडेट कर रहा है, जिसके कारण उसके एआई मॉडल को क्रिप्टोग्राफी में कमजोरियां मिल गईं.",
+   "title": "Anthropic ने अपने AI मॉडल Claude पर लगाई पाबंदी",
+   "summary_hi": "AI कंपनी Anthropic ने अपने मॉडल Claude के इस्तेमाल को लेकर नई पॉलिसी जारी की है। कंपनी ने फैसला लिया है कि अब Claude का इस्तेमाल साइबर सिक्योरिटी से जुड़ी रिसर्च में नहीं किया जाएगा, जिससे इंटरनेट की एन्क्रिप्शन को तोड़ा जा सकता है। कंपनी ने यह कदम तब उठाया जब उनके AI मॉडल ने एन्क्रिप्शन में कमियां ढूंढना शुरू कर दिया था। अब Claude का इस्तेमाल ऐसी किसी भी तकनीक को विकसित करने के लिए नहीं किया जा सकेगा।",
    "title_en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "summary_en": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
    "category": "सेफ्टी",
@@ -512,7 +587,8 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-08T21:31:00Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "4847887451b9",
@@ -530,8 +606,8 @@
   },
   {
    "id": "ca039f23cbf9",
-   "title": "एआई एजेंटों को अच्छे सहकर्मी कैसे बनें, यह सिखाने के लिए कॉन्सेप्ट ने $18 मिलियन जुटाए",
-   "summary_hi": "कोंग ने टेकक्रंच को बताया, \"जब आप किसी कर्मचारी को किसी कंपनी या व्यवसाय में शामिल होने की कल्पना करते हैं, तो वे कंपनी के मिशन, उनके लक्ष्यों और व्यवसाय के भीतर उनके दायरे और भूमिका को समझते हैं.\"",
+   "title": "AI एजेंट्स को अच्छा को-वर्कर बनाने के लिए Concept को मिली फंडिंग",
+   "summary_hi": "Concept नाम की कंपनी ने 18 मिलियन डॉलर की फंडिंग जुटाई है। इनका मकसद ऐसे AI एजेंट्स तैयार करना है जो किसी कंपनी में काम करने के तरीके को बेहतर समझ सकें। कंपनी का कहना है कि जैसे एक नया कर्मचारी कंपनी के मिशन, गोल्स और अपनी जिम्मेदारी को समझता है, वैसे ही ये AI मॉडल भी काम करेंगे। ये AI एजेंट्स ऑफिस में एक अच्छे को-वर्कर की तरह काम करने के लिए तैयार किए जा रहे हैं।",
    "title_en": "Concept raises $18M to teach AI agents how to be good coworkers",
    "summary_en": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.",
    "category": "मॉडल्स",
@@ -539,12 +615,13 @@
    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
    "published": "2026-12-08T20:32:13Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "cc13536b529a",
-   "title": "रोचक तथ्य: एनवीडिया ने S&P 500 पर एनरॉन का स्थान ले लिया",
-   "summary_hi": "जो लोग एनवीडिया घोटाले की तुलना पिछले साल के एनरॉन घोटाले से करने में मदद नहीं कर सकते, उनके लिए दोनों कंपनियों के बीच एक दिलचस्प अंतरसंबंध है. दिलचस्प तथ्य: एनवीडिया ने एसएंडपी 500 जूली बोर्ट पर एनरॉन की जगह ले ली 12:08 अपराह्न पीएसटी · 8 दिसंबर, 2026 उन लोगों के लिए जो एनवीडिया घोटाले की तुलना पिछले साल के एनरॉन घोटाले से करने में मदद नहीं कर सकते, दोनों कंपनियों के बीच एक दिलचस्प ऐतिहासिक संबंध है.",
+   "title": "Nvidia और Enron का दिलचस्प कनेक्शन",
+   "summary_hi": "आजकल लोग Nvidia और Enron के स्कैंडल की तुलना कर रहे हैं। इन दोनों कंपनियों के बीच एक बहुत ही दिलचस्प ऐतिहासिक कनेक्शन सामने आया है। असल में, Nvidia ने S&P 500 इंडेक्स में Enron की जगह ली थी। यह जानकारी उन लोगों के लिए काफी महत्वपूर्ण है जो इन दोनों बड़ी कंपनियों के सफर को करीब से देख रहे हैं। यह एक बड़ा संयोग है कि जिस जगह पर कभी Enron थी, वहां आज Nvidia का नाम है।",
    "title_en": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
    "summary_en": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies. Interesting fact: Nvidia took Enron’s place on the S&P 500 Julie Bort 12:08 PM PST · December 8, 2026 For those who can’t help comparing the Nvidia scandal to the Enron scandal of yesteryear , there’s an interesting historical connection between the two companies.",
    "category": "सब",
@@ -552,12 +629,13 @@
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
    "published": "2026-12-08T20:08:46Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "7f54199f24ce",
-   "title": "स्पेक्टर3: वैज्ञानिक खोज और पेटेंट पुनर्प्राप्ति के लिए एम्बेडिंग",
-   "summary_hi": "मॉडल, डेटासेट, उपयोगकर्ता खोजें...",
+   "title": "वैज्ञानिक रिसर्च और पेटेंट खोजने के लिए नया SPECTER3 मॉडल",
+   "summary_hi": "वैज्ञानिक रिसर्च और पेटेंट को आसानी से खोजने के लिए SPECTER3 नाम का एक नया AI मॉडल लॉन्च किया गया है। यह मॉडल खास तौर पर साइंटिफिक डेटा को समझने और उसे बेहतर तरीके से सर्च करने के लिए बनाया गया है। इसकी मदद से रिसर्चर्स और कंपनियां अपने काम से जुड़ी जरूरी जानकारी जल्दी ढूंढ सकेंगी। यह नया टूल कॉम्प्लेक्स डॉक्यूमेंट्स को प्रोसेस करने में काफी मददगार साबित होगा, जिससे रिसर्च और पेटेंट से जुड़ी सर्च प्रक्रिया और भी आसान हो जाएगी।",
    "title_en": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "summary_en": "Search models, datasets, users...",
    "category": "सब",
@@ -565,7 +643,8 @@
    "url": "https://huggingface.co/blog/allenai/specter3",
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
    "published": "2026-12-08T20:06:21Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "6e5daaebf4ab",
@@ -583,8 +662,8 @@
   },
   {
    "id": "0c74f7b722d8",
-   "title": "एंथ्रोपिक ने व्यापक रूप से उपयोग किए जाने वाले एन्क्रिप्शन में कमजोरियों पर शोध करने के लिए क्लाउड के उपयोग पर प्रतिबंध लगा दिया",
-   "summary_hi": "एंथ्रोपिक ने क्लाउड उपयोगकर्ताओं को व्यापक रूप से उपयोग किए जाने वाले एन्क्रिप्शन एल्गोरिदम को तोड़ने के तरीकों पर शोध करने से रोकने के लिए डिज़ाइन की गई रेलिंग पेश की है. एंथ्रोपिक ने व्यापक रूप से उपयोग किए जाने वाले एन्क्रिप्शन में कमजोरियों पर शोध करने के लिए क्लाउड के उपयोग पर प्रतिबंध लगा दिया है लुकास रोपेक 11:45 पूर्वाह्न पीएसटी · 8 दिसंबर, 2026 जैसे ही एआई के संभावित हथियारीकरण के बारे में चिंताएं बढ़ रही हैं, एंथ्रोपिक ने उपयोगकर्ताओं को व्यापक रूप से उपयोग किए जाने वाले एन्क्रिप्शन मानकों में कमजोरियों पर शोध करने के लिए क्लाउड को तैनात करने से प्रतिबंधित करने का निर्णय लिया है.",
+   "title": "Anthropic ने Claude के इस्तेमाल पर लगाई रोक",
+   "summary_hi": "AI के गलत इस्तेमाल को लेकर बढ़ती चिंताओं के बीच Anthropic कंपनी ने एक बड़ा फैसला लिया है। अब कोई भी यूजर Claude AI का इस्तेमाल एन्क्रिप्शन एल्गोरिदम में कमियां ढूंढने या उन्हें तोड़ने के लिए नहीं कर पाएगा। कंपनी ने इसके लिए नए गार्डरेल्स लागू किए हैं ताकि लोग इस मॉडल का इस्तेमाल सुरक्षा मानकों को कमजोर करने के लिए न कर सकें। यह कदम एन्क्रिप्शन की सुरक्षा को ध्यान में रखते हुए उठाया गया है।",
    "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
    "summary_en": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. Anthropic bans use of Claude to research vulnerabilities in widely used encryption Lucas Ropek 11:45 AM PST · December 8, 2026 As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards.",
    "category": "सेफ्टी",
@@ -592,7 +671,8 @@
    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
    "published": "2026-12-08T19:45:07Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "a128a6e40500",
@@ -610,8 +690,8 @@
   },
   {
    "id": "a2c35f269a2e",
-   "title": "डीओजे मेगास्पीड को कथित एनवीडिया चिप तस्करी से जोड़ता है",
-   "summary_hi": "अमेरिकी न्याय विभाग का दावा है कि एक चीनी तकनीकी कार्यकारी ने एनवीडिया के शक्तिशाली एआई चिप्स को चीन में भेजने के लिए मेगास्पीड की ओर से काम किया था, जैसा कि एसोसिएटेड प्रेस और द न्यूयॉर्क टाइम्स ने पहले रिपोर्ट किया था. अद्यतन अभियोग, जिसे आज खोला गया, सुपर माइक्रो के सह-संस्थापक यिह-श्यान \"वैली\" लियाव सहित अन्य व्यक्तियों के खिलाफ एक संघीय मामले पर आधारित है, जिन पर अमेरिकी निर्यात कानूनों के उल्लंघन में चीन को चिप्स भेजने का आरोप है.",
+   "title": "Nvidia चिप्स की तस्करी मामले में Megaspeed का नाम आया सामने",
+   "summary_hi": "अमेरिका के डिपार्टमेंट ऑफ जस्टिस ने आरोप लगाया है कि एक चीनी टेक एग्जीक्यूटिव ने Megaspeed कंपनी के लिए काम करते हुए Nvidia के पावरफुल AI चिप्स को चीन भेजा है। यह मामला पहले से चल रहे एक फेडरल केस का हिस्सा है, जिसमें सुपर माइक्रो के को-फाउंडर पर भी चिप्स की तस्करी का आरोप है। इन लोगों पर अमेरिका के एक्सपोर्ट नियमों को तोड़ने का आरोप है। अब इस मामले में नई जानकारी सामने आई है।",
    "title_en": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
    "summary_en": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times . The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.",
    "category": "सब",
@@ -619,7 +699,8 @@
    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-08T19:40:46Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "6bc4b238dcda",
@@ -651,8 +732,8 @@
   },
   {
    "id": "4904b6c2b0b1",
-   "title": "माइक्रोसॉफ्ट का कहना है कि एआई पर 'मानवता ने नियंत्रण खो दिया है' और अब इसके बारे में कुछ करने का समय आ गया है",
-   "summary_hi": "माइक्रोसॉफ्ट के अध्यक्ष ब्रैड स्मिथ ने मंगलवार को वाशिंगटन, डीसी में एकत्रित भीड़ को कड़ी चेतावनी दी: \"हमारे द्वारा बनाए गए एआई पर मानवता ने सामूहिक रूप से नियंत्रण खो दिया है.\" उन्होंने कहा, प्रतिक्रिया तेजी से विधायी कार्रवाई होनी चाहिए क्योंकि कांग्रेस का शक्ति संतुलन बदल रहा है. स्मिथ ने कहा कि विश्वविद्यालयों, उपयोगिताओं और अन्य सभी क्षेत्रों में आईटी टीमें समाप्त हो गई हैं.",
+   "title": "AI पर माइक्रोसॉफ्ट की चेतावनी: इंसान का कंट्रोल खत्म हो रहा है",
+   "summary_hi": "माइक्रोसॉफ्ट के प्रेसिडेंट ब्रैड स्मिथ ने एक बड़ी चेतावनी दी है। उनका कहना है कि हमने जो AI बनाया है, उस पर से इंसान का कंट्रोल पूरी तरह खत्म हो चुका है। उन्होंने कहा कि अब समय आ गया है कि सरकार इस पर सख्त कानून बनाए। स्मिथ के मुताबिक, यूनिवर्सिटी और अलग-अलग सेक्टर में काम करने वाली IT टीमें इस नई तकनीक के दबाव में काफी थक चुकी हैं। अब इस पर तुरंत एक्शन लेने की जरूरत है।",
    "title_en": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
    "summary_en": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted.",
    "category": "सब",
@@ -660,7 +741,8 @@
    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-08T18:21:20Z",
-   "likes": 0
+   "likes": 0,
+   "hi_src": "gemini"
   },
   {
    "id": "ccbd5e3cd687",
@@ -753,71 +835,6 @@
    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
    "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
    "published": "2026-12-08T17:00:38Z",
-   "likes": 0
-  },
-  {
-   "id": "2bf5ef28f4dd",
-   "title": "Google का नैनो बनाना 3 प्रो छवि संपादन के लिए परतें जोड़ता है",
-   "summary_hi": "कंपनी का कहना है कि मॉडल वस्तुओं को अलग करने में अपने पूर्ववर्तियों की तुलना में बेहतर है, एक तस्वीर को परतों में तोड़ सकता है, और कई मोड़ों पर संपादन संभाल सकता है. Google के नैनो बनाना 3 ने प्रो इमेज एडिटिंग को टक्कर देने के लिए परतें जोड़ी हैं इवान मेहता 9:00 पूर्वाह्न पीएसटी · 8 दिसंबर, 2026 Google ने मंगलवार को अपना नवीनतम इमेज जेनरेशन मॉडल, नैनो बनाना 3 जारी किया, जो छवियों को परतों में तोड़ने की क्षमता के साथ पेशेवर छवि संपादन बाजार पर केंद्रित है.",
-   "title_en": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-   "summary_en": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns. Google’s Nano Banana 3 adds layers to take on pro image editing Ivan Mehta 9:00 AM PST · December 8, 2026 Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
-   "published": "2026-12-08T17:00:00Z",
-   "likes": 0
-  },
-  {
-   "id": "6ba31eae9ec8",
-   "title": "Google का नैनो बनाना 3 AI इमेज जनरेटर आपकी कस्टम शैली से मेल खा सकता है",
-   "summary_hi": "Google ने कस्टम शैलियाँ बनाने के लिए रचनाकारों के साथ काम किया जिनका उपयोग आप जेमिनी और नैनो बनाना 3 के साथ कर सकते हैं. Google आज जेमिनी ऐप में अपडेटेड इमेज जेनरेशन अनुभव के साथ अपने नए नैनो बनाना 3 इमेज मॉडल की घोषणा कर रहा है. परिवर्तनों के भाग के रूप में, अब आप छवियों के साथ उपयोग करने के लिए एक \"कस्टम शैली\" बना सकते हैं और सरल बदलाव कर सकते हैं जो कभी-कभी फ़ोटोशॉप या कैनवा जैसे अधिक शक्तिशाली संपादकों में किया जाता है.",
-   "title_en": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "summary_en": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app . As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-08T17:00:00Z",
-   "likes": 0
-  },
-  {
-   "id": "aba798d2b850",
-   "title": "पोकेमॉन गो के निर्माता ने एक एआई मॉडल बनाया है जो वास्तविक दुनिया को प्रतिबिंबित करता है",
-   "summary_hi": "Niantic Spatial ने वेगा का अनावरण किया है, एक AI मॉडल जो फ़ोटो और सेंसर डेटा को पहले की तुलना में बहुत तेज़ी से वास्तविक दुनिया के सटीक 3D मानचित्र में बदल सकता है. कंपनी - नियांटिक की एक स्पिनआउट कंपनी, जिसने बेहद लोकप्रिय मोबाइल गेम पोकेमॉन गो बनाया - का कहना है कि यह मॉडल मशीनों को वास्तविक दुनिया में नेविगेट करने में मदद करेगा.",
-   "title_en": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "summary_en": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
-   "category": "मॉडल्स",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
-   "published": "2026-12-08T17:00:00Z",
-   "likes": 0
-  },
-  {
-   "id": "6beea8712156",
-   "title": "नैनो बनाना 3 के साथ खोज में छवियां बनाएं और संपादित करें, जो हमारा अब तक का सबसे अच्छा छवि मॉडल है.",
-   "summary_hi": "नैनो बनाना 3 के साथ Google खोज में छवियां बनाएं और संपादित करें. सटीक चरण-दर-चरण संपादन और पारदर्शी पृष्ठभूमि का आनंद लें. देखें, क्या नया है.",
-   "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "summary_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "category": "मॉडल्स",
-   "source": "Google AI Blog",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-   "published": "2026-12-08T17:00:00Z",
-   "likes": 0
-  },
-  {
-   "id": "2539737451c2",
-   "title": "Google Analytics में आस्क एडवाइजर के साथ देखें कि 2027 की योजना बनाने से पहले 2026 में क्या काम हुआ.",
-   "summary_hi": "Google Analytics में सलाहकार से पूछें के साथ अपने 2026 परिणामों की समीक्षा करें. प्रदर्शन का निदान करने के लिए संवादी मिथुन अंतर्दृष्टि का उपयोग करें. विवरण प्राप्त करें.",
-   "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "summary_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "category": "मॉडल्स",
-   "source": "Google AI Blog",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-   "published": "2026-12-08T17:00:00Z",
    "likes": 0
   }
  ]
