@@ -252,6 +252,9 @@ dialog::backdrop{background:rgba(30,36,51,.45)}
       else if (hs > 17) { hs -= 0.5; h2.style.fontSize = hs + 'px'; }
       else break;
     }
+    // last resort: make the picture shorter so the whole text stays visible
+    var pic = card.querySelector('.pic'), ph = pic ? pic.offsetHeight : 0;
+    while (pic && p.scrollHeight > p.clientHeight + 1 && ph > 70) { ph -= 10; pic.style.height = ph + 'px'; }
   }
   function fitAll() {
     requestAnimationFrame(function () { feed.querySelectorAll('.card').forEach(fitCard); });
