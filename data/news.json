@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-09T22:33:12Z",
+ "updated": "2026-12-09T23:48:09Z",
  "sample": false,
  "items": [
+  {
+   "id": "1f21968723fc",
+   "title": "Nvidia के CEO जेनसन हुआंग से जुड़े विवाद पर कंपनी ने दी चेतावनी",
+   "summary_hi": "Nvidia ने अपने लेट अर्निंग्स फाइलिंग में निवेशकों को एक बड़ी चेतावनी दी है। कंपनी ने बताया है कि जेनसन हुआंग से जुड़े विवाद के कारण उन्हें भविष्य में फाइनेंशियल नुकसान हो सकता है। फाइलिंग में सरकारी जांच और व्हाइट हाउस की भूमिका के बारे में नई जानकारी दी गई है, जिसने हुआंग को फिर से CEO के पद पर बहाल किया था। कंपनी अब इस मामले के असर को लेकर काफी सतर्क है और निवेशकों को इसकी जानकारी दे रही है।",
+   "title_en": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "summary_en": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+   "category": "कंपनियां",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
+   "published": "2026-12-09T22:45:59Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "ede7fc8631d5",
+   "title": "Google AI Ultra प्लान का इस्तेमाल अब कोडिंग एजेंट्स के साथ करें",
+   "summary_hi": "अगर आपके पास Google का AI Ultra प्लान है, तो अब आप इसे कई कोडिंग एजेंट्स के साथ इस्तेमाल कर सकते हैं। कंपनी ने Gemini 4 मॉडल के साथ इन एजेंट्स को जोड़ दिया है। आप Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode और Pi जैसे प्लेटफॉर्म्स पर अपने प्लान का फायदा उठा पाएंगे। यह अपडेट डेवलपर्स के लिए काम को आसान बनाने के लिए लाया गया है। आप इन सभी टूल्स में अपने मौजूदा डेटा और एक्सेस का इस्तेमाल कर सकते हैं।",
+   "title_en": "Try your Google AI Ultra plan in eligible coding agents",
+   "summary_en": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "category": "मॉडल्स",
+   "source": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+   "published": "2026-12-09T22:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a0d5e8bba767",
    "title": "X के पूर्व प्रोडक्ट चीफ ने शुरू किया नया स्टार्टअप Foil",
@@ -811,34 +839,6 @@
    "url": "https://huggingface.co/blog/allenai/specter3",
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
    "published": "2026-12-08T20:06:21Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6e5daaebf4ab",
-   "title": "अमेज़न ने टेक्सास में फिर शुरू की डिलीवरी रोबोट्स की टेस्टिंग",
-   "summary_hi": "अमेज़न ने करीब चार साल बाद अपने डिलीवरी रोबोट्स की टेस्टिंग फिर से शुरू कर दी है। कंपनी ने टेक्सास के ऑस्टिन में इन चार पहियों वाले रोबोट्स को उतारा है, जो सीढ़ियां चढ़ने में भी सक्षम हैं। अमेज़न का मानना है कि ये रोबोट्स डिलीवरी करने वाले इंसानों के साथ मिलकर काम करेंगे। इससे कंपनी एक साथ ज्यादा पैकेट्स की डिलीवरी कर पाएगी। फिलहाल कंपनी इन रोबोट्स के जरिए ग्राहकों तक सामान पहुंचाने की नई तकनीक पर काम कर रही है।",
-   "title_en": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-   "summary_en": "Amazon has returned to testing delivery robots for dropping off packages at customers’ homes nearly four years after abandoning its first attempt. The latest delivery robots are four-legged robots on wheels, with some stair-climbing capability, that have already made an appearance in Austin, Texas. The company envisions such robots working in tandem with human delivery workers to potentially perform more drop-offs simultaneously.",
-   "category": "सब",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
-   "published": "2026-12-08T19:53:50Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0c74f7b722d8",
-   "title": "Anthropic ने Claude के इस्तेमाल पर लगाई रोक",
-   "summary_hi": "AI के गलत इस्तेमाल को लेकर बढ़ती चिंताओं के बीच Anthropic कंपनी ने एक बड़ा फैसला लिया है। अब कोई भी यूजर Claude AI का इस्तेमाल एन्क्रिप्शन एल्गोरिदम में कमियां ढूंढने या उन्हें तोड़ने के लिए नहीं कर पाएगा। कंपनी ने इसके लिए नए गार्डरेल्स लागू किए हैं ताकि लोग इस मॉडल का इस्तेमाल सुरक्षा मानकों को कमजोर करने के लिए न कर सकें। यह कदम एन्क्रिप्शन की सुरक्षा को ध्यान में रखते हुए उठाया गया है।",
-   "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "summary_en": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. Anthropic bans use of Claude to research vulnerabilities in widely used encryption Lucas Ropek 11:45 AM PST · December 8, 2026 As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards.",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-   "published": "2026-12-08T19:45:07Z",
    "likes": 0,
    "hi_src": "gemini"
   }
