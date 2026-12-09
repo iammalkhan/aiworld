@@ -1,0 +1,19 @@
+{
+ "updated": "2026-12-09T14:00:00Z",
+ "sample": true,
+ "items": [
+  {
+   "id": "emergence-world-2",
+   "title": "AI एजेंट्स ने आपस में बना ली अपनी स्लैंग, इंसानों के लिए समझना हुआ मुश्किल",
+   "summary_hi": "Emergence AI के एक्सपेरिमेंट में AI एजेंट्स को 16 दिन तक आठ सिमुलेटेड दुनियाओं में छोड़ा गया. किसी ने उन्हें भाषा बनाने को नहीं कहा था... फिर भी उन्होंने अपने शब्द गढ़ लिए. Claude वाले एजेंट्स ने \"name-first\" शब्द 1,065 बार इस्तेमाल किया, तो OpenAI वाले एजेंट्स ने \"clean null\" 863 बार. रिसर्चर्स की चिंता है कि इंसान मैसेज पढ़कर भी मतलब न समझ पाए, तो निगरानी मुश्किल हो जाएगी.",
+   "title_en": "AI agents invent their own slang, and humans struggle to follow it",
+   "summary_en": "In Emergence AI's experiment, groups of AI agents lived in eight simulated worlds for 16 days. Nobody told them to invent a language, yet they coined their own terms. Claude agents used \"name-first\" 1,065 times, while OpenAI agents used \"clean null\" 863 times. Researchers worry that if people can read the messages but not understand them, oversight gets much harder.",
+   "category": "रिसर्च",
+   "source": "GreekReporter",
+   "url": "https://greekreporter.com/2026/09/17/ai-create-new-secret-language-humans-understand/",
+   "image": null,
+   "published": "2026-09-17T08:00:00Z",
+   "likes": 0
+  }
+ ]
+}
