@@ -333,6 +333,7 @@ def main():
             t_hi, s_hi = gemini_hindi(e["title"], summary_en)
             if t_hi and s_hi:
                 item["title"], item["summary_hi"] = t_hi, s_hi
+                item["hi_src"] = "gemini"
             time.sleep(4)  # stay under free-tier rate limits
         if not item["summary_hi"]:
             t_hi = free_hindi(e["title"]); s_hi = free_hindi(summary_en)
@@ -344,11 +345,22 @@ def main():
 
     # back-fill Hindi for older items that still lack it (a few per run)
     fixed = 0
+    limit = 12 if GEMINI_KEY else 20
     for it in items.values():
-        if fixed >= 20:
+        if fixed >= limit:
             break
-        if not it.get("summary_hi") and it.get("summary_en"):
-            s_hi = free_hindi(it["summary_en"]); t_hi = free_hindi(it.get("title_en") or it["title"])
+        if not it.get("summary_en"):
+            continue
+        src_en = it.get("title_en") or it["title"]
+        if GEMINI_KEY and it.get("hi_src") != "gemini":
+            t_hi, s_hi = gemini_hindi(src_en, it["summary_en"])
+            time.sleep(4)
+            if t_hi and s_hi:
+                it["title"], it["summary_hi"], it["hi_src"] = t_hi, s_hi, "gemini"
+                fixed += 1
+                continue
+        if not it.get("summary_hi"):
+            s_hi = free_hindi(it["summary_en"]); t_hi = free_hindi(src_en)
             if s_hi and t_hi:
                 it["summary_hi"], it["title"] = s_hi, t_hi
                 fixed += 1
