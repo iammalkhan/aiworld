@@ -1,0 +1,10 @@
+[
+  {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "ai_only": true},
+  {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "ai_only": true},
+  {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "ai_only": true},
+  {"name": "VentureBeat", "url": "https://venturebeat.com/category/ai/feed/", "ai_only": true},
+  {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "ai_only": true},
+  {"name": "OpenAI", "url": "https://openai.com/news/rss.xml", "ai_only": true},
+  {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "ai_only": true},
+  {"name": "Analytics India Magazine", "url": "https://analyticsindiamag.com/feed/", "ai_only": false}
+]
