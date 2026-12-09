@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4F5BD5">
+<title>AIworld - AI की खबरें</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#4F5BD5; --teal:#0B7F70; --ink:#1E2433; --ink2:#2B3245; --muted:#5A6275;
+  --line:#DDE3F0; --line2:#D5DBEA; --tint:#E4E8FF; --tint-ink:#3943B0; --heart:#E0527A;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  font-family:'Noto Sans Devanagari',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#EEF1FF 0%,#F4F7FB 45%,#E9F6F3 100%);
+  display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 6px;padding-top:max(14px,env(safe-area-inset-top))}
+.logo{display:flex;align-items:center;gap:8px;margin:0;font-size:24px;font-weight:700;letter-spacing:-.3px}
+.logo .a{color:var(--indigo)} .logo .w{color:var(--teal)}
+.langbtn{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);border-radius:22px;background:transparent;color:var(--ink);font-size:15px;font-weight:600}
+
+.chips{display:flex;gap:8px;padding:4px 16px 10px;overflow-x:auto;flex-shrink:0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;white-space:nowrap;min-height:44px;padding:0 16px;border-radius:22px;background:#fff;color:var(--ink);border:1.5px solid var(--line2);font-size:15px;font-weight:600}
+.chip[aria-pressed="true"]{background:var(--tint);color:var(--tint-ink);border-color:var(--indigo)}
+
+main{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;padding:0 14px}
+.card{
+  height:100%;scroll-snap-align:start;scroll-snap-stop:always;margin-bottom:12px;
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 18px 18px;
+  display:flex;flex-direction:column;gap:12px;overflow:hidden;
+}
+.pic{width:100%;height:clamp(96px,16dvh,150px);border-radius:12px;background:var(--tint);flex-shrink:0;object-fit:cover;display:block}
+.pic.ph{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--tint-ink);font-size:13px;font-weight:600}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.tag{background:var(--tint);color:var(--tint-ink);font-weight:600;padding:4px 10px;border-radius:12px;white-space:nowrap}
+.card h2{margin:0;font-size:21px;line-height:1.4;font-weight:700}
+.card p{margin:0;font-size:16px;line-height:1.65;color:var(--ink2);overflow-y:auto;flex:1;min-height:0}
+.note{font-size:12px;color:var(--muted)}
+.actions{display:flex;gap:8px;align-items:stretch;flex-shrink:0}
+.ibtn{display:flex;align-items:center;justify-content:center;gap:6px;min-width:68px;min-height:52px;padding:0 10px;border:1.5px solid var(--line2);border-radius:14px;background:#fff;color:var(--ink);font-size:15px;font-weight:600}
+.ibtn[aria-pressed="true"]{border-color:var(--heart);color:#B3254F}
+.read{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;border-radius:14px;color:#fff;font-size:15px;font-weight:600;background:linear-gradient(90deg,var(--indigo),var(--teal))}
+.empty{padding:40px 24px;text-align:center;color:var(--muted);line-height:1.7}
+.status{text-align:center;font-size:12px;color:var(--muted);padding:4px 0 max(8px,env(safe-area-inset-bottom))}
+
+dialog{border:none;border-radius:20px 20px 0 0;padding:0;width:100%;max-width:520px;margin:auto auto 0;background:#fff;color:var(--ink);max-height:80dvh}
+dialog::backdrop{background:rgba(30,36,51,.45)}
+.sheet{padding:18px 18px max(18px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px}
+.sheet h3{margin:0;font-size:20px}
+.sheet .x{align-self:flex-end;min-height:44px;min-width:44px;border:none;background:transparent;font-size:15px;font-weight:600;color:var(--muted)}
+.opt{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 16px;border:1.5px solid var(--line2);border-radius:14px;background:#fff;color:var(--ink);font-size:17px;font-weight:600;width:100%;text-align:left}
+.opt[aria-pressed="true"]{border-color:var(--indigo);background:var(--tint)}
+.opt[disabled]{color:var(--muted);background:#EEF0F8;cursor:default}
+.opt small{font-size:12px;font-weight:600;color:var(--muted)}
+.clist{display:flex;flex-direction:column;gap:8px;overflow-y:auto;max-height:36dvh}
+.cm{background:#F4F7FB;border-radius:12px;padding:10px 14px;font-size:15px;line-height:1.6}
+.cm time{display:block;font-size:12px;color:var(--muted)}
+.cform{display:flex;gap:8px}
+.cform input{flex:1;min-height:48px;border:1.5px solid var(--line2);border-radius:24px;padding:0 18px;font-family:inherit;font-size:16px;color:var(--ink)}
+.cform button{width:48px;height:48px;border:none;border-radius:24px;background:linear-gradient(90deg,var(--indigo),var(--teal));display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="logo">
+    <svg width="34" height="34" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <path d="M16 7V4" stroke="#0B7F70" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="16" cy="3.4" r="2" fill="#0B7F70"/>
+      <rect x="2" y="13" width="3.4" height="7" rx="1.7" fill="#0B7F70"/>
+      <rect x="26.6" y="13" width="3.4" height="7" rx="1.7" fill="#0B7F70"/>
+      <rect x="5" y="8" width="22" height="18" rx="7" fill="#4F5BD5"/>
+      <rect x="8" y="11.5" width="16" height="10" rx="5" fill="#EEF1FF"/>
+      <circle cx="13" cy="16.2" r="1.9" fill="#0B7F70"/>
+      <circle cx="19" cy="16.2" r="1.9" fill="#0B7F70"/>
+      <path d="M14 19.4q2 1.4 4 0" stroke="#4F5BD5" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+    <span><span class="a">AI</span><span class="w">world</span></span>
+  </h1>
+  <button class="langbtn" id="langBtn" aria-haspopup="dialog" aria-label="भाषा बदलें">
+    <span id="langLabel">हिंदी</span>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </button>
+</header>
+
+<nav class="chips" id="chips" aria-label="कैटेगरी"></nav>
+<main id="feed" aria-live="polite"></main>
+<div class="status" id="status"></div>
+
+<dialog id="langDlg" aria-label="भाषा चुनें">
+  <div class="sheet">
+    <button class="x" data-close>बंद करें</button>
+    <h3>खबरें किस भाषा में पढ़ें?</h3>
+    <button class="opt" data-lang="hi" aria-pressed="true">हिंदी <small>Hindi</small></button>
+    <button class="opt" data-lang="en" aria-pressed="false">English <small>English</small></button>
+    <button class="opt" disabled>मराठी <small>जल्द आ रही है</small></button>
+    <button class="opt" disabled>বাংলা <small>जल्द आ रही है</small></button>
+  </div>
+</dialog>
+
+<dialog id="cmDlg" aria-label="टिप्पणियाँ">
+  <div class="sheet">
+    <button class="x" data-close>बंद करें</button>
+    <h3>टिप्पणियाँ</h3>
+    <div class="clist" id="cmList"></div>
+    <form class="cform" id="cmForm">
+      <label for="cmInput" style="position:absolute;width:1px;height:1px;overflow:hidden">अपनी टिप्पणी लिखें</label>
+      <input id="cmInput" type="text" maxlength="280" placeholder="अपनी टिप्पणी लिखिए..." autocomplete="off">
+      <button type="submit" aria-label="टिप्पणी भेजें">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7z"/></svg>
+      </button>
+    </form>
+    <span class="note">अभी टिप्पणियाँ सिर्फ़ आपके फोन में सेव होती हैं. सबको दिखाने वाला वर्ज़न अगले चरण में जुड़ेगा.</span>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var CATS = ['सब', 'मॉडल्स', 'रिसर्च', 'कंपनियां', 'सेफ्टी', 'भारत'];
+  var LS = {
+    get: function (k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v === null ? d : v; } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  var state = { items: [], cat: 'सब', lang: LS.get('aiw_lang', 'hi'), likes: LS.get('aiw_likes', {}), openId: null, sample: false };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var feed = $('feed'), chipsEl = $('chips'), statusEl = $('status');
+
+  var ROBOT = '<svg width="40" height="40" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 7V4" stroke="#0B7F70" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="3.4" r="2" fill="#0B7F70"/><rect x="2" y="13" width="3.4" height="7" rx="1.7" fill="#0B7F70"/><rect x="26.6" y="13" width="3.4" height="7" rx="1.7" fill="#0B7F70"/><rect x="5" y="8" width="22" height="18" rx="7" fill="#4F5BD5"/><rect x="8" y="11.5" width="16" height="10" rx="5" fill="#EEF1FF"/><circle cx="13" cy="16.2" r="1.9" fill="#0B7F70"/><circle cx="19" cy="16.2" r="1.9" fill="#0B7F70"/><path d="M14 19.4q2 1.4 4 0" stroke="#4F5BD5" stroke-width="1.3" stroke-linecap="round"/></svg>';
+
+  function el(tag, attrs, children) {
+    var n = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === 'text') n.textContent = attrs[k];
+      else if (k === 'html') n.innerHTML = attrs[k];
+      else n.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { n.appendChild(c); });
+    return n;
+  }
+
+  function fmtDate(iso) {
+    try { return new Date(iso).toLocaleDateString(state.lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'long' }); }
+    catch (e) { return ''; }
+  }
+
+  function fmtTime(v) {
+    try {
+      return new Date(v).toLocaleString(state.lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+    } catch (e) { return ''; }
+  }
+
+  function pick(item) {
+    var hi = state.lang === 'hi' && item.summary_hi;
+    return {
+      title: hi ? item.title : (item.title_en || item.title),
+      summary: hi ? item.summary_hi : (item.summary_en || item.summary_hi || ''),
+      fallback: state.lang === 'hi' && !item.summary_hi
+    };
+  }
+
+  function renderChips() {
+    chipsEl.textContent = '';
+    CATS.forEach(function (c) {
+      var b = el('button', { 'class': 'chip', type: 'button', text: c, 'aria-pressed': String(state.cat === c) });
+      b.addEventListener('click', function () { state.cat = c; renderChips(); renderFeed(); feed.scrollTo(0, 0); });
+      chipsEl.appendChild(b);
+    });
+  }
+
+  function placeholder(cat) {
+    return el('div', { 'class': 'pic ph', html: ROBOT + '<span></span>' }, []);
+  }
+
+  function renderFeed() {
+    feed.textContent = '';
+    var list = state.items.filter(function (i) { return state.cat === 'सब' || i.category === state.cat; });
+    if (!list.length) {
+      feed.appendChild(el('div', { 'class': 'empty', text: state.items.length ? 'इस कैटेगरी में अभी कोई खबर नहीं है.' : 'खबरें लोड नहीं हो पाईं. इंटरनेट चेक करके दोबारा खोलिए.' }));
+      return;
+    }
+    list.forEach(function (item) {
+      var p = pick(item);
+      var card = el('article', { 'class': 'card' });
+
+      if (item.image) {
+        var img = el('img', { 'class': 'pic', alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', src: item.image });
+        img.addEventListener('error', function () { img.replaceWith(placeholder(item.category)); });
+        card.appendChild(img);
+      } else {
+        card.appendChild(placeholder(item.category));
+      }
+
+      card.appendChild(el('div', { 'class': 'meta' }, [
+        el('span', { 'class': 'tag', text: item.category || 'AI' }),
+        el('span', { text: item.source + ' · ' + fmtDate(item.published) })
+      ]));
+      card.appendChild(el('h2', { text: p.title }));
+      var body = el('p', { text: p.summary });
+      card.appendChild(body);
+      if (p.fallback) card.appendChild(el('span', { 'class': 'note', text: 'इस खबर का हिंदी सार अभी उपलब्ध नहीं, अंग्रेजी सार दिख रहा है.' }));
+
+      var liked = !!state.likes[item.id];
+      var likeBtn = el('button', { 'class': 'ibtn', type: 'button', 'aria-pressed': String(liked), 'aria-label': liked ? 'पसंद हटाएँ' : 'पसंद करें' });
+      function paintLike() {
+        var on = !!state.likes[item.id];
+        likeBtn.setAttribute('aria-pressed', String(on));
+        likeBtn.setAttribute('aria-label', on ? 'पसंद हटाएँ' : 'पसंद करें');
+        likeBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (on ? '#E0527A' : 'none') + '" stroke="' + (on ? '#E0527A' : '#1E2433') + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.7 8 3.6 5 6.8 5c2 0 3.4 1.1 5.2 3 1.8-1.9 3.2-3 5.2-3 3.2 0 5.1 3 4 6.2-1.7 4.7-9.2 9.3-9.2 9.3z"/></svg><span>' + ((item.likes || 0) + (on ? 1 : 0)) + '</span>';
+      }
+      paintLike();
+      likeBtn.addEventListener('click', function () {
+        if (state.likes[item.id]) delete state.likes[item.id]; else state.likes[item.id] = 1;
+        LS.set('aiw_likes', state.likes); paintLike();
+      });
+
+      var cmBtn = el('button', { 'class': 'ibtn', type: 'button', 'aria-label': 'टिप्पणियाँ देखें' });
+      var cmCount = (LS.get('aiw_cm_' + item.id, [])).length;
+      cmBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E2433" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>' + cmCount + '</span>';
+      cmBtn.addEventListener('click', function () { openComments(item); });
+
+      var read = el('a', { 'class': 'read', href: item.url, target: '_blank', rel: 'noopener noreferrer' }, []);
+      read.innerHTML = '<span>पूरी खबर पढ़ें</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+
+      card.appendChild(el('div', { 'class': 'actions' }, [likeBtn, cmBtn, read]));
+      feed.appendChild(card);
+    });
+  }
+
+  // comments (stored on this phone only for now)
+  var cmDlg = $('cmDlg'), cmList = $('cmList'), cmForm = $('cmForm'), cmInput = $('cmInput');
+  function paintComments() {
+    var arr = LS.get('aiw_cm_' + state.openId, []);
+    cmList.textContent = '';
+    if (!arr.length) cmList.appendChild(el('div', { 'class': 'note', text: 'अभी कोई टिप्पणी नहीं. पहली टिप्पणी आप लिखिए.' }));
+    arr.forEach(function (c) {
+      cmList.appendChild(el('div', { 'class': 'cm' }, [el('span', { text: c.t }), el('time', { text: fmtTime(c.at) })]));
+    });
+  }
+  function openComments(item) { state.openId = item.id; paintComments(); cmDlg.showModal(); }
+  cmForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var t = cmInput.value.trim(); if (!t) return;
+    var arr = LS.get('aiw_cm_' + state.openId, []);
+    arr.push({ t: t, at: Date.now() }); LS.set('aiw_cm_' + state.openId, arr);
+    cmInput.value = ''; paintComments(); renderFeed();
+  });
+
+  // language sheet
+  var langDlg = $('langDlg');
+  function paintLang() {
+    $('langLabel').textContent = state.lang === 'hi' ? 'हिंदी' : 'English';
+    document.documentElement.lang = state.lang;
+    langDlg.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === state.lang)); });
+  }
+  $('langBtn').addEventListener('click', function () { langDlg.showModal(); });
+  langDlg.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { state.lang = b.dataset.lang; LS.set('aiw_lang', state.lang); paintLang(); renderFeed(); langDlg.close(); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', function () { b.closest('dialog').close(); }); });
+  [langDlg, cmDlg].forEach(function (d) { d.addEventListener('click', function (e) { if (e.target === d) d.close(); }); });
+
+  // load news
+  function load() {
+    fetch('data/news.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (data) {
+      state.items = (data.items || []).slice().sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+      state.sample = !!data.sample;
+      statusEl.textContent = (state.sample ? 'नमूना खबरें · ' : '') + 'अपडेट: ' + fmtTime(data.updated);
+      renderFeed();
+    }).catch(function () { renderFeed(); });
+  }
+
+  paintLang(); renderChips(); load();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+})();
+</script>
+</body>
+</html>
