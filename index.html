@@ -42,12 +42,12 @@ main{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll
   background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 18px 18px;
   display:flex;flex-direction:column;gap:12px;overflow:hidden;
 }
-.pic{width:100%;height:clamp(96px,16dvh,150px);border-radius:12px;background:var(--tint);flex-shrink:0;object-fit:cover;display:block}
+.pic{width:100%;height:clamp(110px,26dvh,230px);border-radius:12px;background:var(--tint);flex-shrink:0;object-fit:cover;display:block}
 .pic.ph{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--tint-ink);font-size:13px;font-weight:600}
 .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
 .tag{background:var(--tint);color:var(--tint-ink);font-weight:600;padding:4px 10px;border-radius:12px;white-space:nowrap}
 .card h2{margin:0;font-size:21px;line-height:1.4;font-weight:700}
-.card p{margin:0;font-size:16px;line-height:1.65;color:var(--ink2);overflow-y:auto;flex:1;min-height:0}
+.card p{margin:0;font-size:16px;line-height:1.65;color:var(--ink2);overflow:hidden;flex:1;min-height:0}
 .note{font-size:12px;color:var(--muted)}
 .actions{display:flex;gap:8px;align-items:stretch;flex-shrink:0}
 .ibtn{display:flex;align-items:center;justify-content:center;gap:6px;min-width:68px;min-height:52px;padding:0 10px;border:1.5px solid var(--line2);border-radius:14px;background:#fff;color:var(--ink);font-size:15px;font-weight:600}
@@ -238,7 +238,26 @@ dialog::backdrop{background:rgba(30,36,51,.45)}
       card.appendChild(el('div', { 'class': 'actions' }, [likeBtn, cmBtn, read]));
       feed.appendChild(card);
     });
+    fitAll();
   }
+
+  // Inshorts style: the card never scrolls. Shrink the text until it fits.
+  function fitCard(card) {
+    var p = card.querySelector('p'), h2 = card.querySelector('h2');
+    if (!p) return;
+    var hs = 21, ps = 16.5, guard = 0;
+    h2.style.fontSize = hs + 'px'; p.style.fontSize = ps + 'px';
+    while (p.scrollHeight > p.clientHeight + 1 && guard++ < 30) {
+      if (ps > 12.5) { ps -= 0.5; p.style.fontSize = ps + 'px'; }
+      else if (hs > 17) { hs -= 0.5; h2.style.fontSize = hs + 'px'; }
+      else break;
+    }
+  }
+  function fitAll() {
+    requestAnimationFrame(function () { feed.querySelectorAll('.card').forEach(fitCard); });
+  }
+  window.addEventListener('resize', fitAll);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
 
   // comments (stored on this phone only for now)
   var cmDlg = $('cmDlg'), cmList = $('cmList'), cmForm = $('cmForm'), cmInput = $('cmInput');
