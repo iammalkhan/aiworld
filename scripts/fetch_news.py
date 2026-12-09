@@ -14,7 +14,7 @@ Environment variables (all optional):
   MAX_NEW_PER_RUN how many new stories to process  (default 25)
   FETCH_PAGES     1 = open article pages for og:image / more text (default 1)
   GEMINI_API_KEY  enables Hindi summaries
-  GEMINI_MODEL    model name for Gemini            (default gemini-2.0-flash)
+  GEMINI_MODEL    model name for Gemini            (default gemini-3.1-flash-lite)
 """
 import hashlib
 import html
@@ -37,7 +37,7 @@ MAX_ITEMS = int(os.environ.get("MAX_ITEMS", "60"))
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "25"))
 FETCH_PAGES = os.environ.get("FETCH_PAGES", "1") == "1"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-2.0-flash"
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.1-flash-lite"
 UA = "Mozilla/5.0 (compatible; AIworldBot/1.0; +https://github.com)"
 
 NS = {
@@ -217,7 +217,13 @@ def lead_summary(text, lo=60, hi=80):
     return summ
 
 
+GEMINI_FAILS = 0
+
+
 def gemini_hindi(title, summary_en):
+    global GEMINI_FAILS
+    if GEMINI_FAILS >= 3:
+        return "", ""
     """Optional: Hindi title + 70-80 word summary using a free-tier Gemini key."""
     prompt = (
         "Rewrite this AI news item in everyday spoken Hindi (Devanagari) for a news app. "
@@ -240,6 +246,7 @@ def gemini_hindi(title, summary_en):
         data = json.loads(txt)
         return data.get("title", "").strip(), data.get("summary", "").strip()
     except Exception as e:
+        GEMINI_FAILS += 1
         log("  gemini failed:", e)
         return "", ""
 
