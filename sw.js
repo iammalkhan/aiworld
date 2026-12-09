@@ -1,4 +1,4 @@
-const CACHE = 'aiworld-v1';
+const CACHE = 'aiworld-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -28,6 +28,12 @@ self.addEventListener('fetch', (e) => {
     );
     return;
   }
-  // app shell: cache first
-  e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
+  // app shell: network first (so updates arrive), cache when offline
+  e.respondWith(
+    fetch(req).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy));
+      return res;
+    }).catch(() => caches.match(req))
+  );
 });
