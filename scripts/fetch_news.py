@@ -24,6 +24,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -243,6 +244,30 @@ def gemini_hindi(title, summary_en):
         return "", ""
 
 
+def free_hindi(text):
+    """No-key fallback: free Google Translate web endpoint (unofficial, may be rate limited)."""
+    text = (text or "").strip()
+    if not text:
+        return ""
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    out = []
+    for part in parts:
+        if not part:
+            continue
+        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q="
+               + urllib.parse.quote(part))
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                data = json.load(r)
+            out.append("".join(seg[0] for seg in data[0] if seg and seg[0]))
+        except Exception as e:
+            log("  translate failed:", e)
+            return ""
+        time.sleep(0.4)
+    return " ".join(out).replace("।", ".").strip()
+
+
 def main():
     feeds = json.load(open(FEEDS_FILE, encoding="utf-8"))
     old = {}
@@ -309,9 +334,25 @@ def main():
             if t_hi and s_hi:
                 item["title"], item["summary_hi"] = t_hi, s_hi
             time.sleep(4)  # stay under free-tier rate limits
+        if not item["summary_hi"]:
+            t_hi = free_hindi(e["title"]); s_hi = free_hindi(summary_en)
+            if t_hi and s_hi:
+                item["title"], item["summary_hi"] = t_hi, s_hi
         items[iid] = item
         new_count += 1
         log("  +", e["title"][:70])
+
+    # back-fill Hindi for older items that still lack it (a few per run)
+    fixed = 0
+    for it in items.values():
+        if fixed >= 20:
+            break
+        if not it.get("summary_hi") and it.get("summary_en"):
+            s_hi = free_hindi(it["summary_en"]); t_hi = free_hindi(it.get("title_en") or it["title"])
+            if s_hi and t_hi:
+                it["summary_hi"], it["title"] = s_hi, t_hi
+                fixed += 1
+    log(f"hindi back-filled: {fixed}")
 
     merged = sorted(items.values(), key=lambda x: x["published"], reverse=True)[:MAX_ITEMS]
     out = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sample": False, "items": merged}
