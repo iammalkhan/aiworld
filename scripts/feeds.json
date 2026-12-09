@@ -1,10 +1,72 @@
 [
-  {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "ai_only": true},
-  {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "ai_only": true},
-  {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "ai_only": true},
-  {"name": "VentureBeat", "url": "https://venturebeat.com/category/ai/feed/", "ai_only": true},
-  {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "ai_only": true},
-  {"name": "OpenAI", "url": "https://openai.com/news/rss.xml", "ai_only": true},
-  {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "ai_only": true},
-  {"name": "Analytics India Magazine", "url": "https://analyticsindiamag.com/feed/", "ai_only": false}
+  {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "ai_only": true
+  },
+  {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "ai_only": true
+  },
+  {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "ai_only": true
+  },
+  {
+    "name": "VentureBeat",
+    "url": "https://venturebeat.com/category/ai/feed/",
+    "ai_only": true
+  },
+  {
+    "name": "Google AI Blog",
+    "url": "https://blog.google/technology/ai/rss/",
+    "ai_only": true
+  },
+  {
+    "name": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "ai_only": true
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "ai_only": true
+  },
+  {
+    "name": "Analytics India Magazine",
+    "url": "https://analyticsindiamag.com/feed/",
+    "ai_only": false
+  },
+  {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/feed/",
+    "ai_only": true
+  },
+  {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/ai/feed/",
+    "ai_only": true
+  },
+  {
+    "name": "WIRED",
+    "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+    "ai_only": true
+  },
+  {
+    "name": "MarkTechPost",
+    "url": "https://www.marktechpost.com/feed/",
+    "ai_only": true
+  },
+  {
+    "name": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/blog/category/deep-learning/feed/",
+    "ai_only": true
+  },
+  {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "ai_only": true
+  }
 ]
