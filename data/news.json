@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-10T15:51:45Z",
+ "updated": "2026-12-10T17:38:36Z",
  "sample": false,
  "items": [
+  {
+   "id": "6f49eb95de11",
+   "title": "गूगल प्लेग्राउंड अब और भी देशों और भाषाओं में उपलब्ध है",
+   "summary_hi": "गूगल प्लेग्राउंड का अब दुनिया भर में विस्तार हो रहा है. गूगल प्लेग्राउंड 30 से भी ज्यादा नए देशों और 40 से भी ज्यादा भाषाओं में उपलब्ध हो रहा है. इसकी मदद से यूजर बिना कोई कोड लिखे खुद के ब्राउज़र गेम्स बना सकते हैं. इसके साथ ही आप अपने बनाए गए गेम्स को दूसरों के साथ शेयर भी कर सकते हैं. आइए देखते हैं कि इस अपडेट में क्या कुछ नया आया है.",
+   "title_en": "Playground is expanding to more countries and languages around the world.",
+   "summary_en": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "category": "सब",
+   "source": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+   "published": "2026-12-10T17:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "631b2c99e876",
    "title": "सनफ्लावर का नया AI ईमेल ऐप आपके इनबॉक्स को बनाएगा और भी शांत",
@@ -812,20 +826,6 @@
    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
    "published": "2026-12-09T14:54:05Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "05cea0677172",
-   "title": "Google ने काम के लिए Gemini AI एजेंट लॉन्च किया",
-   "summary_hi": "Google ने अपना नया Gemini एजेंट ग्लोबली रोल आउट कर दिया है। यह खास तौर पर काम से जुड़े कामों के लिए बनाया गया है। यह Google Workspace और Slack जैसे ऐप्स के साथ मिलकर काम कर सकता है। कंपनी ने यह भी बताया कि अब लोग अपने काम या टीम के लिए छोटे और खास 'Minis' AI एजेंट बना पाएंगे। यह क्लाउड पर चलता है, इसलिए आप किसी भी डिवाइस से अपना काम शुरू करके दूसरे डिवाइस पर चेक कर सकते हैं।",
-   "title_en": "Google is rolling out its Gemini AI agent for work",
-   "summary_en": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-09T14:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
