@@ -37,7 +37,7 @@ MAX_ITEMS = int(os.environ.get("MAX_ITEMS", "60"))
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "25"))
 FETCH_PAGES = os.environ.get("FETCH_PAGES", "1") == "1"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.1-flash-lite"
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash"
 UA = "Mozilla/5.0 (compatible; AIworldBot/1.0; +https://github.com)"
 
 NS = {
@@ -237,9 +237,9 @@ def gemini_hindi(title, summary_en):
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3},
     }).encode()
-    for model in (GEMINI_MODEL, "gemini-3.5-flash"):
+    for model in (GEMINI_MODEL, "gemini-3.1-flash-lite"):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_KEY}"
-        for attempt in range(3):
+        for attempt in range(2):
             req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
@@ -253,7 +253,7 @@ def gemini_hindi(title, summary_en):
             except urllib.error.HTTPError as e:
                 log(f"  gemini {model} HTTP {e.code} (try {attempt + 1})")
                 if e.code in (429, 500, 503):
-                    time.sleep(8 * (attempt + 1))
+                    time.sleep(5)
                     continue
                 break
             except Exception as e:
