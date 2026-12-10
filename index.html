@@ -196,7 +196,10 @@ dialog::backdrop{background:rgba(30,36,51,.45)}
 
   function renderFeed() {
     feed.textContent = '';
-    var list = state.items.filter(function (i) { return state.cat === 'सब' || i.category === state.cat; });
+    var list = state.items.filter(function (i) {
+      var okLang = state.lang !== 'hi' || state.sample || i.hi_src === 'gemini'; // Hindi mode: only well-written Hindi
+      return okLang && (state.cat === 'सब' || i.category === state.cat);
+    });
     if (!list.length) {
       feed.appendChild(el('div', { 'class': 'empty', text: state.items.length ? 'इस कैटेगरी में अभी कोई खबर नहीं है.' : 'खबरें लोड नहीं हो पाईं. इंटरनेट चेक करके दोबारा खोलिए.' }));
       return;
