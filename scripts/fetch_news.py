@@ -253,7 +253,7 @@ def gemini_hindi(title, summary_en):
             except urllib.error.HTTPError as e:
                 log(f"  gemini {model} HTTP {e.code} (try {attempt + 1})")
                 if e.code in (429, 500, 503):
-                    time.sleep(5)
+                    time.sleep(25 if e.code == 429 else 5)
                     continue
                 break
             except Exception as e:
@@ -353,7 +353,7 @@ def main():
             if t_hi and s_hi:
                 item["title"], item["summary_hi"] = t_hi, s_hi
                 item["hi_src"] = "gemini"
-            time.sleep(4)  # stay under free-tier rate limits
+            time.sleep(8)  # stay under free-tier rate limits
         if len(summary_en.split()) < 20:
             continue  # too little text for a proper summary card
         if GEMINI_KEY and not item["summary_hi"]:
@@ -377,7 +377,7 @@ def main():
         src_en = it.get("title_en") or it["title"]
         if GEMINI_KEY and it.get("hi_src") != "gemini":
             t_hi, s_hi = gemini_hindi(src_en, it["summary_en"])
-            time.sleep(4)
+            time.sleep(8)
             if t_hi and s_hi:
                 it["title"], it["summary_hi"], it["hi_src"] = t_hi, s_hi, "gemini"
                 fixed += 1
