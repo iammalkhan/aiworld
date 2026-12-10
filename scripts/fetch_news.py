@@ -222,7 +222,7 @@ GEMINI_FAILS = 0
 
 def gemini_hindi(title, summary_en):
     global GEMINI_FAILS
-    if GEMINI_FAILS >= 3:
+    if GEMINI_FAILS >= 4:
         return "", ""
     """Optional: Hindi title + 70-80 word summary using a free-tier Gemini key."""
     prompt = (
@@ -237,18 +237,30 @@ def gemini_hindi(title, summary_en):
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3},
     }).encode()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_KEY}"
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=40) as r:
-            resp = json.load(r)
-        txt = resp["candidates"][0]["content"]["parts"][0]["text"]
-        data = json.loads(txt)
-        return data.get("title", "").strip(), data.get("summary", "").strip()
-    except Exception as e:
-        GEMINI_FAILS += 1
-        log("  gemini failed:", e)
-        return "", ""
+    for model in (GEMINI_MODEL, "gemini-3.5-flash"):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_KEY}"
+        for attempt in range(3):
+            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    resp = json.load(r)
+                txt = resp["candidates"][0]["content"]["parts"][0]["text"]
+                data = json.loads(txt)
+                t, s_ = data.get("title", "").strip(), data.get("summary", "").strip()
+                if t and s_:
+                    return t, s_
+                break
+            except urllib.error.HTTPError as e:
+                log(f"  gemini {model} HTTP {e.code} (try {attempt + 1})")
+                if e.code in (429, 500, 503):
+                    time.sleep(8 * (attempt + 1))
+                    continue
+                break
+            except Exception as e:
+                log("  gemini failed:", e)
+                break
+    GEMINI_FAILS += 1
+    return "", ""
 
 
 def free_hindi(text):
@@ -342,6 +354,8 @@ def main():
                 item["title"], item["summary_hi"] = t_hi, s_hi
                 item["hi_src"] = "gemini"
             time.sleep(4)  # stay under free-tier rate limits
+        if len(summary_en.split()) < 20:
+            continue  # too little text for a proper summary card
         if GEMINI_KEY and not item["summary_hi"]:
             continue  # no good Hindi yet: skip, it will be picked up again on the next run
         if not item["summary_hi"]:
