@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-10T00:59:51Z",
+ "updated": "2026-12-10T03:10:04Z",
  "sample": false,
  "items": [
+  {
+   "id": "df4c6874f536",
+   "title": "AI वियरेबल्स में बड़ा बदलाव लाना चाहती है नथिंग कंपनी",
+   "summary_hi": "नथिंग के बॉस कार्ल पेई ने कहा है कि उनकी कंपनी अब AI वियरेबल्स की दुनिया में सिर्फ एक चैलेंजर बनकर नहीं रहना चाहती। पेई का मानना है कि कंपनी को अपने काम करने के तरीके में AI को और तेजी से शामिल करने की जरूरत है। नथिंग अभी पूरी तरह से AI-नेटिव कंपनी नहीं बनी है, लेकिन वे इसे बदलने के लिए काम कर रहे हैं। कंपनी अपने हार्डवेयर प्रोडक्ट्स में AI का इस्तेमाल बढ़ाकर आगे बढ़ना चाहती है।",
+   "title_en": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "summary_en": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster. Nothing plans to be more than a challenger in AI wearables, says Carl Pei Ivan Mehta 6:00 PM PST · December 9, 2026 London-based hardware startup Nothing has been around for more than five years. In that time, it has released multiple smartphones, spun off a budget brand, and raised more than $450 million, reaching a $1.3 billion valuation.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
+   "published": "2026-12-10T02:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1a0feb354722",
    "title": "Nvidia ने अपने बिजनेस को लेकर दी नई चेतावनी",
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-08T21:31:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4847887451b9",
-   "title": "Anthropic ने Claude के जरिए क्रिप्ट एनालिसिस पर लगाई रोक",
-   "summary_hi": "Anthropic ने अब अपने AI मॉडल Claude का इस्तेमाल क्रिप्ट एनालिसिस के लिए करने पर पाबंदी लगा दी है। कंपनी ने यह कदम तब उठाया जब रिपोर्ट्स में सामने आया कि AI मॉडल इंटरनेट एन्क्रिप्शन में कमियां ढूंढ रहे हैं। कंपनी का कहना है कि उनके फिल्टर्स नंबर थ्योरी की रिसर्च को भी ब्लॉक कर सकते हैं। वहीं, Anthropic के मैथमेटिशियन लेवेंट अल्पोगे ने AI की मदद से नए प्रूफ्स मिलने की जानकारी दी है।",
-   "title_en": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "summary_en": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png",
-   "published": "2026-12-08T21:03:07Z",
    "likes": 0,
    "hi_src": "gemini"
   }
