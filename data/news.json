@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T20:21:06Z",
+ "updated": "2026-12-11T21:32:13Z",
  "sample": false,
  "items": [
+  {
+   "id": "4af8e700ab55",
+   "title": "OpenAI ने लॉन्च किया नया GPT-6.3 Astra मॉडल",
+   "summary_hi": "OpenAI ने अपना नया GPT-6.3 Astra मॉडल पेश कर दिया है। इस मॉडल की सबसे बड़ी खासियत यह है कि यह बिना किसी ट्रांसक्रिप्ट के सीधे ऑडियो और वीडियो डेटा को प्रोसेस कर सकता है। इसमें एक नया पर्सिस्टेंट मोड भी दिया गया है, जिससे यह पूरे दिन खुद काम कर सकता है। हालांकि, कॉस्ट के मामले में यह बेहतर है, लेकिन परफॉरमेंस में यह अभी भी Anthropic के Claude Fable 5.2 मॉडल से थोड़ा पीछे है।",
+   "title_en": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "summary_en": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall. The article OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
+   "published": "2026-12-11T20:45:53Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "fb096f883c4a",
    "title": "मिडजर्नी का नया V9 अपडेट हुआ लॉन्च",
@@ -40,6 +54,20 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-11T19:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "a0beaac744c1",
+   "title": "OpenAI ने पेश किया नया GPT-6.3 Astra मॉडल",
+   "summary_hi": "कंपनी ने अपना नया फ्लैगशिप AI मॉडल GPT-6.3 Astra लॉन्च कर दिया है। यह मॉडल खास तौर पर मुश्किल और बड़े काम करने के लिए तैयार किया गया है। कंपनी का कहना है कि इस नए अपडेट से डेवलपर्स और यूजर्स के लिए AI के साथ काम करने के तरीके और भी बेहतर हो जाएंगे। अब आप इस नए मॉडल को ChatGPT के जरिए इस्तेमाल कर सकते हैं। यह नया वर्जन AI की क्षमताओं को और ज्यादा विस्तार देने वाला है।",
+   "title_en": "Introducing GPT‑6.3 Astra",
+   "summary_en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
    "published": "2026-12-11T19:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
    "published": "2026-12-10T14:58:02Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "85003d960b91",
-   "title": "मैंने एक हफ्ते तक पहने Google के नए ट्रेंडी AI ग्लासेस",
-   "summary_hi": "मैंने Gentle Monsters वाले Android XR ग्लासेस पहनकर देखे, जिस पर एक अनजान व्यक्ति और सहकर्मी ने मेरे लुक की तारीफ की. इस हफ्ते की शुरुआत में, मैं New York Public Library के बाहर टैक्सियों के शोर के बीच Gemini AI असिस्टेंट से बात कर रही थी. मेरे सिर पर मौजूद इन ग्लासेस के जरिए यह असिस्टेंट बातें सुन रहा था. उसने पास की ऐसी कॉफी शॉप्स सुझाईं जहां लाइट बाइट्स मिलें और फोटोज में कूल दिखें.",
-   "title_en": "I wore Google’s trendy new AI glasses for a week",
-   "summary_en": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-10T14:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e1242e393950",
-   "title": "AI स्टार्टअप्स आपके क्रिएटिव ऐप्स के लिए 'हार्नेस' बनाने की रेस में हैं",
-   "summary_hi": "आजकल AI स्टार्टअप्स आपके क्रिएटिव ऐप्स के लिए एक नया 'हार्नेस' बनाने की रेस में लगे हुए हैं. इस काम में आगे बढ़ते हुए फ्लोरा ने अपना नया AI एजेंट तैयार किया है, जिसका नाम आइवी रखा गया है. आइवी नाम का यह नया AI एजेंट अब चैटबॉट प्रॉम्प्ट बॉक्स की जगह एक डिजिटल व्हाइटबोर्ड का इस्तेमाल करता है. आइवी का यह डिजिटल व्हाइटबोर्ड फोटोशॉप और फिग्मा जैसे ऐप्स के साथ आसानी से कनेक्ट हो सकता है.",
-   "title_en": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-   "summary_en": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-   "image": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/master/pass/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
-   "published": "2026-12-10T14:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
