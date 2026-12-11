@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T00:18:47Z",
+ "updated": "2026-12-11T01:29:29Z",
  "sample": false,
  "items": [
+  {
+   "id": "5341a2437fc3",
+   "title": "अमेरिका और चीन के बीच चिप वॉर की असली कहानी",
+   "summary_hi": "अमेरिका इस बात से काफी नाराज है कि एडवांस्ड AI चिप्स चोरी-छिपे चीन पहुंच रहे हैं। हालांकि, इस पूरे मामले में Nvidia का नाम इतना ज्यादा चर्चा में है कि असली मुद्दे पीछे छूट गए हैं। बहस इस बात पर होनी चाहिए कि इन चिप्स को चीन से दूर रखना आखिर क्यों जरूरी है, लेकिन अभी इस पर बहुत कम चर्चा हो रही है। फिलहाल सारा ध्यान केवल चिप्स की तस्करी और कंपनी के इर्द-गिर्द ही घूम रहा है।",
+   "title_en": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+   "summary_en": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters. SECURITY POLITICS THE BIG STORY BUSINESS SCIENCE CULTURE REVIEWS Menu Account Account Newsletters Search Search Louise Matsakis Business Dec 10, 2026 7:00 PM The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle Washington is outraged that advanced AI chips are being smuggled into China.",
+   "category": "सब",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+   "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
+   "published": "2026-12-11T00:00:13Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "dd6b45593897",
    "title": "Nvidia के CEO की गवाही से भड़के अमेरिकी सांसद",
@@ -825,20 +839,6 @@
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
    "published": "2026-12-09T22:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a0d5e8bba767",
-   "title": "X के पूर्व प्रोडक्ट चीफ ने शुरू किया नया स्टार्टअप Foil",
-   "summary_hi": "X के पूर्व प्रोडक्ट चीफ ने Foil नाम का एक नया स्टार्टअप शुरू किया है। आजकल इंटरनेट पर बॉट्स का इस्तेमाल काफी बढ़ गया है, जिनमें से कुछ अच्छे हैं तो कुछ बुरे। यह कंपनी एक ऐसा इंफ्रास्ट्रक्चर तैयार कर रही है जो कंपनियों को यह पहचानने में मदद करेगा कि कौन सा बॉट सही है और कौन सा गलत। जैसे-जैसे AI एजेंट्स हमारी डिजिटल लाइफ का हिस्सा बन रहे हैं, वैसे-वैसे यह तकनीक कंपनियों के लिए काफी जरूरी हो गई है।",
-   "title_en": "Former product chief at X launches trust infrastructure startup called Foil",
-   "summary_en": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. Former product chief at X launches trust infrastructure startup called Foil Lucas Ropek 2:26 PM PST · December 9, 2026 Much of the activity on the internet is increasingly being carried out by bots — some of it good but a lot of it bad .",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
-   "published": "2026-12-09T22:26:39Z",
    "likes": 0,
    "hi_src": "gemini"
   }
