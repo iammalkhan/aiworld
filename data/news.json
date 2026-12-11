@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-11T03:38:37Z",
+ "updated": "2026-12-11T05:37:07Z",
  "sample": false,
  "items": [
+  {
+   "id": "1edd7da81253",
+   "title": "वॉइस AI अब भारत की भाषाओं में बात कर रहा है",
+   "summary_hi": "सालों से भारत की डिजिटल दुनिया में ज्यादातर काम अंग्रेजी में ही होते थे। जिन लोगों को अपनी क्षेत्रीय भाषाएं ज्यादा समझ आती थीं, उन्हें अक्सर दूसरों पर निर्भर रहना पड़ता था। लेकिन 2026 में वॉइस AI ने इस अनुभव को पूरी तरह बदल दिया है। अब तकनीक इतनी आसान हो गई है कि ओडिशा का एक किसान भी फोन कॉल के जरिए अपनी ओडिया भाषा में जरूरी सलाह और जानकारी आसानी से ले सकता है।",
+   "title_en": "Voice AI Started Speaking India's Language in 2026",
+   "summary_en": "For years, much of India's digital world has spoken in English. People who were more comfortable in regional languages often had to navigate unfamiliar websites, follow instructions in another language or depend on someone else to access a service. In 2026, voice AI began to change that experience. A farmer in Odisha could receive an advisory over a phone call in Odia.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796904565913-gxz3tj.webp",
+   "published": "2026-12-11T04:21:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f953270e65a7",
+   "title": "Sakana AI ने पेश किया नया AutoSim सिस्टम",
+   "summary_hi": "Sakana AI ने AutoSim नाम का एक नया ओपन-सोर्स सिस्टम लॉन्च किया है। यह सिस्टम डेटा को देखकर फिजिक्स सिमुलेटर के लिए कोड लिखता है। इसमें न्यूरल नेटवर्क के बजाय सीधे रन होने वाला सिमुलेशन कोड मिलता है। इससे डेवलपर्स को यह फायदा होता है कि वे सिमुलेटर के पीछे के समीकरण और पैरामीटर्स को आसानी से देख, चेक और एडिट कर सकते हैं। वैज्ञानिक मॉडल बनाने वाले डेवलपर्स के लिए यह एक बहुत ही उपयोगी टूल साबित हो सकता है।",
+   "title_en": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+   "summary_en": "Sakana AI has released AutoSim , an open-source system in which coding agents write physics simulators from observed data. Sakana AI AutoSim returns executable simulation code instead of a neural network. The equations, parameters and assumptions stay in plain view. For developers building scientific models, the output is a simulator you can run, audit and edit. The paper reports the lowest final-step error on 9 of 20 physical datasets.",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-scaled.png",
+   "published": "2026-12-11T03:32:19Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "55e4423f9010",
    "title": "Nvidia के शेयर में आई गिरावट",
@@ -811,34 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8231-1-scaled.png",
    "published": "2026-12-09T23:43:06Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ec8b3cc9d965",
-   "title": "ChatGPT में अब हिंसा रोकने के लिए नए सेफ्टी फीचर्स",
-   "summary_hi": "OpenAI ने ChatGPT के लिए नए सेफ्टी फीचर्स पेश किए हैं। अगर कोई यूजर बातचीत के दौरान बार-बार हिंसा या नुकसान पहुंचाने की बात करता है, तो AI अब उसे तुरंत चेतावनी देगा। कंपनी ने बताया कि ऐसी स्थिति में AI बातचीत को बीच में ही रोक सकता है। इतना ही नहीं, अगर कोई यूजर लगातार ऐसी हरकतें करता है, तो कंपनी उसका अकाउंट भी कुछ समय के लिए सस्पेंड कर सकती है। यह कदम सुरक्षा को ध्यान में रखकर उठाया गया है।",
-   "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "summary_en": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-09T23:19:04Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1f21968723fc",
-   "title": "Nvidia के CEO जेनसन हुआंग से जुड़े विवाद पर कंपनी ने दी चेतावनी",
-   "summary_hi": "Nvidia ने अपने लेट अर्निंग्स फाइलिंग में निवेशकों को एक बड़ी चेतावनी दी है। कंपनी ने बताया है कि जेनसन हुआंग से जुड़े विवाद के कारण उन्हें भविष्य में फाइनेंशियल नुकसान हो सकता है। फाइलिंग में सरकारी जांच और व्हाइट हाउस की भूमिका के बारे में नई जानकारी दी गई है, जिसने हुआंग को फिर से CEO के पद पर बहाल किया था। कंपनी अब इस मामले के असर को लेकर काफी सतर्क है और निवेशकों को इसकी जानकारी दे रही है।",
-   "title_en": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-   "summary_en": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-   "category": "कंपनियां",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-   "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
-   "published": "2026-12-09T22:45:59Z",
    "likes": 0,
    "hi_src": "gemini"
   }
