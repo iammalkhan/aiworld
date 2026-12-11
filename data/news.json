@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-11T16:50:25Z",
+ "updated": "2026-12-11T18:31:47Z",
  "sample": false,
  "items": [
+  {
+   "id": "8a4efa2b8fe5",
+   "title": "अलीबाबा की Qwen टीम ने नया AI मॉडल Qwen-SVG पेश किया",
+   "summary_hi": "अलीबाबा की Qwen टीम ने एक नया AI मॉडल Qwen-SVG लॉन्च किया है। यह मॉडल कार्टून सीन बनाने के लिए पूरी तरह से कोड का इस्तेमाल करता है। इसमें विजुअल्स, एनिमेशन, सबटाइटल और साउंड शामिल हैं। यह मॉडल SVG और CodeAudio फॉर्मेट पर काम करता है, जिससे हर एलिमेंट को बाद में एडिट करना आसान हो जाता है। फिलहाल कंपनी ने इस मॉडल के बारे में ज्यादा जानकारी या बेंचमार्क शेयर नहीं किए हैं। यह एक दिलचस्प टेक्नोलॉजी है।",
+   "title_en": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "summary_en": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+   "published": "2026-12-11T17:47:29Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "7eed598d7cd1",
+   "title": "OpenAI के डेटा से पता चला कि कुछ ही यूज़र्स AI पर सबसे ज़्यादा लोड डाल रहे हैं",
+   "summary_hi": "OpenAI ने पहली बार अपने AI मॉडल के इस्तेमाल से जुड़े आंकड़े जारी किए हैं। इन आंकड़ों से पता चलता है कि ज़्यादातर यूज़र्स कम बिजली का इस्तेमाल करते हैं, लेकिन सिर्फ 10 फीसदी भारी यूज़र्स ही सबसे ज़्यादा रिसोर्स खर्च कर रहे हैं। कंपनी ने अभी तक अपनी पूरी खपत का डेटा नहीं दिया है और इसमें API ट्रैफिक भी शामिल नहीं है। यह साफ़ है कि कुछ चुनिंदा यूज़र्स ही AI की असली पावर खपत को बढ़ा रहे हैं।",
+   "title_en": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "summary_en": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load appeared first on The Decoder .",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+   "published": "2026-12-11T16:19:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cae27a30d7f7",
    "title": "डेटा सेंटर को ठंडा करने के लिए स्टार्टअप ने जुटाए करोड़ों",
@@ -334,6 +362,20 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/training-swarms-part-2",
    "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+   "published": "2026-12-11T00:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "e9e709dd7903",
+   "title": "मोज़िला ने GPT-6 साइबर का इस्तेमाल करके ढूंढे फायरफॉक्स के बग्स",
+   "summary_hi": "मोज़िला ने अपने ब्राउज़र फायरफॉक्स में कमियां ढूंढने के लिए GPT-6 साइबर का इस्तेमाल किया है। कंपनी ने एक खास वर्कफ़्लो बनाया, जिसकी मदद से उन्होंने कुछ ही हफ्तों में कई बग्स का पता लगा लिया। इनमें से कुछ बग्स काफी गंभीर भी थे। अब मोज़िला के इंजीनियर्स इन सभी फाइंडिंग्स को चेक कर रहे हैं और सुधार करने के बाद ही इन्हें यूज़र्स के लिए जारी किया जाएगा। यह तकनीक ब्राउज़र को और भी सुरक्षित बनाने में मदद कर रही है।",
+   "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 11, 2026 Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.",
+   "category": "मॉडल्स",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-11T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
@@ -797,48 +839,6 @@
    "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png",
    "published": "2026-12-10T11:58:48Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8ebed5f27a32",
-   "title": "Meta ने अपना Velox इंजन Linux Foundation को सौंपा",
-   "summary_hi": "Meta ने अपने ओपन-सोर्स C++ एग्जीक्यूशन इंजन Velox को अब Linux Foundation के हवाले कर दिया है। हाल ही में टोक्यो में हुए एक इवेंट में यह घोषणा की गई कि अब Velox Foundation बनाया जाएगा। यह नई संस्था Velox और उससे जुड़े प्रोजेक्ट्स को मैनेज करेगी। इस बदलाव का मकसद इसे किसी एक कंपनी के प्रभाव से मुक्त रखना है। अब यह प्रोजेक्ट एक न्यूट्रल प्लेटफॉर्म के तौर पर काम करेगा, जिससे डेवलपर्स को काफी मदद मिलेगी।",
-   "title_en": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
-   "summary_en": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation . This week, the Linux Foundation announced its intent to launch the Velox Foundation at Open Source Summit Japan in Tokyo. The Velox Foundation will be a vendor-neutral home for Velox and related projects. TL;DR Scale: 488 contributors and 4.2k GitHub stars, per velox-lib.io . Apache-2.0 license.",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8231-3-1024x768.png",
-   "published": "2026-12-10T11:12:51Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f9d62706aec7",
-   "title": "AI की रेस में भागने से पहले बिज़नेस प्रोसेस को समझना ज़रूरी है",
-   "summary_hi": "आजकल कई कंपनियां अपने काम को आसान बनाने के लिए तेज़ी से AI और ऑटोनॉमस एजेंट्स का इस्तेमाल कर रही हैं। लेकिन प्रोसेस माइनिंग के एक्सपर्ट विल वैन डेर आल्स्ट का कहना है कि कंपनियां बिना अपने काम के तरीके को समझे ही ये तकनीक अपना रही हैं। अगर प्रोसेस ठीक नहीं है, तो AI सिर्फ गलतियों को और बढ़ा देगा। इसलिए कंपनियों को AI की रेस में भागने से पहले अपने बिज़नेस के डेटा और वर्कफ़्लो को समझना बहुत ज़रूरी है।",
-   "title_en": "Godfather of Process Mining Tells India to Stop Chasing the LLM Race",
-   "summary_en": "Enterprises are rushing to deploy autonomous agents to streamline their operations. But many of them still do not understand how their businesses actually work. The agents are being deployed over fragmented, undocumented workflows which may only scale errors due to process opacity. Wil van der Aalst, widely regarded as the godfather of process mining and chief scientist at Celonis, thinks this could become one of the biggest obstacles to enterprise AI adoption.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/godfather-of-process-mining-tells-india-to-stop-chasing-the-llm-race",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796899226755-0tcnse.webp",
-   "published": "2026-12-10T10:41:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "59c0a9d2ad05",
-   "title": "TCS ने बेल्जियम की कंपनी Agfa के साथ किया बड़ा AI डील",
-   "summary_hi": "TCS ने बेल्जियम की कंपनी Agfa-Gevaert के साथ एक लंबा एग्रीमेंट साइन किया है। इस डील के तहत TCS कंपनी के क्लाउड इंफ्रास्ट्रक्चर और IT सपोर्ट को मैनेज करेगी। TCS अपने खास AI प्लेटफॉर्म और मॉडल्स का इस्तेमाल करके कंपनी के नेटवर्क और ऐप्स की निगरानी करेगी। इससे IT से जुड़ी समस्याओं को जल्दी पहचानने और उन्हें ठीक करने में मदद मिलेगी। यह सिस्टम कंपनी के काम को और भी बेहतर और फास्ट बनाने के लिए तैयार किया गया है।",
-   "title_en": "TCS Signs Multi-Year AI-Led IT Operations Deal With Belgium’s Agfa",
-   "summary_en": "Tata Consultancy Services (TCS) has signed a multi-year agreement with Belgian imaging technology company Agfa-Gevaert Group to manage its cloud infrastructure, enterprise applications, and employee IT support. The agreement covers more than 85 Agfa sites worldwide. TCS will use its Cognix platform, OneEngine, and an AI-powered observability framework to monitor applications, infrastructure, networks, and workplace services. According to TCS, the system will identify potential IT issues, accelerate root-cause analysis, and trigger policy-controlled remediation for recurring incidents.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/tcs-signs-multi-year-ai-led-it-operations-deal-with-belgiums-agfa",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243594553-7dc6d302-8576-41de-85d7-220b296a25ae-gjonyq.webp",
-   "published": "2026-12-10T09:34:45Z",
    "likes": 0,
    "hi_src": "gemini"
   }
