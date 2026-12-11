@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T01:29:29Z",
+ "updated": "2026-12-11T03:38:37Z",
  "sample": false,
  "items": [
+  {
+   "id": "55e4423f9010",
+   "title": "Nvidia के शेयर में आई गिरावट",
+   "summary_hi": "Nvidia के CEO जेन्सन हुआंग की वापसी के बाद कंपनी के शेयर में जो उछाल आया था, वह अब पूरी तरह खत्म हो गया है। कुछ हफ्ते पहले जब हुआंग ने दोबारा कमान संभाली थी, तो निवेशकों में काफी उत्साह था और शेयर की कीमतें बढ़ गई थीं। लेकिन अब कंपनी का स्टॉक वापस उसी स्तर पर आ गया है जहाँ वह हुआंग के आने से पहले था। मार्केट में आई इस गिरावट ने निवेशकों की उम्मीदों को बड़ा झटका दिया है।",
+   "title_en": "Nvidia’s stock gives back its Huang bump entirely",
+   "summary_en": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it. Nvidia’s stock gives back its Huang bump entirely Connie Loizos 4:55 PM PST · December 10, 2026 Well, so much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+   "published": "2026-12-11T00:55:42Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "5341a2437fc3",
    "title": "अमेरिका और चीन के बीच चिप वॉर की असली कहानी",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
    "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg",
    "published": "2026-12-09T22:45:59Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ede7fc8631d5",
-   "title": "Google AI Ultra प्लान का इस्तेमाल अब कोडिंग एजेंट्स के साथ करें",
-   "summary_hi": "अगर आपके पास Google का AI Ultra प्लान है, तो अब आप इसे कई कोडिंग एजेंट्स के साथ इस्तेमाल कर सकते हैं। कंपनी ने Gemini 4 मॉडल के साथ इन एजेंट्स को जोड़ दिया है। आप Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode और Pi जैसे प्लेटफॉर्म्स पर अपने प्लान का फायदा उठा पाएंगे। यह अपडेट डेवलपर्स के लिए काम को आसान बनाने के लिए लाया गया है। आप इन सभी टूल्स में अपने मौजूदा डेटा और एक्सेस का इस्तेमाल कर सकते हैं।",
-   "title_en": "Try your Google AI Ultra plan in eligible coding agents",
-   "summary_en": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "category": "मॉडल्स",
-   "source": "Google AI Blog",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-   "published": "2026-12-09T22:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
