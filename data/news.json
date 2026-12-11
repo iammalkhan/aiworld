@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T21:32:13Z",
+ "updated": "2026-12-11T23:04:40Z",
  "sample": false,
  "items": [
+  {
+   "id": "258b5fbced17",
+   "title": "SpaceX अपने डेटा सेंटर के चारों ओर बना रही है बड़ी दीवार",
+   "summary_hi": "SpaceX के Colossus डेटा सेंटर को लेकर काफी शिकायतें और मुकदमे हो रहे हैं। लोगों का कहना है कि वहां से बहुत ज्यादा शोर आता है। अब कंपनी ने इस समस्या को हल करने के लिए एक बड़ा कदम उठाया है। SpaceX अपने डेटा सेंटर के चारों ओर एक बहुत ऊंची दीवार बनाने की योजना बना रही है। क्या यह दीवार शोर की समस्या को खत्म कर पाएगी और लोगों की शिकायतों को रोक पाएगी, यह देखना अभी बाकी है।",
+   "title_en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "summary_en": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things? SpaceX is building a 64-foot wall around its data center. Will it stop complaints? Tim De Chant 12:57 PM PST · December 11, 2026 Good walls make good neighbors, the saying goes. Does it also hold for data centers? SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+   "published": "2026-12-11T20:57:05Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "4af8e700ab55",
    "title": "OpenAI ने लॉन्च किया नया GPT-6.3 Astra मॉडल",
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-10T15:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e988c2266d7e",
-   "title": "Nvidia की सख्ती के कारण Nscale ने Anthropic का डेटा सेंटर काम रोका.",
-   "summary_hi": "Nscale ने Anthropic के लिए बनाए जा रहे अपने डेटा सेंटर का काम रोक दिया है. Nvidia के ऑस्टेरिटी यानी कड़े दौर का असर अब Nscale पर पड़ता दिख रहा है. Nscale का यह 8-गीगावाट का डेटा सेंटर वेस्ट वर्जीनिया में बनाया जा रहा था. कंपनी को इस फैसिलिटी के लिए फाइनेंसिंग हासिल करने में काफी परेशानी हो रही है. फाइनेंसिंग जुटाने में आ रही इसी दिक्कत के कारण Nscale ने काम रोक दिया है.",
-   "title_en": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "summary_en": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic. Nscale’s Anthropic data center on hold as Nvidia’s austerity bites Tim De Chant 6:58 AM PST · December 10, 2026 Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility.",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
-   "published": "2026-12-10T14:58:02Z",
    "likes": 0,
    "hi_src": "gemini"
   }
