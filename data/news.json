@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T13:21:17Z",
+ "updated": "2026-12-11T15:11:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "8e2f97024fd7",
+   "title": "अमेरिका की कंपनी क्रोगर का भारत में विस्तार और नौकरियों पर असर",
+   "summary_hi": "सुपरमार्केट चेन क्रोगर ने अपने अमेरिका स्थित हेडक्वार्टर में कर्मचारियों की छंटनी शुरू कर दी है। कंपनी अपनी तीन साल की योजना के तहत हजारों कॉर्पोरेट पदों को खत्म कर रही है। वहीं दूसरी तरफ, क्रोगर अब भारत में अपना विस्तार कर रही है। कंपनी ने बेंगलुरु में फाइनेंस, ऑडिट और लॉजिस्टिक्स जैसे कई पदों के लिए भर्तियां शुरू कर दी हैं। यह कदम कंपनी के काम करने के तरीके और ग्लोबल ऑपरेशंस में बदलाव को दर्शाता है।",
+   "title_en": "Inside Kroger’s India Bet—and What It Means for Outsourcing and US AI Buildout",
+   "summary_en": "In mid-November, corporate employees at supermarket chain Kroger’s Cincinnati headquarters began receiving layoff notices. It was the opening salvo of a three-year plan to eliminate roughly 3,000 US corporate roles. Half a world away, job boards were filling up with nearly 30 openings in Bengaluru for senior financial analysts, audit specialists, logistics planners, and real estate roles. Kroger was hiring for its India centre.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/gcc/inside-krogers-india-betand-what-it-means-for-outsourcing-and-us-ai-buildout",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796991193551-hrlvdr.webp",
+   "published": "2026-12-11T13:33:29Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ae1ce54e0aee",
    "title": "Anthropic ने AI रिसर्च के जोखिम को लेकर दी चेतावनी",
@@ -223,6 +237,20 @@
    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
    "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
    "published": "2026-12-11T00:00:13Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "51f2b3cffcab",
+   "title": "हगिंग फेस पर मल्टी-एजेंट सिस्टम्स को लेकर नया आर्टिकल पब्लिश हुआ",
+   "summary_hi": "हगिंग फेस प्लैटफॉर्म पर बेन बर्टनशॉ और काशिफ रसूल द्वारा एक आर्टिकल पब्लिश किया गया है. इस आर्टिकल का टाइटल \"Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?\" रखा गया है. इसे 11 दिसंबर 2026 को ऑनलाइन पब्लिश किया गया था. इस आर्टिकल में यह सवाल पूछा गया है कि हम किसी मल्टी-एजेंट सिस्टम से आखिर क्या उम्मीद करते हैं. यह पूरा कंटेंट हगिंग फेस के आर्टिकल्स सेक्शन में उपलब्ध है.",
+   "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "summary_en": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? Published December 11, 2026 Update on GitHub Upvote 3 ben burtenshaw burtenshaw Follow Kashif Rasul kashif Follow :last-child]:mb-0\"> What do we expect from a multi-agent system?",
+   "category": "सब",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+   "published": "2026-12-11T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/spotify-to-lay-off-400-employees-as-generative-ai-increases-piracy",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769096681960-c2f9a62d-0a1b-4297-8054-46ac05a6d5b1-4b2wur.webp",
    "published": "2026-12-10T08:04:14Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6d270b3d2387",
-   "title": "ब्लैक फॉरेस्ट लैब्स का नया कदम, रोबोट्स के जरिए मैन्युफैक्चरिंग में बदलाव",
-   "summary_hi": "ब्लैक फॉरेस्ट लैब्स नाम की कंपनी अब अपनी AI टेक्नोलॉजी का इस्तेमाल रोबोट्स को पावर देने के लिए कर रही है। यह कंपनी अपनी इमेज जनरेट करने वाली AI मॉडल की कामयाबी के बाद अब मैन्युफैक्चरिंग सेक्टर में उतर रही है। कंपनी का मकसद इस नई तकनीक के जरिए यूरोप की पुरानी इंडस्ट्रियल पहचान को वापस लाना है। इस कदम से वे मैन्युफैक्चरिंग के क्षेत्र में चीन के दबदबे को कम करने की कोशिश कर रहे हैं।",
-   "title_en": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "summary_en": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-   "category": "कंपनियां",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-   "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
-   "published": "2026-12-10T08:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f21ee4ef23ad",
-   "title": "AI की मदद से मॉलिक्यूलर स्ट्रक्चर को समझना",
-   "summary_hi": "OpenAI और Ligo Biosciences ने मिलकर CryoAnalysisBench नाम का एक नया टूल बनाया है। इसका मकसद AI मॉडल्स को cryo-EM टास्क पर टेस्ट करना है। इस टेस्टिंग के दौरान GPT-6.2 Astra मॉडल का इस्तेमाल किया गया। रिजल्ट्स में देखा गया कि यह मॉडल कुछ आसान मॉलिक्यूलर स्ट्रक्चर्स को समझने में एक्सपर्ट्स के बराबर काम कर रहा है। यह टेक्नोलॉजी आने वाले समय में साइंस और रिसर्च के क्षेत्र में काफी मददगार साबित हो सकती है।",
-   "title_en": "Reconstructing molecular structures with AI",
-   "summary_en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "category": "रिसर्च",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-10T08:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
