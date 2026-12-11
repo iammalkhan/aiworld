@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-11T05:37:07Z",
+ "updated": "2026-12-11T07:39:49Z",
  "sample": false,
  "items": [
+  {
+   "id": "be7d9d390157",
+   "title": "OpenAI का नया मॉडल मॉलिक्यूलर लैब के काम को करेगा आसान",
+   "summary_hi": "OpenAI ने अपना नया GPT-6.2 Astra मॉडल पेश किया है। यह मॉडल cryo-EM डेटा से मॉलिक्यूलर स्ट्रक्चर को बहुत तेजी से तैयार कर सकता है। कंपनी ने Ligo Biosciences के साथ मिलकर CryoAnalysisBench नाम का एक नया टेस्ट भी बनाया है। इससे यह पता चलता है कि AI वैज्ञानिक रिसर्च में कितनी मदद कर सकता है। यह तकनीक वैज्ञानिकों को बर्फ की पतली परत में मॉलिक्यूल्स की इमेज लेकर उन्हें समझने में मदद करती है।",
+   "title_en": "OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours",
+   "summary_en": "OpenAI has claimed that its GPT-6.2 Astra model can reconstruct molecular structures from cryo-electron microscopy (cryo-EM) data, producing results comparable to those of human experts on several benchmark tasks. The company introduced CryoAnalysisBench, a benchmark developed with Ligo Biosciences to test how well AI agents can help scientists analyse molecular structures. Cryo-EM is a technique that allows scientists to study biological molecules by imaging them in a thin layer of ice.",
+   "category": "रिसर्च",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243631740-52b615cb-fca5-454a-bb96-5a3f925f8c77-5mf7y.webp",
+   "published": "2026-12-11T06:55:15Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "b8b19b03c4de",
+   "title": "प्रैक्टो के फाउंडर शशांक एनडी अब बीमारियों को पहले पकड़ने पर कर रहे काम",
+   "summary_hi": "प्रैक्टो के फाउंडर शशांक एनडी ने एक नया प्रिवेंटिव हेल्थ स्टार्टअप शुरू किया है जिसका नाम सेंट है। शशांक ने बताया कि यह कोई बिजनेस आइडिया नहीं बल्कि एक सवाल से शुरू हुआ है। पिछले साल कैंसर की वजह से उन्होंने अपने तीन करीबियों को खो दिया था। उन्होंने कहा कि हर मामले में बीमारी का पता बहुत देर से चला था। अब वे ऐसी तकनीक पर काम कर रहे हैं जिससे बीमारियों को समय रहते पकड़ा जा सके।",
+   "title_en": "After Practo, Shashank ND Wants to Catch Diseases Before They Strike",
+   "summary_en": "“Cent didn’t start as a business idea for me. It started as a question,” wrote Shashank ND, Founder of Practo , in a LinkedIn post introducing the preventive health startup. “Last year, I lost three people close to me to cancer. And in every case, the disease was discovered far too late,” he added.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1780910130182-l43c8a.webp",
+   "published": "2026-12-11T06:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1edd7da81253",
    "title": "वॉइस AI अब भारत की भाषाओं में बात कर रहा है",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
    "published": "2026-12-10T02:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1a0feb354722",
-   "title": "Nvidia ने अपने बिजनेस को लेकर दी नई चेतावनी",
-   "summary_hi": "Nvidia ने अपनी हालिया रिपोर्ट में बिजनेस से जुड़ी कई समस्याओं के बारे में जानकारी दी है। कंपनी ने अपनी फाइलिंग में साफ किया है कि उन्हें कई तरह की चुनौतियों का सामना करना पड़ रहा है। इसमें चीन को होने वाली सेल्स, एक्सपोर्ट के नियम और क्लाउड सर्विस से जुड़ी दिक्कतें शामिल हैं। कंपनी ने इन रिस्क फैक्टर्स को अपनी आधिकारिक रिपोर्ट में विस्तार से बताया है। Nvidia के लिए फिलहाल ये मुद्दे काफी अहम बने हुए हैं।",
-   "title_en": "Nvidia just issued a slew of new warnings about problems with its business",
-   "summary_en": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles. Nvidia just issued a slew of new warnings about problems with its business Julie Bort 4:38 PM PST · December 9, 2026 Nvidia on Wednesday filed its official, delayed quarterly 10-Q report with the SEC and, as expected, its Risk Factors section was substantial.",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-   "published": "2026-12-10T00:38:14Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e3597d00b607",
-   "title": "Cohere ने लॉन्च किया नया स्पीच रिकग्निशन मॉडल",
-   "summary_hi": "Cohere कंपनी ने अपना नया Transcribe 2.0 मॉडल लॉन्च कर दिया है। इसके साथ ही कंपनी ने एक छोटा 450M Nano मॉडल भी पेश किया है। ये दोनों मॉडल 14 भाषाओं को सपोर्ट करते हैं और इन्हें Apache 2.0 लाइसेंस के साथ जारी किया गया है। नए अपडेट में वर्ड-लेवल टाइमस्टैम्प और ऑटोमैटिक लैंग्वेज डिटेक्शन जैसे फीचर्स जोड़े गए हैं। डेवलपर्स अब इनका इस्तेमाल मीटिंग्स, डिक्टेशन और डेटा ट्रांसक्रिप्शन के लिए आसानी से कर सकते हैं।",
-   "title_en": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-   "summary_en": "Cohere has released Cohere Transcribe 2.0 , a 2B-parameter open-weight speech recognition model. A smaller Transcribe 2.0 Nano ships alongside it at 450M parameters. Both use the Apache 2.0 license and cover 14 languages. Cohere Transcribe 2.0 adds word-level timestamps and automatic language detection over the March 2026 model . For developers, it is a permissively licensed option for batch transcription, dictation and meeting pipelines.",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8231-1-scaled.png",
-   "published": "2026-12-09T23:43:06Z",
    "likes": 0,
    "hi_src": "gemini"
   }
