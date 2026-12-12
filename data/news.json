@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-12T21:22:15Z",
+ "updated": "2026-12-12T23:04:49Z",
  "sample": false,
  "items": [
+  {
+   "id": "1092c7a737a3",
+   "title": "गूगल ने मर्सर के साथ काम रोका",
+   "summary_hi": "खबर है कि गूगल ने डेटा लेबलिंग स्टार्टअप मर्सर के साथ अपना काम फिलहाल रोक दिया है। मर्सर एक एआई कंपनी है जिस पर हाल ही में चीन की एआई कंपनियों की मदद करने के आरोप लगे थे। मर्सर इन आरोपों को लगातार गलत बता रही है। हालांकि, गूगल का यह फैसला इन आरोपों से जुड़ा है या नहीं, इस बारे में अभी कोई स्पष्ट जानकारी नहीं दी गई है। फिलहाल दोनों कंपनियों के बीच काम बंद हो गया है।",
+   "title_en": "Google may have paused its work with data labeling startup Mercor",
+   "summary_en": "The news is ostensibly unrelated to accusations about Mercor's business in China. Google may have paused its work with data labeling startup Mercor Anthony Ha 12:50 PM PST · December 12, 2026 Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+   "published": "2026-12-12T20:50:56Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1221b6ac4231",
    "title": "वीडियो गेम्स से AI साइबर हमलों को रोकने का तरीका",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
    "published": "2026-12-10T20:20:21Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "63219bbe2f8f",
-   "title": "Amazon जल्द ही लाएगा अपने मोबाइल AI गैजेट्स",
-   "summary_hi": "Amazon के डिवाइस और सर्विस हेड पैनोस पने ने एक पॉडकास्ट में बताया है कि कंपनी अगले साल से मोबाइल AI गैजेट्स की दुनिया में कदम रखने की तैयारी कर रही है। उन्होंने कहा कि कंपनी यह कदम पक्का उठाएगी क्योंकि ग्राहकों की तरफ से इन गैजेट्स की काफी मांग है। Amazon अब अपने पोर्टफोलियो में AI आधारित डिवाइसेज को शामिल करने पर पूरा ध्यान दे रहा है। कंपनी का मानना है कि भविष्य में ऐसे गैजेट्स की जरूरत बढ़ेगी।",
-   "title_en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "summary_en": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg's Power On podcast.",
-   "category": "मॉडल्स",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
-   "published": "2026-12-10T19:48:22Z",
    "likes": 0,
    "hi_src": "gemini"
   }
