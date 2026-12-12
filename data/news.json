@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-12T00:23:13Z",
+ "updated": "2026-12-12T02:33:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "f145a51b8554",
+   "title": "Thinking Machines ने नया Inkling 2 Mini Base मॉडल किया रिलीज",
+   "summary_hi": "Thinking Machines कंपनी ने अपना नया Inkling 2 Mini Base मॉडल रिलीज कर दिया है। यह एक ओपन बेस मॉडल है जिसे Apache 2.0 लाइसेंस के तहत जारी किया गया है। डेवलपर्स अब इस मॉडल को Hugging Face और Tinker प्लेटफॉर्म पर एक्सेस कर सकते हैं। इसका इस्तेमाल सैंपलिंग और LoRA फाइन-ट्यूनिंग के लिए किया जा सकता है। कंपनी ने इसके डिप्लॉयमेंट और अन्य स्पेसिफिकेशन्स की जानकारी के लिए अपने क्रोम एक्सटेंशन का विकल्प भी दिया है।",
+   "title_en": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+   "summary_en": "Thinking Machines Lab has released Inkling 2 Mini Base , the pretrained checkpoint behind its Inkling 2 Mini model. Inkling 2 Mini Base is a 26.4B-parameter looped Mixture-of-Experts model with open weights under Apache 2.0. It is available on Hugging Face and on Tinker for sampling and LoRA fine-tuning. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension .",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-2-scaled.png",
+   "published": "2026-12-12T00:56:45Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "cc07113791c6",
+   "title": "Zoox के को-फाउंडर का नया शेप-शिफ्टिंग डिलीवरी रोबोट",
+   "summary_hi": "Zoox के को-फाउंडर टिम केंटली-क्ले ने अपना नया प्रोजेक्ट पेश किया है। उनकी कंपनी Hyprlabs ने एक ऐसा शेप-शिफ्टिंग डिलीवरी रोबोट बनाया है जो सामान पहुँचाने का काम करता है। सैन फ्रांसिस्को में एक इवेंट के दौरान इस रोबोट ने एक महिला को सलाद सर्व करके दिखाया। कंपनी का कहना है कि उनका बिजनेस मॉडल ऐसा है जिससे ग्राहकों को डिलीवरी फीस नहीं देनी पड़ेगी। यह नया रोबोट भविष्य में डिलीवरी के काम को काफी आसान बना सकता है।",
+   "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "summary_en": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers. Zoox co-founder’s newest project is a shape-shifting delivery robot Lucas Ropek 4:11 PM PST · December 11, 2026 At a swanky venue on the top floor of San Francisco’s Ferry Building on Thursday, a small crowd of well-dressed onlookers erupted in applause after a robot delivered a salad to a woman’s table.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+   "published": "2026-12-12T00:11:21Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1c8aad50fffc",
    "title": "Google का SynthID टूल अब C2PA डेटा को भी पहचान सकेगा",
@@ -811,34 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-scaled.png",
    "published": "2026-12-10T15:32:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "631b2c99e876",
-   "title": "सनफ्लावर का नया AI ईमेल ऐप आपके इनबॉक्स को बनाएगा और भी शांत",
-   "summary_hi": "आज के समय में कोई भी एक वीकेंड में ऐप बना सकता है, लेकिन सनफ्लावर के इस नए AI ईमेल ऐप को बनने में दो साल से ज्यादा का समय लगा है. 4.2 मिलियन डॉलर की सीड फंडिंग के साथ, सनफ्लावर आपके इनबॉक्स को शांत बनाने के लिए डिजाइन किया गया है. यह AI ऐप आपके इनबॉक्स को पर्सनलाइज करता है, क्लटर कम करता है और आपकी अपनी आवाज में ईमेल का जवाब देने में मदद करता है.",
-   "title_en": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "summary_en": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice. Sunflower’s AI email app is designed to make your inbox a calmer place Sarah Perez 7:20 AM PST · December 10, 2026 We’re living in an age where anyone can ship an app over a weekend, but Sunflower’s new take on an AI-enhanced email experience has been more than two years in the making.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
-   "published": "2026-12-10T15:20:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6038bf24f14a",
-   "title": "सैन फ्रांसिस्को में निवेश",
-   "summary_hi": "OpenAI ने हाउसिंग एक्सीलेटर फंड को 100 मिलियन डॉलर तक का लोन देने का कमिटमेंट किया है. इस कदम का मुख्य गोल सैन फ्रांसिस्को में रुके हुए हाउसिंग प्रोजेक्ट्स का काम शुरू करने में मदद करना है. OpenAI की ओर से हाउसिंग एक्सीलेटर फंड को दिया जाने वाला यह 100 मिलियन डॉलर तक का लोन सैन फ्रांसिस्को शहर के ठप्प पड़े हाउसिंग प्रोजेक्ट्स को फिर से शुरू कराने में मदद करेगा.",
-   "title_en": "Investing in San Francisco",
-   "summary_en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-   "category": "रिसर्च",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-10T15:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
