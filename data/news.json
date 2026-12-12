@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-11T23:04:40Z",
+ "updated": "2026-12-12T00:23:13Z",
  "sample": false,
  "items": [
+  {
+   "id": "1c8aad50fffc",
+   "title": "Google का SynthID टूल अब C2PA डेटा को भी पहचान सकेगा",
+   "summary_hi": "Google का SynthID डिटेक्टर अब C2PA कंटेंट क्रेडेंशियल्स को भी पहचान सकता है। इससे यह पता लगाना आसान हो जाएगा कि कोई मीडिया फाइल AI से बनाई गई है या उसे AI की मदद से एडिट किया गया है। यह टूल यह भी जानकारी देता है कि कंटेंट कैसे तैयार हुआ है। फिलहाल, OpenAI, Nvidia, Kakao और Apple जैसी कुछ चुनिंदा कंपनियां ही इस वाटरमार्किंग तकनीक को सपोर्ट कर रही हैं। यह अपडेट AI कंटेंट की पहचान करने में मदद करेगा।",
+   "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "summary_en": "Now Google's SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI , Nvidia, Kakao, and Apple.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-11T23:13:05Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "258b5fbced17",
    "title": "SpaceX अपने डेटा सेंटर के चारों ओर बना रही है बड़ी दीवार",
@@ -824,20 +838,6 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/investing-in-san-francisco-housing",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-10T15:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f85277cb2d32",
-   "title": "जानिए उस शख्स के बारे में जिसने Anthropic का अनोखा स्ट्रक्चर बनाया",
-   "summary_hi": "हार्वर्ड के प्रोफेसर नोआ फेल्डमैन ने Anthropic कंपनी के लिए एक बहुत ही अलग तरह का कॉर्पोरेट स्ट्रक्चर तैयार किया है। इसमें एक लॉन्ग-टर्म बेनिफिट ट्रस्ट है, जिसके पास बोर्ड के सदस्यों को हटाने और नियुक्त करने की ताकत है। साथ ही, कंपनी के फाउंडर्स के पास एक खास शेयर है। इस सिस्टम में एक ऐसा फेलसेफ मैकेनिज्म भी है, जिससे कंपनी के कर्मचारी वोटिंग के जरिए पूरे सिस्टम को बदल सकते हैं। यह AI कंपनी के काम करने का नया तरीका है।",
-   "title_en": "Meet the man who designed Anthropic’s wild corporate structure",
-   "summary_en": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees to override this entire system with a majority vote.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-10T15:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
