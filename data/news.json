@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-12T10:17:28Z",
+ "updated": "2026-12-12T11:19:22Z",
  "sample": false,
  "items": [
+  {
+   "id": "a3a5a38c3c24",
+   "title": "WhatsApp ला रहा है नया स्कैम अलर्ट टूल, जानिए कैसे करता है काम",
+   "summary_hi": "WhatsApp एक नया स्कैम अलर्ट टूल लॉन्च कर रहा है. यह नया फीचर डिवाइस पर ही लोकल स्तर पर चलने वाले AI का इस्तेमाल करता है. इसका काम संभावित स्कैम का पता लगाना और उन्हें डिटेक्ट करना है. किसी स्कैम का पता चलने पर यह टूल चैट को अस्थायी रूप से सस्पेंड कर देता है. इसके साथ ही यह यूज़र्स को सुरक्षित रखने के लिए अन्य विकल्प भी ऑफर करता है.",
+   "title_en": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+   "summary_en": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+   "category": "सब",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+   "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
+   "published": "2026-12-12T10:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "bb875b00fe1e",
    "title": "TCS ने US हेल्थ इंश्योरेंस कंपनियों के लिए नया AI टूल लॉन्च किया",
@@ -824,20 +838,6 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
-   "published": "2026-12-10T16:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3f30a6934e72",
-   "title": "अमेरिकी किसानों की मदद के लिए नई पहल",
-   "summary_hi": "हमारी कंपनी अब अमेरिकन फार्म ब्यूरो फेडरेशन के साथ मिलकर काम कर रही है। इस साझेदारी का मुख्य मकसद ग्रामीण इलाकों के स्टार्टअप्स को सपोर्ट करना है। हम किसानों को बिना किसी खर्च के ट्रेनिंग भी देंगे। इसके अलावा, हम सीधे किसानों से बात करके उनकी जरूरतों को समझेंगे ताकि उन्हें बेहतर सुविधाएं मिल सकें। यह पहल खेती से जुड़े लोगों को आगे बढ़ाने और उनकी समस्याओं को सुलझाने के लिए शुरू की गई है।",
-   "title_en": "Our work with the Farm Bureau to support U.S. farmers",
-   "summary_en": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-   "category": "सब",
-   "source": "Google AI Blog",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
    "published": "2026-12-10T16:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
