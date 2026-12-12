@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-12T12:54:49Z",
+ "updated": "2026-12-12T14:43:58Z",
  "sample": false,
  "items": [
+  {
+   "id": "438868b7a10a",
+   "title": "AI के बढ़ते खतरों को लेकर चेतावनी",
+   "summary_hi": "CISA की पूर्व चीफ जेन ईस्टरली ने AI से जुड़े सुरक्षा खतरों को लेकर चिंता जताई है। उनका कहना है कि हम एक ऐसे दौर में हैं जहाँ हैकिंग, सिस्टम आउटेज और डर का माहौल बढ़ रहा है। उन्होंने इसे एक खतरनाक समय बताया है। AI मॉडल और डेटा की सुरक्षा को लेकर कंपनी और लोगों को अब ज्यादा सतर्क रहने की जरूरत है। यह समय तेजी से बदल रहा है और सुरक्षा के लिए हमारे पास बहुत कम मौका बचा है।",
+   "title_en": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "summary_en": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+   "category": "सब",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+   "published": "2026-12-12T13:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "e00583a93afd",
+   "title": "Allen Institute ने लॉन्च किया नया AI मॉडल Molmo 3",
+   "summary_hi": "Allen Institute for AI ने अपना नया ओपन-सोर्स विजन मॉडल Molmo 3 लॉन्च कर दिया है। यह मॉडल चीजों की दूरी मापने, सतह की दिशा समझने और 3D में ऑब्जेक्ट्स को पहचानने में काफी माहिर है। खास बात यह है कि यह छोटे साइज के बावजूद बड़े AI मॉडल्स को टक्कर दे रहा है। यह रोबोट कंट्रोलर के लिए भी एक बेहतरीन विकल्प साबित हो रहा है। इसकी परफॉरमेंस कई बड़े मॉडल्स से बेहतर देखी गई है।",
+   "title_en": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "summary_en": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
+   "published": "2026-12-12T12:41:15Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "59d26c23f946",
    "title": "AI कंपनियों के डेटा सोर्स को लेकर बड़ा खुलासा",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-10T17:37:01Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b2be9dc685c4",
-   "title": "Google ने Gemini Notebook को किया अपडेट",
-   "summary_hi": "Google ने अपने AI रिसर्च टूल Gemini Notebook को नए Gemini 4 मॉडल पर शिफ्ट कर दिया है। पहले इसे NotebookLM के नाम से जाना जाता था। कंपनी का कहना है कि इस बदलाव से AI के जवाब पहले से ज्यादा सटीक और काम के होंगे। अब चैट के दौरान गलत जानकारी मिलने की संभावना काफी कम हो जाएगी। Google अपने लगभग हर प्रोडक्ट में AI को जोड़ रहा है, लेकिन इस टूल पर कंपनी का खास ध्यान है।",
-   "title_en": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "summary_en": "Gemini Notebook (previously known as NotebookLM ) was one of Google's earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate.",
-   "category": "रिसर्च",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-   "published": "2026-12-10T17:25:57Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1bfd07aab824",
-   "title": "रियल-वर्ल्ड ऑडियो के लिए सटीक ट्रांसक्रिप्शन",
-   "summary_hi": "यह रिपोर्ट रियल-वर्ल्ड ऑडियो के लिए सटीक और मजबूत ट्रांसक्रिप्शन से जुड़ी है. ऑडियो ट्रांसक्रिप्शन तकनीक का इस्तेमाल रियल-वर्ल्ड साउंड और आवाज़ों को सही टेक्स्ट में बदलने के लिए किया जाता है. इस मॉडल का मुख्य उद्देश्य ऑडियो डेटा पर काम करके सटीक परिणाम देना है. इसके साथ ही, इस पेज में वेब कोड, फॉन्ट और लेआउट से संबंधित टेक्निकल डेटा दिया गया है. यह सिस्टम ऑडियो ट्रांसक्रिप्शन को बेहतर और आसान बनाने पर केंद्रित है.",
-   "title_en": "Accurate, robust transcription for real-world audio",
-   "summary_en": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --card-draw-percent{inherits:false;initial-value:.1%;syntax:\" \"}@property --card-border-gradient-angle{inherits:false;initial-value:83deg;syntax:\" \"}@property --gradient-angle{inherits:false;initial-value:145deg;syntax:\" \"}@property --card-color-1{inherits:false;initial-value:#4285f4;syntax:\" \"}@property --card-color-2{inherits:false;initial-value:#ea4335;syntax:\" \"}@property --card-color-3{inherits:false;initial-value:#fbbc04;syntax:\" \"}@property --card-color-4{inherits:false;initial-value:#34a853;syntax:\" \"}@layer base, legacy, legacy-overrides, tokens, components, pages, themes;@layer base{html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;font-family:sans-serif}body{display:flex;flex-direction:column;margin:0;min-height:100vh;overflow-x:hidden}article,details,footer,header,main,nav,section,summary{display:block}sup,video{vertical-align:initial}video{display:inline-block}a{background:0 0}a:active,a:hover,main{outline:0}b{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;font-weight:700}h1{font-size:2em}small{font-size:80%}sup{font-size:75%;line-height:0;position:relative;top:-.5em}img{border:0}svg:not(:root){overflow:hidden}hr{box-sizing:initial;height:0}button,input,select{color:inherit;font:inherit;margin:0}button{-webkit-appearance:button;-moz-appearance:button;appearance:button;cursor:pointer;overflow:visible}button,select{text-transform:none}button[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{-webkit-hyphens:none;hyphens:none;line-height:normal}input[type=search]{-webkit-appearance:textfield;-moz-appearance:textfield;appearance:textfield;box-sizing:initial}input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}div,form,h1,h2,h3,h4,li,ol,p,ul{margin:0;padding:0}[data-loading]{filter:blur(6px);transition:all .4s ease-in}[slot]{display:none}*,.uni-page,:after,:before{box-sizing:border-box}.uni-page{margin-inline:auto;max-width:1440px;max-width:var(--grid-max-width,1440px);padding-inline:16px;padding-inline:var(--grid-margin,16px);width:100%}.uni-page--fullbleed{max-width:none;padding-inline:0}.uni-grid{grid-gap:12px;grid-gap:var(--grid-gap,16px);display:grid;gap:12px;gap:var(--grid-gap,16px);grid-template-columns:repeat(4,minmax(0,1fr));grid-template-columns:repeat(var(--grid-columns,4),minmax(0,1fr));width:100%}[class*=uni-grid__col--span-]{grid-column-end:span 4;grid-column-end:span var(--grid-columns,4)}.uni-grid__col--span-4{grid-column-end:span 4}.uni-grid__col--span-12{grid-column-end:span 12}@media(min-width:481px){.uni-grid__col--span-6-tablet{grid-column-end:span 6}.uni-grid__col--span-8-tablet{grid-column-end:span 8}.uni-grid__col--span-12-tablet{grid-column-end:span 12}.uni-grid__col--start-1-tablet{grid-column-start:1}.uni-grid__col--start-3-tablet{grid-column-start:3}}@media(min-width:1025px){.uni-grid__col--span-2-desktop{grid-column-end:span 2}.uni-grid__col--span-8-desktop{grid-column-end:span 8}.uni-grid__col--start-3-desktop{grid-column-start:3}}.uni-grid__col--layout-6{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-6{grid-column:4/span 6}}.uni-grid__col--layout-8{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-8{grid-column:3/span 8}}.site-content{flex:1 0 0}}@layer legacy{body,h1,h2,h3,h4{font-family:Google Sans,roboto,arial,helvetica}.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}p+p{margin-top:12px}@media(min-width:600px){.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){.h-c-copy,.rich-text,p{font-size:16px;letter-spacing:0;line-height:1.625}p+p{margin-top:16px}}hr{border:solid #dadce0;border-width:1px 0 0;clear:both;height:0;margin-bottom:19px;margin-top:20px}i{font-style:italic}b{font-weight:700}a{color:#1a73e8;-webkit-text-decoration:none;text-decoration:none}a:visited{color:#7b1fa2}a:focus,a:hover{-webkit-text-decoration:none;text-decoration:none}a:focus{background:#f1f3f4;outline:4px solid rgba(32,33,36,.06)}a img{border:0}ol,ul,ul li ul{margin-left:20px}ol,ul{list-style-position:outside;margin-bottom:20px}ul li ul{margin-bottom:0}li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}@media(min-width:600px){li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){li{font-size:16px;letter-spacing:0;line-height:1.625}}img{-ms-interpolation-mode:bicubic;display:inline-block;height:auto;max-width:100%;vertical-align:middle}select{width:100%}@media(min-width:600px){h1{font-size:38px;letter-spacing:0;line-height:1.1578947368}}@media(min-width:1024px){h1{font-size:56px;letter-spacing:-.5px;line-height:1.1785714286}}h2,h3,h4{font-size:24px;line-height:1.3333333333}@media(min-width:600px){h2{font-size:32px;letter-spacing:0;line-height:1.25}}@media(min-width:1024px){h2{font-size:44px;letter-spacing:-.5px;line-height:1.1818181818}}h3,h4{font-size:20px;line-height:1.4}@media(min-width:600px){h3{font-size:24px;letter-spacing:0;line-height:1.3333333333}}@media(min-width:1024px){h3{font-size:32px;letter-spacing:0;line-height:1.25}}h4{font-size:16px;line-height:1.625}@media(min-width:600px){h4{font-size:16px;letter-spacing:0;line-height:1.625}}@media(min-width:1024px){h4{font-size:22px;letter-spacing:0;line-height:1.3636363636}}a:focus .focusable{outline:1px dotted #212121;outline:5px auto -webkit-focus-ring-color}.rich-text>p{font-size:inherit;line-height:inherit}.uni-progressive-image--blur{filter:blur(4px)}h2{margin-bottom:20px}@media(min-width:1024px){h2{margin-bottom:40px}}h1,h2,h3,h4{-webkit-hyphens:manual;hyphens:manual}a:hover{cursor:pointer}a:focus,a:hover,a:visited{color:#174ea6}a:focus{background:0 0;border-radius:2px;outline:2px solid #174ea6;outline-offset:0}[slot]{display:none}.uni-component-spacing{margin-block-end:60px}@media(min-width:1024px){.uni-component-spacing{margin-block-end:80px}}.h-c-icon--social{fill:#202124;padding:2px;vertical-align:top}.h-c-icon--color-text{fill:#202124}a:visited.kw-button--high-emphasis{background-color:#1a73e8;color:#fff;display:block;padding:13px 24px 11px;text-align:center}a:visited.kw-button--high-emphasis:hover{background-color:#185abc;color:#fff}@media(forced-colors:active){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}@media(prefers-contrast:forced){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}a:visited.kw-button--high-emphasis:active{background-color:#185abc}a:hover .cta{color:#4285f4}a:hover .cta .icon{fill:currentColor;transform:translateX(5px)}a:hover .cta .icon--down{transform:translateX(0)}@keyframes dash{0%{stroke-dasharray:1,200;stroke-dashoffset:0}50%{stroke-dasharray:89,200;stroke-dashoffset:-35px}to{stroke-dasharray:89,200;stroke-dashoffset:-124px}}uni-icon-component{align-items:center;display:inline-flex}uni-portal{display:contents}uni-portal[destination]{display:block}html{--google-font-family:\"Google Sans\",roboto,arial,helvetica;--roboto-font-family:\"Google Sans\",roboto,arial,helvetica;--roboto-mono-font-family:\"Roboto mono\",monospace,arial,helvetica;--noto-color-emoji:\"Noto Color Emoji\",sans-serif;--uni-waze-boing-regular:\"WazeBoingRegular\";font-size:18px}body{word-wrap:break-word;background:#fff;color:#5f6368;cursor:auto;font-family:Google...",
-   "category": "सब",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "published": "2026-12-10T17:06:40Z",
    "likes": 0,
    "hi_src": "gemini"
   }
