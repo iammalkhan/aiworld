@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-12T02:33:03Z",
+ "updated": "2026-12-12T04:25:11Z",
  "sample": false,
  "items": [
+  {
+   "id": "bb875b00fe1e",
+   "title": "TCS ने US हेल्थ इंश्योरेंस कंपनियों के लिए नया AI टूल लॉन्च किया",
+   "summary_hi": "TCS ने अमेरिका की हेल्थ इंश्योरेंस कंपनियों की मदद के लिए एक नया एजेंटिक AI टूल पेश किया है। इस टूल का नाम TCS Payer Competitive Intelligence है। इसे लास वेगास में एक इवेंट के दौरान दिखाया गया। यह सिस्टम सरकारी हेल्थ प्लान के पुराने डेटा और मार्केट के संकेतों का इस्तेमाल करता है। इसकी मदद से कंपनियां अपने कॉम्पिटिटर्स के प्लान, प्रोडक्ट्स और बिड्स का आसानी से एनालिसिस कर पाएंगी। यह टूल इंश्योरेंस सेक्टर के लिए काफी मददगार साबित होगा।",
+   "title_en": "TCS Unveils Agentic AI Tool for US Health Insurers",
+   "summary_en": "Tata Consultancy Services (TCS) has unveiled an agentic artificial intelligence capability to help US health insurers analyse competing plans, products and bids. The company demonstrated the offering, called TCS Payer Competitive Intelligence, at AWS re:Invent 2026 in Las Vegas. TCS said the system combines 20 years of government health plan data with market signals to analyse competing products and benefits across Medicare Advantage, Medicaid, Part D Prescription Drug Plans and Special Needs Plans.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243594553-7dc6d302-8576-41de-85d7-220b296a25ae-gjonyq.webp",
+   "published": "2026-12-12T02:16:30Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f145a51b8554",
    "title": "Thinking Machines ने नया Inkling 2 Mini Base मॉडल किया रिलीज",
@@ -825,20 +839,6 @@
    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
    "published": "2026-12-10T16:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "888f5b9d4708",
-   "title": "AI से कोड लिखवाना कितना सुरक्षित है?",
-   "summary_hi": "आजकल AI कोडिंग असिस्टेंट और एजेंट्स का इस्तेमाल करके काफी सारा प्रोडक्शन कोड तैयार किया जा रहा है। Mend.io की एक नई रिपोर्ट के मुताबिक, कंपनियों में AI का इस्तेमाल तो तेजी से बढ़ा है, लेकिन इसके साथ जुड़ी सिक्योरिटी प्रोसेस उतनी तेजी से डेवलप नहीं हो पाई है। इस रिपोर्ट के लिए सॉफ्टवेयर डेवलपमेंट से जुड़े पांच सौ सिक्योरिटी एक्सपर्ट्स और मैनेजर्स से बात की गई है। यह सर्वे बताता है कि AI के दौर में सिक्योरिटी का गैप बढ़ रहा है।",
-   "title_en": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
-   "summary_en": "AI coding assistants and agents now produce a large share of production code. For most teams, that shift moved faster than the security process around it. A new survey-based report from Mend.io puts numbers on the gap. The 2026 State of AI in AppSec report surveyed 500 security practitioners responsible for software development. All were full-time employees at manager level or above.",
-   "category": "सब",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-scaled.png",
-   "published": "2026-12-10T15:32:23Z",
    "likes": 0,
    "hi_src": "gemini"
   }
