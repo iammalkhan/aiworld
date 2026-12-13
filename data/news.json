@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-13T14:42:12Z",
+ "updated": "2026-12-13T16:03:27Z",
  "sample": false,
  "items": [
+  {
+   "id": "50a2914aad2f",
+   "title": "Nvidia का नया AI टूल कोड को छोटा करने में करेगा मदद",
+   "summary_hi": "Nvidia रिसर्च ने Nanolize नाम का एक नया तरीका पेश किया है। यह AI एजेंट्स का इस्तेमाल करके पुराने और भारी कोडबेस को फिर से बनाता है, जिससे कोड का साइज काफी कम हो जाता है और काम भी पूरा होता है। इसमें एक खास फायरवॉल का इस्तेमाल किया गया है ताकि AI अपना काम सही तरीके से करे। कंपनी ने इस कोड को GitHub पर उपलब्ध करा दिया है, जिससे डेवलपर्स इसका फायदा उठा सकते हैं।",
+   "title_en": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "summary_en": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+   "published": "2026-12-13T15:08:42Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "17d5598f5291",
+   "title": "OpenAI के नए AI मॉडल ने सीखा माइक्रोफिल्म स्कैनर चलाना",
+   "summary_hi": "हिस्टोरियन मार्क हम्फ्रीज ने एक टेस्ट किया जिसमें OpenAI के GPT-6.3 Astra मॉडल ने खुद से माइक्रोफिल्म स्कैनर चलाना सीख लिया। यह AI मॉडल कंप्यूटर का इस्तेमाल करके फोकस और ज़ूम जैसी सेटिंग्स को ठीक कर सकता है और फाइलों के नाम भी रख सकता है। इस काम को सीखने में इसे बहुत कम समय लगा। अब AI एजेंट्स का इस्तेमाल आर्काइव्स में फिजिकल काम करने के लिए किया जा रहा है, जो एक नई शुरुआत है।",
+   "title_en": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+   "summary_en": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+   "published": "2026-12-13T14:35:39Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "82f116f0579b",
    "title": "मुश्किल और खुले काम शायद AI के लिए हमेशा की रुकावट न बनें",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
    "published": "2026-12-11T00:55:42Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "5341a2437fc3",
-   "title": "अमेरिका और चीन के बीच चिप वॉर की असली कहानी",
-   "summary_hi": "अमेरिका इस बात से काफी नाराज है कि एडवांस्ड AI चिप्स चोरी-छिपे चीन पहुंच रहे हैं। हालांकि, इस पूरे मामले में Nvidia का नाम इतना ज्यादा चर्चा में है कि असली मुद्दे पीछे छूट गए हैं। बहस इस बात पर होनी चाहिए कि इन चिप्स को चीन से दूर रखना आखिर क्यों जरूरी है, लेकिन अभी इस पर बहुत कम चर्चा हो रही है। फिलहाल सारा ध्यान केवल चिप्स की तस्करी और कंपनी के इर्द-गिर्द ही घूम रहा है।",
-   "title_en": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-   "summary_en": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters. SECURITY POLITICS THE BIG STORY BUSINESS SCIENCE CULTURE REVIEWS Menu Account Account Newsletters Search Search Louise Matsakis Business Dec 10, 2026 7:00 PM The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle Washington is outraged that advanced AI chips are being smuggled into China.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-   "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
-   "published": "2026-12-11T00:00:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "51f2b3cffcab",
-   "title": "हगिंग फेस पर मल्टी-एजेंट सिस्टम्स को लेकर नया आर्टिकल पब्लिश हुआ",
-   "summary_hi": "हगिंग फेस प्लैटफॉर्म पर बेन बर्टनशॉ और काशिफ रसूल द्वारा एक आर्टिकल पब्लिश किया गया है. इस आर्टिकल का टाइटल \"Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?\" रखा गया है. इसे 11 दिसंबर 2026 को ऑनलाइन पब्लिश किया गया था. इस आर्टिकल में यह सवाल पूछा गया है कि हम किसी मल्टी-एजेंट सिस्टम से आखिर क्या उम्मीद करते हैं. यह पूरा कंटेंट हगिंग फेस के आर्टिकल्स सेक्शन में उपलब्ध है.",
-   "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "summary_en": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? Published December 11, 2026 Update on GitHub Upvote 3 ben burtenshaw burtenshaw Follow Kashif Rasul kashif Follow :last-child]:mb-0\"> What do we expect from a multi-agent system?",
-   "category": "सब",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
-   "published": "2026-12-11T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
