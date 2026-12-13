@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T05:54:17Z",
+ "updated": "2026-12-13T08:06:29Z",
  "sample": false,
  "items": [
+  {
+   "id": "e8e24b71459b",
+   "title": "भारत को ग्लोबल AI मिशन की जरूरत",
+   "summary_hi": "स्मॉलेस्ट AI के CEO सुदर्शन कामथ का कहना है कि भारत को सिर्फ अपने देश के लिए मॉडल बनाने से आगे बढ़ना होगा। उनका मानना है कि भारत को ऐसे एडवांस AI सिस्टम बनाने पर ध्यान देना चाहिए जो दुनिया भर में मुकाबला कर सकें। सिर्फ लोकल भाषा या छोटे कामों के लिए AI बनाने से भारत पीछे रह सकता है। कंपनी को ग्लोबल लेवल पर रिसर्च और नई टेक्नोलॉजी को आगे बढ़ाने की जरूरत है ताकि हम दुनिया के साथ चल सकें।",
+   "title_en": "'India Needs a World AI Mission'",
+   "summary_en": "India needs to look beyond building sovereign models and focus on developing frontier AI systems that can compete globally, according to Sudarshan Kamath, Founder and CEO of Smallest AI . In an exclusive interview with AIM , Kamath says India’s efforts to develop domestic AI capabilities are important, but the country risks falling behind if it focuses too heavily on local use cases, such as Indic language models, rather than pushing the boundaries of AI research.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797136027574-5gp8mk.webp",
+   "published": "2026-12-13T05:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "dbaec41e9d6e",
    "title": "OpenAI ने नया GPT-6.3 Astra मॉडल लॉन्च किया",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
    "published": "2026-12-10T21:14:59Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "73ff39cba79a",
-   "title": "Google ने लॉन्च किए नए Gemini Transcribe मॉडल",
-   "summary_hi": "Google ने अपने नए AI मॉडल Gemini Transcribe 1 और Gemini Transcribe Live 1 को पेश किया है। कंपनी का कहना है कि ये पुराने मॉडल्स के मुकाबले ज्यादा तेज और सटीक काम करते हैं। इन मॉडल्स के इस्तेमाल के लिए अब पहले से कम पैसे खर्च करने होंगे। लाइव मॉडल ने अपनी परफॉरमेंस से बेंचमार्क में अच्छी रैंकिंग हासिल की है और इसमें गलतियां भी काफी कम हो गई हैं। यह अपडेट यूजर्स के लिए काफी फायदेमंद साबित होगा।",
-   "title_en": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "summary_en": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent. The article Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
-   "published": "2026-12-10T20:55:33Z",
    "likes": 0,
    "hi_src": "gemini"
   }
