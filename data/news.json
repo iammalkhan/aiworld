@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T03:38:07Z",
+ "updated": "2026-12-13T05:54:17Z",
  "sample": false,
  "items": [
+  {
+   "id": "dbaec41e9d6e",
+   "title": "OpenAI ने नया GPT-6.3 Astra मॉडल लॉन्च किया",
+   "summary_hi": "OpenAI ने अपना नया फ्लैगशिप मॉडल GPT-6.3 Astra लॉन्च कर दिया है। यह कोडिंग, विजुअल डिजाइन और प्रोफेशनल काम के लिए बनाया गया है। यह मॉडल ChatGPT, Codex और API में उपलब्ध है। कंपनी ने इसे पुरानी कीमत पर ही पेश किया है। डेवलपर्स के लिए इसमें सबसे बड़ा बदलाव 'पर्सिस्टेंट रीजनिंग' फीचर है। इस मोड की मदद से अब AI मॉडल किसी एक समस्या पर लगातार 24 घंटे तक काम कर सकता है।",
+   "title_en": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+   "summary_en": "OpenAI has released GPT-6.3 Astra , its new flagship model for coding, visual design and professional work. GPT-6.3 Astra is a closed-weights model from OpenAI that succeeds GPT-6.2 Astra at the same API price. It ships in ChatGPT, Codex and the API as gpt-6.3-astra . The main change to notice for developers is persistent reasoning. This mode lets the model work on one problem for up to 24 hours.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-4-scaled.png",
+   "published": "2026-12-13T03:17:46Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "bbcc7a3b2793",
    "title": "Cloudflare ने अपना नया AI मॉडल Clef 2 लॉन्च किया",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
    "published": "2026-12-10T20:55:33Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "82d7d52331d0",
-   "title": "Nvidia के बिजनेस मॉडल में बड़ा बदलाव",
-   "summary_hi": "Nvidia के बॉस जेनसेन हुआंग ने अमेरिकी सांसदों को बताया है कि कंपनी अब कुछ खास ग्राहकों को अपने एडवांस AI सिस्टम सीधे नहीं बेचेगी। इस फैसले के बाद कंपनी का अपने ग्राहकों के ऑपरेशंस पर पहले से कहीं ज्यादा कंट्रोल रहेगा। इस बदलाव के जरिए Nvidia अपने बिजनेस मॉडल को पूरी तरह से बदल रही है। अब कंपनी इन सिस्टम्स की बिक्री और इस्तेमाल पर कड़ी नजर रखेगी, जिससे उनके काम करने का तरीका पूरी तरह से बदल जाएगा।",
-   "title_en": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-   "summary_en": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-   "category": "सेफ्टी",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-   "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
-   "published": "2026-12-10T20:31:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
