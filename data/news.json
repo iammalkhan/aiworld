@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T18:20:03Z",
+ "updated": "2026-12-13T20:05:36Z",
  "sample": false,
  "items": [
+  {
+   "id": "11419c66db89",
+   "title": "AI पर बढ़ती निर्भरता को लेकर लोगों में चिंता",
+   "summary_hi": "एन्थ्रोपिक ने दुनिया भर में अपने क्लाउड यूजर्स के बीच एक सर्वे किया है। इस सर्वे में सामने आया है कि बहुत से लोग अब AI पर काफी ज्यादा निर्भर हो गए हैं। कई यूजर्स का मानना है कि वे या उनके आसपास के लोग काम के लिए पूरी तरह AI मॉडल पर टिके हैं। लोगों को सबसे बड़ा डर यह है कि कहीं वे खुद से सोचना और फैसले लेना न भूल जाएं। यह चिंता काफी आम हो गई है।",
+   "title_en": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "summary_en": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+   "published": "2026-12-13T19:15:52Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ffe58033dcf0",
    "title": "Aleph Alpha ने नया Bienenelfe-Mini AI मॉडल लॉन्च किया",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243631740-52b615cb-fca5-454a-bb96-5a3f925f8c77-5mf7y.webp",
    "published": "2026-12-11T06:55:15Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b8b19b03c4de",
-   "title": "प्रैक्टो के फाउंडर शशांक एनडी अब बीमारियों को पहले पकड़ने पर कर रहे काम",
-   "summary_hi": "प्रैक्टो के फाउंडर शशांक एनडी ने एक नया प्रिवेंटिव हेल्थ स्टार्टअप शुरू किया है जिसका नाम सेंट है। शशांक ने बताया कि यह कोई बिजनेस आइडिया नहीं बल्कि एक सवाल से शुरू हुआ है। पिछले साल कैंसर की वजह से उन्होंने अपने तीन करीबियों को खो दिया था। उन्होंने कहा कि हर मामले में बीमारी का पता बहुत देर से चला था। अब वे ऐसी तकनीक पर काम कर रहे हैं जिससे बीमारियों को समय रहते पकड़ा जा सके।",
-   "title_en": "After Practo, Shashank ND Wants to Catch Diseases Before They Strike",
-   "summary_en": "“Cent didn’t start as a business idea for me. It started as a question,” wrote Shashank ND, Founder of Practo , in a LinkedIn post introducing the preventive health startup. “Last year, I lost three people close to me to cancer. And in every case, the disease was discovered far too late,” he added.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1780910130182-l43c8a.webp",
-   "published": "2026-12-11T06:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
