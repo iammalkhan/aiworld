@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T17:19:01Z",
+ "updated": "2026-12-13T18:20:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "ffe58033dcf0",
+   "title": "Aleph Alpha ने नया Bienenelfe-Mini AI मॉडल लॉन्च किया",
+   "summary_hi": "Aleph Alpha कंपनी ने अपना नया AI मॉडल Bienenelfe-Mini रिलीज कर दिया है। यह एक छोटा Mixture-of-Experts मॉडल है जो इंग्लिश और जर्मन भाषा के लिए बनाया गया है। इस मॉडल के वेट्स ओपन हैं और इसे Apache 2.0 लाइसेंस के साथ जारी किया गया है। यह मॉडल कम पावर का इस्तेमाल करता है और इसे आसानी से एक GPU पर चलाया जा सकता है। आप इसके फीचर्स और बाकी जानकारी कंपनी के प्लेटफॉर्म पर जाकर चेक कर सकते हैं।",
+   "title_en": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+   "summary_en": "Aleph Alpha has released Bienenelfe-Mini , a small English-German mixture-of-experts (MoE) model with open weights. It has 11.9B total parameters but activates only 0.65B per token. The license is Apache 2.0. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension . TL;DR Size: 11.9B total, 0.65B active; 262,144-token native context (about 1M by extrapolation) Runs on: 1 GPU.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-1-scaled.png",
+   "published": "2026-12-13T16:54:20Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "392619e752cb",
    "title": "इंटरनेट पर वायरल हो रहे AI वाइकिंग वीडियो के पीछे की सच्चाई",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-startups/after-practo-shashank-nd-wants-to-catch-diseases-before-they-strike",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1780910130182-l43c8a.webp",
    "published": "2026-12-11T06:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1edd7da81253",
-   "title": "वॉइस AI अब भारत की भाषाओं में बात कर रहा है",
-   "summary_hi": "सालों से भारत की डिजिटल दुनिया में ज्यादातर काम अंग्रेजी में ही होते थे। जिन लोगों को अपनी क्षेत्रीय भाषाएं ज्यादा समझ आती थीं, उन्हें अक्सर दूसरों पर निर्भर रहना पड़ता था। लेकिन 2026 में वॉइस AI ने इस अनुभव को पूरी तरह बदल दिया है। अब तकनीक इतनी आसान हो गई है कि ओडिशा का एक किसान भी फोन कॉल के जरिए अपनी ओडिया भाषा में जरूरी सलाह और जानकारी आसानी से ले सकता है।",
-   "title_en": "Voice AI Started Speaking India's Language in 2026",
-   "summary_en": "For years, much of India's digital world has spoken in English. People who were more comfortable in regional languages often had to navigate unfamiliar websites, follow instructions in another language or depend on someone else to access a service. In 2026, voice AI began to change that experience. A farmer in Odisha could receive an advisory over a phone call in Odia.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796904565913-gxz3tj.webp",
-   "published": "2026-12-11T04:21:10Z",
    "likes": 0,
    "hi_src": "gemini"
   }
