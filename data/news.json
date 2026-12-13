@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T12:54:11Z",
+ "updated": "2026-12-13T14:42:12Z",
  "sample": false,
  "items": [
+  {
+   "id": "82f116f0579b",
+   "title": "मुश्किल और खुले काम शायद AI के लिए हमेशा की रुकावट न बनें",
+   "summary_hi": "AI फिलॉसॉफिकल रीजनिंग और लीगल एनालिसिस जैसे कठिन टास्क में भी तेजी से बेहतर हो रहा है. बेंजामिन टॉड के एनालिसिस के मुताबिक, ये सुधार बस बाद में आते हैं. METR के डेटा से पता चलता है कि AI जितने लंबे टास्क संभाल सकता है, उनकी लंबाई हर दो से पांच महीनों में दोगुनी हो जाती है. टॉड सोचते हैं कि AI सिस्टम अपने खुद के लर्निंग एल्गोरिदम को सुधारकर इस प्रोग्रेस को और तेज कर सकते हैं.",
+   "title_en": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+   "summary_en": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms.",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+   "published": "2026-12-13T13:22:12Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cece2a20a764",
    "title": "गूगल का नया AI मॉडल और फोटो एडिटिंग का बदलता दौर",
@@ -824,20 +838,6 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/training-swarms-part-2",
    "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
-   "published": "2026-12-11T00:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e9e709dd7903",
-   "title": "मोज़िला ने GPT-6 साइबर का इस्तेमाल करके ढूंढे फायरफॉक्स के बग्स",
-   "summary_hi": "मोज़िला ने अपने ब्राउज़र फायरफॉक्स में कमियां ढूंढने के लिए GPT-6 साइबर का इस्तेमाल किया है। कंपनी ने एक खास वर्कफ़्लो बनाया, जिसकी मदद से उन्होंने कुछ ही हफ्तों में कई बग्स का पता लगा लिया। इनमें से कुछ बग्स काफी गंभीर भी थे। अब मोज़िला के इंजीनियर्स इन सभी फाइंडिंग्स को चेक कर रहे हैं और सुधार करने के बाद ही इन्हें यूज़र्स के लिए जारी किया जाएगा। यह तकनीक ब्राउज़र को और भी सुरक्षित बनाने में मदद कर रही है।",
-   "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "summary_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 11, 2026 Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.",
-   "category": "मॉडल्स",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-11T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
