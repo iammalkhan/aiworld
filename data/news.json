@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T01:36:36Z",
+ "updated": "2026-12-13T03:38:07Z",
  "sample": false,
  "items": [
+  {
+   "id": "bbcc7a3b2793",
+   "title": "Cloudflare ने अपना नया AI मॉडल Clef 2 लॉन्च किया",
+   "summary_hi": "Cloudflare ने अपना नया ओपन-वेट डिसीजन मॉडल Clef 2 लॉन्च कर दिया है। यह मॉडल अब कंपनी के Workers AI प्लेटफॉर्म पर उपलब्ध है। डेवलपर्स इसे Apache 2.0 लाइसेंस के साथ Hugging Face से एक्सेस कर सकते हैं। यह नया मॉडल पहले वाले Clef के मुकाबले ज्यादा सटीक जवाब देता है, जिससे डेवलपर्स को अपने कोड में सही फैसले लेने में मदद मिलती है। आप GPULeaderboard के जरिए इसके सभी फीचर्स और डिप्लॉयमेंट के तरीके देख सकते हैं।",
+   "title_en": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+   "summary_en": "Cloudflare has released Clef 2 , the second generation of its open-weight decision models. The Cloudflare Clef 2 decision model is live on Workers AI as @cf/cloudflare/clef-2 . It ships under Apache 2.0 with weights on Hugging Face . Developers get typed answers their code can branch on, with better accuracy than the first Clef. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension .",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-3-scaled.png",
+   "published": "2026-12-13T02:41:28Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1092c7a737a3",
    "title": "गूगल ने मर्सर के साथ काम रोका",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
    "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
    "published": "2026-12-10T20:31:32Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "875c3a8dc0ba",
-   "title": "Anthropic ने Claude Duet को 150 से ज्यादा देशों में किया लॉन्च",
-   "summary_hi": "Anthropic ने अपने AI वर्क एजेंट Claude Duet से वेटलिस्ट हटा दी है। अब इसे 150 से ज्यादा देशों में इस्तेमाल किया जा सकता है। यह नया मॉडल Claude Opus 5.5 पर काम करता है और इसमें अपना क्लाउड ब्राउज़र भी दिया गया है। यह टूल हजारों ऐप्स के साथ आसानी से कनेक्ट हो जाता है। हालांकि, अभी यूरोप, यूके और स्विट्जरलैंड के यूजर्स के लिए यह सुविधा उपलब्ध नहीं है। कंपनी ने इसे सभी के लिए आसान बना दिया है।",
-   "title_en": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-   "summary_en": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are still left out for now. The article Anthropic officially launches Claude Duet in more than 150 countries without a waitlist appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
-   "published": "2026-12-10T20:20:21Z",
    "likes": 0,
    "hi_src": "gemini"
   }
