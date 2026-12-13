@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-13T09:59:29Z",
+ "updated": "2026-12-13T11:34:09Z",
  "sample": false,
  "items": [
+  {
+   "id": "fb9c112c4b00",
+   "title": "AI एजेंट्स को बेहतर बनाने के लिए मैनेजमेंट रिसर्च का इस्तेमाल",
+   "summary_hi": "स्टैनफोर्ड के रिसर्चर्स अब AI एजेंट्स की टीम बनाने के लिए दशकों पुरानी मैनेजमेंट रिसर्च का इस्तेमाल कर रहे हैं। शुरुआती टेस्ट में देखा गया कि जब एजेंट्स ने ऑर्गेनाइजेशनल रिसर्च के सिद्धांतों पर काम किया, तो उन्होंने मुश्किल मैथ प्रॉब्लम्स को कहीं बेहतर तरीके से सॉल्व किया। हालांकि, अकेले काम करने वाले एजेंट्स के मुकाबले इस सिस्टम को चलाने का खर्च काफी ज्यादा आया है। अब एक्सपर्ट्स इस बात पर काम कर रहे हैं कि कैसे इस मॉडल को बेहतर बनाया जाए।",
+   "title_en": "How decades of human management research could guide the design of AI agent teams",
+   "summary_en": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team.",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+   "published": "2026-12-13T10:41:16Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "0cbb7db22e60",
+   "title": "Google DeepMind ने AlphaFold Kinome लॉन्च किया",
+   "summary_hi": "Google DeepMind ने AlphaFold 3 पर आधारित नया मॉडल AlphaFold Kinome पेश किया है। यह मॉडल यह प्रेडिक्ट करता है कि कौन सा काइनेज प्रोटीन साइट पर फॉस्फेट टैग जोड़ता है। कंपनी ने 6 प्रजातियों के लिए लाखों प्रेडिक्शन डेटाबेस में जारी किए हैं। इस टूल की मदद से कंप्यूटेशनल बायोलॉजिस्ट्स के लिए लैब में होने वाली महंगी रिसर्च आसान हो जाएगी। अब उन्हें किसी भी प्रोटीन के लिए सीधे एक शॉर्टलिस्ट मिल जाएगी, जिससे उनका काफी समय और मेहनत बच सकेगी।",
+   "title_en": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+   "summary_en": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score. The research team released 154,683,151 predictions across 6 species in the AlphaFold Database . For computational biologists, this turns a costly wet-lab search into a ranked shortlist.",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-2-scaled.png",
+   "published": "2026-12-13T10:25:40Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "e8e24b71459b",
    "title": "भारत को ग्लोबल AI मिशन की जरूरत",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-10T21:28:16Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7c0c07d53168",
-   "title": "Nvidia के CEO जेनसेन हुआंग का चिप डायवर्जन रोकने का प्लान",
-   "summary_hi": "Nvidia के CEO जेनसेन हुआंग इस महीने तीसरी बार कांग्रेस के सामने पेश हुए। उन्होंने बताया कि उनकी कंपनी अपने बिजनेस मॉडल में कुछ जरूरी बदलाव कर रही है। हुआंग का मानना है कि इन बदलावों से अमेरिका की नेशनल सिक्योरिटी को बेहतर सुरक्षा मिलेगी। कंपनी का मुख्य मकसद यह सुनिश्चित करना है कि उनके चिप्स का गलत इस्तेमाल न हो और उन्हें सही तरीके से मैनेज किया जा सके। इस कदम से चिप डायवर्जन की समस्या को रोकने में मदद मिलेगी।",
-   "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "summary_en": "The embattled Nvidia CEO testified in Congress for the third time this month. Here is Jensen Huang’s plan to stop Nvidia chip diversion Amanda Silberling 1:20 PM PST · December 10, 2026 In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security.",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-   "published": "2026-12-10T21:20:03Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8163b3f10519",
-   "title": "गूगल के इंजीनियर ने इस्तीफा दिया",
-   "summary_hi": "गूगल में 14 साल तक काम करने वाले इंजीनियर जेफ क्लिंगर ने कंपनी से इस्तीफा दे दिया है। उन्होंने कंपनी के काम करने के तरीके पर सवाल उठाए हैं। जेफ का कहना है कि कंपनी AI को लेकर बहुत जल्दबाजी कर रही है, जो सुरक्षित नहीं है। इसके अलावा, उन्होंने AI वेपन्स बनाने के मामले में कंपनी के बदले हुए रुख पर भी चिंता जताई है। उन्होंने इन सब वजहों से सार्वजनिक रूप से अपना इस्तीफा देने का फैसला किया है।",
-   "title_en": "Google engineer resigns over ‘reckless pace of AI development’",
-   "summary_en": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\" Google engineer resigns over ‘reckless pace of AI development’ Rebecca Bellan 1:14 PM PST · December 10, 2026 Jeff Klinger, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns.",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-   "published": "2026-12-10T21:14:59Z",
    "likes": 0,
    "hi_src": "gemini"
   }
