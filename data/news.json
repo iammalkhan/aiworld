@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-13T20:05:36Z",
+ "updated": "2026-12-13T21:11:36Z",
  "sample": false,
  "items": [
+  {
+   "id": "602f3ea3b04b",
+   "title": "Claude के यूजर्स की सबसे बड़ी मांग AI सेफ्टी है",
+   "summary_hi": "कंपनी एंथ्रोपिक ने अपने क्लाउड और क्लाउड कोड यूजर्स के बीच एक सर्वे किया है। इस सर्वे में कंपनी ने लोगों से पूछा कि AI ने उनकी जिंदगी पर कैसा असर डाला है और वे कंपनी से क्या उम्मीद रखते हैं। सर्वे के नतीजों से पता चला है कि यूजर्स की सबसे बड़ी मांग AI सेफ्टी को लेकर है। कंपनी ने इन यूजर्स से उनके अनुभव और सुझावों के बारे में विस्तार से जानकारी ली है।",
+   "title_en": "Claude users’ biggest request is AI safety",
+   "summary_en": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. Claude users’ biggest request is AI safety Anthony Ha 11:33 AM PST · December 13, 2026 Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "published": "2026-12-13T19:33:17Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "11419c66db89",
    "title": "AI पर बढ़ती निर्भरता को लेकर लोगों में चिंता",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
    "published": "2026-12-11T07:41:20Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "be7d9d390157",
-   "title": "OpenAI का नया मॉडल मॉलिक्यूलर लैब के काम को करेगा आसान",
-   "summary_hi": "OpenAI ने अपना नया GPT-6.2 Astra मॉडल पेश किया है। यह मॉडल cryo-EM डेटा से मॉलिक्यूलर स्ट्रक्चर को बहुत तेजी से तैयार कर सकता है। कंपनी ने Ligo Biosciences के साथ मिलकर CryoAnalysisBench नाम का एक नया टेस्ट भी बनाया है। इससे यह पता चलता है कि AI वैज्ञानिक रिसर्च में कितनी मदद कर सकता है। यह तकनीक वैज्ञानिकों को बर्फ की पतली परत में मॉलिक्यूल्स की इमेज लेकर उन्हें समझने में मदद करती है।",
-   "title_en": "OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours",
-   "summary_en": "OpenAI has claimed that its GPT-6.2 Astra model can reconstruct molecular structures from cryo-electron microscopy (cryo-EM) data, producing results comparable to those of human experts on several benchmark tasks. The company introduced CryoAnalysisBench, a benchmark developed with Ligo Biosciences to test how well AI agents can help scientists analyse molecular structures. Cryo-EM is a technique that allows scientists to study biological molecules by imaging them in a thin layer of ice.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243631740-52b615cb-fca5-454a-bb96-5a3f925f8c77-5mf7y.webp",
-   "published": "2026-12-11T06:55:15Z",
    "likes": 0,
    "hi_src": "gemini"
   }
