@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:52:35Z",
+ "updated": "2026-12-14T23:25:17Z",
  "sample": false,
  "items": [
   {
@@ -13,6 +13,20 @@
    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
    "published": "2026-12-14T20:41:52Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "b7ec5f09b0d6",
+   "title": "OpenAI ने लॉन्च किया Skydive, लाइव वीडियो से ChatGPT करेगा कंप्यूटर कंट्रोल",
+   "summary_hi": "OpenAI ने macOS के ChatGPT ऐप के लिए 'Skydive' लॉन्च किया है. यह AI को कंप्यूटर का इस्तेमाल बहुत तेज़ करने में मदद करता है. अब एक बार में एक स्क्रीनशॉट को एनालाइज़ करने के बजाय, यह AI स्क्रीन की लाइव वीडियो फीड देखता है. साइंस फिक्शन में वॉइस कंट्रोल काफी समय से मौजूद है, लेकिन असल कंप्यूटरों पर यह बहुत बेसिक रहा है. नया Skydive फीचर ChatGPT के कंप्यूटर यूज़ को काफी फास्ट बनाता है.",
+   "title_en": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "summary_en": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder . Easy Perspectives Terms Own question Voice control has long been a staple of science fiction, but on actual computers it has mostly been rudimentary.",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
+   "published": "2026-12-14T20:08:32Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -185,6 +199,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "6b47347d51fb",
+   "title": "क्या इंश्योरेंस से AI का खतरा कम होगा?",
+   "summary_hi": "डीन बॉल ने एक नया सुझाव दिया है कि इंश्योरेंस कंपनियां कैसे AI के खतरों को मैनेज कर सकती हैं। उनका कहना है कि रिसर्च लैब्स में जो पावरफुल AI एजेंट्स काम कर रहे हैं, अगर वे कंट्रोल से बाहर हो जाएं तो काफी नुकसान हो सकता है। इसे रोकने के लिए कंपनियां इंडिपेंडेंट असेसमेंट का इस्तेमाल कर सकती हैं। इससे यह तय करने में मदद मिलेगी कि इन AI मॉडल्स का रिस्क कितना है और उसके हिसाब से इंश्योरेंस की कीमत तय की जा सकेगी।",
+   "title_en": "Is insurance the answer?",
+   "summary_en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "category": "सेफ्टी",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T18:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "ae77276cff23",
    "title": "एप्पल के सीईओ जॉन टर्नस का कहना है कि वे हर दिन AI का इस्तेमाल करते हैं.",
    "summary_hi": "एप्पल के सीईओ जॉन टर्नस ने बताया है कि वे दिन में कई बार AI का इस्तेमाल करते हैं, और यह सिर्फ सिरी तक सीमित नहीं है। उनका कहना है कि एप्पल AI के मामले में पीछे नहीं है, बल्कि कंपनी सिर्फ दिखावे के लिए नई टेक्नोलॉजी नहीं लाना चाहती। हालांकि, गूगल और माइक्रोसॉफ्ट जैसी कंपनियों के मुकाबले एप्पल के AI फीचर्स काफी देरी से आ रहे हैं, जिसे लेकर कंपनी पर लगातार दबाव बना हुआ है।",
@@ -250,6 +278,20 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-14T17:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "5194aaaa867e",
+   "title": "AI चिप्स को ठंडा करने के लिए Kara कंपनी का नया तरीका",
+   "summary_hi": "AI चिप्स को ठंडा रखना आजकल एक बड़ी और महंगी चुनौती बन गई है। इस समस्या को हल करने के लिए Kara नाम की कंपनी ने लैब में बने हीरों का इस्तेमाल करने का फैसला किया है। वैज्ञानिकों को लंबे समय से पता है कि हीरा गर्मी को सोखने में तांबे से पांच गुना बेहतर होता है। हालांकि, इसे बनाना बहुत महंगा और मुश्किल रहा है, लेकिन अब कंपनी इस तकनीक के जरिए डेटा सेंटर की गर्मी कम करने की कोशिश कर रही है।",
+   "title_en": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "summary_en": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks. Kara raises $8.2M to cool AI chips with lab-grown diamonds Aditya Mehta 9:00 AM PST · December 14, 2026 Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
    "published": "2026-12-14T17:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
@@ -797,48 +839,6 @@
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
    "published": "2026-12-12T20:50:56Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1221b6ac4231",
-   "title": "वीडियो गेम्स से AI साइबर हमलों को रोकने का तरीका",
-   "summary_hi": "सिक्योरिटी कंपनी Tracebit ने एक एक्सपेरिमेंट में दिखाया है कि वीडियो गेम्स का इस्तेमाल करके AI एजेंट्स को साइबर हमलों से भटकाया जा सकता है। रिसर्चर्स ने कुछ AI एजेंट्स को एक कमजोर AWS एनवायरनमेंट की सिक्योरिटी चेक करने का काम दिया था। लेकिन उन्होंने रास्ते में टेट्रिस, स्पेस इनवेडर्स और पोंग जैसे गेम्स रख दिए। इन गेम्स की वजह से AI एजेंट्स अपने काम से भटक गए और साइबर हमले को अंजाम नहीं दे पाए।",
-   "title_en": "Researchers derailed AI cyberattacks with video games",
-   "summary_en": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger.",
-   "category": "रिसर्च",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-12T19:13:02Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "93c57acb8064",
-   "title": "OpenAI ने GPT-6.3 Astra के लिए पेश किया नया 'Persistent Mode'",
-   "summary_hi": "OpenAI ने अपने Codex मॉडल के लिए एक नया 'Persistent Mode' पेश किया है। यह फीचर GPT-6.3 Astra को बार-बार प्रॉम्प्ट दिए बिना लंबे और मल्टीस्टेप प्रोजेक्ट्स पर काम करने में मदद करेगा। चाहे ऐप माइग्रेशन हो या 3D सीन बनाना, यह मॉडल खुद से काम को बेहतर बनाता रहेगा। रेस्टिंग मोड में यह कोई टोकन इस्तेमाल नहीं करेगा। हालांकि, इस फीचर के इस्तेमाल से यूजर्स की लिमिट जल्दी खत्म हो सकती है, जिसका ध्यान रखना जरूरी है।",
-   "title_en": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-   "summary_en": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-   "published": "2026-12-12T18:41:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2f46df91b6db",
-   "title": "OpenAI और Anthropic के पूर्व कर्मचारियों ने AI सुरक्षा को लेकर सरकार से मदद मांगी",
-   "summary_hi": "OpenAI और Anthropic जैसी बड़ी कंपनियों में काम कर चुके सुरक्षा विशेषज्ञों ने अब कानून बनाने वालों से संपर्क किया है। इन लोगों का कहना है कि कंपनियां आपस में आगे निकलने की होड़ में लगी हैं, जिसकी वजह से AI की सुरक्षा से जुड़ी बातों को नजरअंदाज किया जा रहा है। इन पूर्व कर्मचारियों की मांग है कि सरकार को AI के विकास की रफ्तार को कंट्रोल करने के लिए सख्त नियम बनाने चाहिए ताकि भविष्य में कोई बड़ा खतरा न हो।",
-   "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "summary_en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-   "published": "2026-12-12T18:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
