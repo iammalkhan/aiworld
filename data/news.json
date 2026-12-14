@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14T04:31:59Z",
+ "updated": "2026-12-14T06:44:13Z",
  "sample": false,
  "items": [
+  {
+   "id": "ea9f3e0c2aed",
+   "title": "एंटरप्राइज AI एजेंट्स के लिए यह साल रहा खास, अब आगे की चुनौती बड़ी है",
+   "summary_hi": "रायनएयर अपनी बेहतरीन ऑपरेशनल प्लानिंग और कम खर्च में काम करने के लिए जानी जाती है। यूरोप की यह सबसे बड़ी एयरलाइन अब कस्टमर सर्विस की बड़ी समस्या से जूझ रही है। कंपनी का वर्चुअल असिस्टेंट यानी चैटबॉट पहले पुराने और फिक्स्ड जवाब देता था। इस वजह से कस्टमर्स को काफी परेशानी होती थी और वे बातचीत बीच में ही छोड़ देते थे। अब कंपनी के लिए अपने AI मॉडल को बेहतर बनाना एक बड़ी चुनौती बन गया है।",
+   "title_en": "Enterprise AI Agents Had Their Breakout Year. Now Comes the Hard Part",
+   "summary_en": "Ryanair may be known for its ruthless operational discipline and mastery of unit economics, but the airline—Europe’s largest, serving more than 200 million passengers annually—has been facing a growing customer service problem. Most of its support was handled by its virtual assistant. However, the chatbot relied on static responses, which often left customers frustrated and led them to abandon conversations.",
+   "category": "कंपनियां",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797220691923-j8m1te.webp",
+   "published": "2026-12-14T04:31:52Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "602f3ea3b04b",
    "title": "Claude के यूजर्स की सबसे बड़ी मांग AI सेफ्टी है",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769095169264-e29c7c22-3e12-4cc7-9ba3-90626749c728-eg3ex.webp",
    "published": "2026-12-11T07:56:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "63f70c8cec8d",
-   "title": "वॉट्सऐप से हटाए जाने से पहले AI एजेंट Instinct ने रोल आउट किया अपना ऐप",
-   "summary_hi": "फेसबुक की पैरेंट कंपनी मेटा का मैसेजिंग ऐप वॉट्सऐप एक बार फिर सख्त कदम उठा रहा है. वॉट्सऐप ने पहले भी जनरल पर्पस AI चैटबॉट्स पर पाबंदियां लगाई थीं और अब यह AI एजेंट्स पर सख्ती कर रहा है. वॉट्सऐप से हटाए जाने से पहले AI एजेंट Instinct ने अपना खुद का ऐप रोल आउट कर दिया है. वॉट्सऐप से बाहर किए जाने वाले AI एजेंट्स में सिर्फ Instinct ही नहीं है बल्कि Twin जैसे स्टार्टअप्स भी शामिल हैं.",
-   "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "summary_en": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too. AI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta 11:41 PM PST · December 10, 2026 WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
-   "published": "2026-12-11T07:41:20Z",
    "likes": 0,
    "hi_src": "gemini"
   }
