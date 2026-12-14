@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-14T06:44:13Z",
+ "updated": "2026-12-14T09:14:59Z",
  "sample": false,
  "items": [
+  {
+   "id": "320cb73072c6",
+   "title": "ओपनएआई तेलंगाना में AI डेटा सेंटर के लिए करेगी बड़ा निवेश",
+   "summary_hi": "ओपनएआई तेलंगाना में AI कंप्यूटिंग और डेटा सेंटर इंफ्रास्ट्रक्चर के लिए इन्वेस्टमेंट रोडमैप तैयार करने जा रही है. यह कदम कंपनी के डेलिगेशन और मुख्यमंत्री ए रेवंत रेड्डी के बीच मीटिंग के बाद आया है. इस डेलिगेशन को सीटीओ फॉर कंप्यूट उदय रुद्दारराजू लीड कर रहे थे. तेलंगाना सीएमओ ने X पर शेयर किए बयान में बताया कि बातचीत AI के फ्यूचर, ग्लोबल इंफ्रास्ट्रक्चर और टेक्नोलॉजी इकोसिस्टम में तेलंगाना की स्थिति मजबूत करने के अवसरों पर केंद्रित थी.",
+   "title_en": "OpenAI Eyes Telangana for Major AI Data Centre Push",
+   "summary_en": "OpenAI is set to formalise an investment roadmap for artificial intelligence (AI) computing and data centre infrastructure in Telangana, following a meeting between a company delegation led by CTO for Compute Uday Ruddaraju and Telangana Chief Minister A Revanth Reddy. According to a statement shared by the Telangana chief minister's office (CMO) on X, the discussions focused on the future of AI, global AI infrastructure, and the opportunities for Telangana to strengthen its position in the emerging technology ecosystem.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797229655712-zjod4w.png",
+   "published": "2026-12-14T06:38:46Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "904c4878b00a",
+   "title": "नोएडा की अल्फाड्रॉइड ने 5 मेड-इन-इंडिया रोबोट्स के साथ वेयरहाउस ऑटोमेशन में एंट्री की",
+   "summary_hi": "नोएडा की फिजिकल AI और रोबोटिक्स कंपनी अल्फाड्रॉइड ने वेयरहाउस और फैक्ट्रियों के लिए 5 रोबोट्स लॉन्च किए हैं. इनमें ऑटोनामस फॉर्क्लिफ्ट्स, लिफ्टर्स, सॉर्टिंग रोबोट्स और हैवी-लोड हॉलर्स शामिल हैं. कंपनी का मकसद वेयरहाउस, फैक्ट्रियों और डिस्ट्रीब्यूशन सेंटर्स में सामान के मूवमेंट को ऑटोमेट करना है. यह अल्फाड्रॉइड की हेल्थकेयर और हॉस्पिटैलिटी से आगे इंट्रालॉजिस्टिक्स में एंट्री को दर्शाता है. साल 2022 में बनी इस कंपनी ने भारत भर के अस्पतालों और होटलों में अपने रोबोट्स तैनात किए हैं.",
+   "title_en": "Noida's Alphadroid Enters Warehouse Automation With 5 Indian-Made Robots",
+   "summary_en": "Alphadroid, a Noida-based Physical AI and robotics company, has launched five robots for warehouses and factories. The portfolio includes autonomous forklifts, lifters, sorting robots and heavy-load haulers. With this, the company aims to automate the movement of goods across warehouses, factories and distribution centres. The launch marks Alphadroid's entry into intralogistics, extending its operations beyond healthcare and hospitality. Founded in 2022, the company has deployed robots in hospitals and hotels across India.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797229743341-6kd6.webp",
+   "published": "2026-12-14T06:34:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ea9f3e0c2aed",
    "title": "एंटरप्राइज AI एजेंट्स के लिए यह साल रहा खास, अब आगे की चुनौती बड़ी है",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-11T09:07:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3b65e2dfdfb8",
-   "title": "GoDaddy ने Google Gemini में डोमेन ढूँढने और रजिस्टर करने की सुविधा शुरू की.",
-   "summary_hi": "डोमेन रजिस्ट्रार कंपनी GoDaddy ने Google के AI असिस्टेंट Gemini में एक कनेक्टेड ऐप लॉन्च की है. यह फीचर यूज़र्स के बिज़नेस आइडिया के हिसाब से डोमेन नेम सुझाता है. अपने आइडिया को बताने के बाद, ऐप रियल-टाइम में डोमेन नेम की उपलब्धता चेक करता है. फिर यह यूज़र्स को GoDaddy पर नाम रजिस्टर करने के लिए लिंक देता है. जो यूज़र्स सुझावों से संतुष्ट नहीं हैं, वे छोटे नाम या अलग डोमेन एक्सटेंशन मांगकर रिज़ल्ट्स सुधार सकते हैं.",
-   "title_en": "GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains",
-   "summary_en": "Domain registrar giant GoDaddy has launched a connected app built into Google's AI assistant Gemini. The Gemini-powered feature can suggest domain names tailored to users' business ideas. After users describe their ideas, the app checks the suggested names for availability in real-time and then gives users a link to register the chosen name on GoDaddy. Users who are not satisfied with the suggestions can refine the results by asking for shorter names or different domain extensions.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/godaddy-launches-connected-app-in-google-gemini-suggesting-domain-names",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768998499774-349ba786-e12e-4cda-9853-d42b298ee25b-ttfdg.webp",
-   "published": "2026-12-11T08:37:09Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "cd39ef3551e2",
-   "title": "वॉट्सऐप पर पाबंदी के बाद दूसरे प्लेटफॉर्म्स पर जा रहा है AI असिस्टेंट इंस्टिंक्ट",
-   "summary_hi": "मेटा द्वारा वॉट्सऐप पर थर्ड-पार्टी AI असिस्टेंट्स के इस्तेमाल पर पाबंदियों के ऐलान के बाद, AI पर्सनल असिस्टेंट इंस्टिंक्ट दूसरे मैसेजिंग प्लेटफॉर्म्स पर विस्तार कर रहा है. इसके फाउंडर नोआ शिन के मुताबिक, यह नियम 14 दिसंबर से लागू होगा. शिन ने X पर कहा कि यूरोप, ब्राजील और तुर्की में इंस्टिंक्ट वॉट्सऐप पर उपलब्ध रहेगा. अन्य प्रभावित बाजारों के यूजर्स इसे सिग्नल, टेलीग्राम, रिच कम्युनिकेशन सर्विसेज (RCS) और इसके डेडिकेटेड मोबाइल ऐप के जरिए एक्सेस कर सकते हैं.",
-   "title_en": "Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants",
-   "summary_en": "Instinct, an AI personal assistant , is expanding to other messaging platforms after Meta announced restrictions on how third-party AI assistants can use WhatsApp. The restrictions will take effect on December 14, according to Instinct founder Noah Shinn. Shinn said on X that Instinct would remain available on WhatsApp in Europe, Brazil, and Turkey. Users in other affected markets can access the assistant through Signal, Telegram, Rich Communication Services (RCS), and its dedicated mobile apps.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/instinct-moves-to-signal-telegram-and-rcs-as-meta-restricts-whatsapp-access",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769095169264-e29c7c22-3e12-4cc7-9ba3-90626749c728-eg3ex.webp",
-   "published": "2026-12-11T07:56:58Z",
    "likes": 0,
    "hi_src": "gemini"
   }
