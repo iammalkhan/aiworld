@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14T20:26:26Z",
+ "updated": "2026-12-14T21:52:35Z",
  "sample": false,
  "items": [
+  {
+   "id": "84ba1eb00f30",
+   "title": "Perplexity AI की वैल्यूएशन में भारी उछाल",
+   "summary_hi": "AI कंपनी Perplexity ने अपनी नई फंडिंग राउंड पूरी कर ली है। कंपनी के CEO अरविंद श्रीनिवास ने बताया कि अब उनकी कंपनी की वैल्यूएशन काफी बढ़ गई है। इस राउंड में Nvidia ने भी बड़ा निवेश किया है। Perplexity का फोकस अब एंटरप्राइज AI पर है और यह रणनीति काफी काम कर रही है। हालांकि, कंपनी ने इस बार जुटाई गई कुल रकम का खुलासा नहीं किया है, लेकिन यह खबर टेक जगत के लिए काफी बड़ी मानी जा रही है।",
+   "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+   "summary_en": "Perplexity's pivot to enterprise AI is working. In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+   "published": "2026-12-14T20:41:52Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "596894ac2d3e",
    "title": "OpenAI और NORAD ने मिलकर पेश किया सांता का खास अनुभव",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
    "published": "2026-12-12T18:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "77edadc1211c",
-   "title": "OpenAI की कमाई की रफ्तार धीमी हुई",
-   "summary_hi": "एक नई रिपोर्ट के मुताबिक, OpenAI की कमाई में काफी गिरावट देखी गई है। कंपनी नवंबर महीने में अपने तय किए गए रेवेन्यू टारगेट्स को पूरा नहीं कर पाई है। गर्मियों और शुरुआती ऑटम के मुकाबले अब कंपनी की ग्रोथ काफी धीमी हो गई है। OpenAI के एंटरप्राइज प्रोडक्ट की बिक्री उम्मीद से कम रही है। इसके अलावा, कंज्यूमर सब्सक्रिप्शन और बड़े एडवर्टाइजर्स से मिलने वाले रेवेन्यू में भी कंपनी को काफी मुश्किलों का सामना करना पड़ रहा है।",
-   "title_en": "OpenAI reportedly sees major revenue slowdown",
-   "summary_en": "OpenAI reportedly missed most of its revenue targets in November. OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal . For example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Consumer subscriptions also reportedly fell short of goals, and the company also struggled to grow spending from large advertisers.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-   "published": "2026-12-12T17:27:55Z",
    "likes": 0,
    "hi_src": "gemini"
   }
