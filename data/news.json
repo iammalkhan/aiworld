@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-15T22:02:21Z",
+ "updated": "2026-12-15T23:27:36Z",
  "sample": false,
  "items": [
+  {
+   "id": "940236a6ee9b",
+   "title": "Mac पर अब फ्री में इस्तेमाल करें Gemini का कंप्यूटर फीचर",
+   "summary_hi": "Google ने अपने macOS वाले Gemini ऐप में एक नया फीचर पेश किया है। अब आप अपने Mac पर Gemini की मदद से कंप्यूटर से जुड़े बोरिंग और बार-बार किए जाने वाले कामों को आसानी से करवा सकते हैं। कंपनी ने इस कंप्यूटर यूज फीचर को सभी यूजर्स के लिए बिल्कुल फ्री कर दिया है। इससे अब डेस्कटॉप पर काम करना काफी आसान हो जाएगा और आप अपने जरूरी कामों को जल्दी पूरा कर पाएंगे।",
+   "title_en": "Gemini’s computer use is now free on Mac",
+   "summary_en": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-15T21:45:14Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "43f118581d7a",
+   "title": "Nvidia ने अपना पहला ओपन वेट डिसीजन मॉडल लॉन्च किया",
+   "summary_hi": "Nvidia ने अपना पहला ओपन वेट डिसीजन मॉडल पेश कर दिया है। कंपनी के सीईओ को लेकर चल रही चर्चाओं के बीच, Nvidia की टीम लगातार नए प्रोडक्ट्स पर काम कर रही है। यह नया मॉडल मार्केट में मौजूद अन्य मॉडल्स को टक्कर देने के लिए लाया गया है। कंपनी का यह कदम साबित करता है कि वे AI के क्षेत्र में अपनी पकड़ मजबूत बनाए रखना चाहते हैं। Nvidia की यह नई पेशकश टेक्नोलॉजी की दुनिया में काफी महत्वपूर्ण मानी जा रही है।",
+   "title_en": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "summary_en": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model. Nvidia is latest to challenge Jev with its first open weight decision model Julie Bort 1:34 PM PST · December 15, 2026 While much of the world is still pondering the Nvidia CEO’s spectacular fall from grace , its employees remain working away, shipping products.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
+   "published": "2026-12-15T21:34:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "4c8e7aa07bec",
    "title": "न्यूयॉर्क टाइम्स ने गूगल के साथ किया एआई डील",
@@ -591,6 +619,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "ff2380d1c077",
+   "title": "Gemini Decision 2: एक नया AI मॉडल",
+   "summary_hi": "गूगल ने अपना नया AI मॉडल Gemini Decision 2 पेश किया है। यह एक फ्रंटियर डिसीजन मॉडल है जिसे खास तौर पर बेहतर फैसले लेने की क्षमता के लिए तैयार किया गया है। कंपनी का कहना है कि यह मॉडल जटिल डेटा को समझने और उस पर सटीक निर्णय लेने में सक्षम है। AI की दुनिया में यह एक बड़ा कदम माना जा रहा है। आने वाले समय में यह मॉडल कई तरह के डिजिटल कामों को आसान बना सकता है।",
+   "title_en": "Gemini Decision 2: A frontier decision model",
+   "summary_en": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --card-draw-percent{inherits:false;initial-value:.1%;syntax:\" \"}@property --card-border-gradient-angle{inherits:false;initial-value:83deg;syntax:\" \"}@property --gradient-angle{inherits:false;initial-value:145deg;syntax:\" \"}@property --card-color-1{inherits:false;initial-value:#4285f4;syntax:\" \"}@property --card-color-2{inherits:false;initial-value:#ea4335;syntax:\" \"}@property --card-color-3{inherits:false;initial-value:#fbbc04;syntax:\" \"}@property --card-color-4{inherits:false;initial-value:#34a853;syntax:\" \"}@layer base, legacy, legacy-overrides, tokens, components, pages, themes;@layer base{html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;font-family:sans-serif}body{display:flex;flex-direction:column;margin:0;min-height:100vh;overflow-x:hidden}article,details,footer,header,main,nav,section,summary{display:block}sup,video{vertical-align:initial}video{display:inline-block}a{background:0 0}a:active,a:hover,main{outline:0}b{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;font-weight:700}h1{font-size:2em}small{font-size:80%}sup{font-size:75%;line-height:0;position:relative;top:-.5em}img{border:0}svg:not(:root){overflow:hidden}hr{box-sizing:initial;height:0}button,input,select{color:inherit;font:inherit;margin:0}button{-webkit-appearance:button;-moz-appearance:button;appearance:button;cursor:pointer;overflow:visible}button,select{text-transform:none}button[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{-webkit-hyphens:none;hyphens:none;line-height:normal}input[type=search]{-webkit-appearance:textfield;-moz-appearance:textfield;appearance:textfield;box-sizing:initial}input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}div,form,h1,h2,h3,h4,li,ol,p,ul{margin:0;padding:0}[data-loading]{filter:blur(6px);transition:all .4s ease-in}[slot]{display:none}*,.uni-page,:after,:before{box-sizing:border-box}.uni-page{margin-inline:auto;max-width:1440px;max-width:var(--grid-max-width,1440px);padding-inline:16px;padding-inline:var(--grid-margin,16px);width:100%}.uni-page--fullbleed{max-width:none;padding-inline:0}.uni-grid{grid-gap:12px;grid-gap:var(--grid-gap,16px);display:grid;gap:12px;gap:var(--grid-gap,16px);grid-template-columns:repeat(4,minmax(0,1fr));grid-template-columns:repeat(var(--grid-columns,4),minmax(0,1fr));width:100%}[class*=uni-grid__col--span-]{grid-column-end:span 4;grid-column-end:span var(--grid-columns,4)}.uni-grid__col--span-4{grid-column-end:span 4}.uni-grid__col--span-12{grid-column-end:span 12}@media(min-width:481px){.uni-grid__col--span-6-tablet{grid-column-end:span 6}.uni-grid__col--span-8-tablet{grid-column-end:span 8}.uni-grid__col--span-12-tablet{grid-column-end:span 12}.uni-grid__col--start-1-tablet{grid-column-start:1}.uni-grid__col--start-3-tablet{grid-column-start:3}}@media(min-width:1025px){.uni-grid__col--span-2-desktop{grid-column-end:span 2}.uni-grid__col--span-8-desktop{grid-column-end:span 8}.uni-grid__col--start-3-desktop{grid-column-start:3}}.uni-grid__col--layout-6{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-6{grid-column:4/span 6}}.uni-grid__col--layout-8{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-8{grid-column:3/span 8}}.site-content{flex:1 0 0}}@layer legacy{body,h1,h2,h3,h4{font-family:Google Sans,roboto,arial,helvetica}.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}p+p{margin-top:12px}@media(min-width:600px){.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){.h-c-copy,.rich-text,p{font-size:16px;letter-spacing:0;line-height:1.625}p+p{margin-top:16px}}hr{border:solid #dadce0;border-width:1px 0 0;clear:both;height:0;margin-bottom:19px;margin-top:20px}i{font-style:italic}b{font-weight:700}a{color:#1a73e8;-webkit-text-decoration:none;text-decoration:none}a:visited{color:#7b1fa2}a:focus,a:hover{-webkit-text-decoration:none;text-decoration:none}a:focus{background:#f1f3f4;outline:4px solid rgba(32,33,36,.06)}a img{border:0}ol,ul,ul li ul{margin-left:20px}ol,ul{list-style-position:outside;margin-bottom:20px}ul li ul{margin-bottom:0}li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}@media(min-width:600px){li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){li{font-size:16px;letter-spacing:0;line-height:1.625}}img{-ms-interpolation-mode:bicubic;display:inline-block;height:auto;max-width:100%;vertical-align:middle}select{width:100%}@media(min-width:600px){h1{font-size:38px;letter-spacing:0;line-height:1.1578947368}}@media(min-width:1024px){h1{font-size:56px;letter-spacing:-.5px;line-height:1.1785714286}}h2,h3,h4{font-size:24px;line-height:1.3333333333}@media(min-width:600px){h2{font-size:32px;letter-spacing:0;line-height:1.25}}@media(min-width:1024px){h2{font-size:44px;letter-spacing:-.5px;line-height:1.1818181818}}h3,h4{font-size:20px;line-height:1.4}@media(min-width:600px){h3{font-size:24px;letter-spacing:0;line-height:1.3333333333}}@media(min-width:1024px){h3{font-size:32px;letter-spacing:0;line-height:1.25}}h4{font-size:16px;line-height:1.625}@media(min-width:600px){h4{font-size:16px;letter-spacing:0;line-height:1.625}}@media(min-width:1024px){h4{font-size:22px;letter-spacing:0;line-height:1.3636363636}}a:focus .focusable{outline:1px dotted #212121;outline:5px auto -webkit-focus-ring-color}.rich-text>p{font-size:inherit;line-height:inherit}.uni-progressive-image--blur{filter:blur(4px)}h2{margin-bottom:20px}@media(min-width:1024px){h2{margin-bottom:40px}}h1,h2,h3,h4{-webkit-hyphens:manual;hyphens:manual}a:hover{cursor:pointer}a:focus,a:hover,a:visited{color:#174ea6}a:focus{background:0 0;border-radius:2px;outline:2px solid #174ea6;outline-offset:0}[slot]{display:none}.uni-component-spacing{margin-block-end:60px}@media(min-width:1024px){.uni-component-spacing{margin-block-end:80px}}.h-c-icon--social{fill:#202124;padding:2px;vertical-align:top}.h-c-icon--color-text{fill:#202124}a:visited.kw-button--high-emphasis{background-color:#1a73e8;color:#fff;display:block;padding:13px 24px 11px;text-align:center}a:visited.kw-button--high-emphasis:hover{background-color:#185abc;color:#fff}@media(forced-colors:active){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}@media(prefers-contrast:forced){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}a:visited.kw-button--high-emphasis:active{background-color:#185abc}a:hover .cta{color:#4285f4}a:hover .cta .icon{fill:currentColor;transform:translateX(5px)}a:hover .cta .icon--down{transform:translateX(0)}@keyframes dash{0%{stroke-dasharray:1,200;stroke-dashoffset:0}50%{stroke-dasharray:89,200;stroke-dashoffset:-35px}to{stroke-dasharray:89,200;stroke-dashoffset:-124px}}uni-icon-component{align-items:center;display:inline-flex}uni-portal{display:contents}uni-portal[destination]{display:block}html{--google-font-family:\"Google Sans\",roboto,arial,helvetica;--roboto-font-family:\"Google Sans\",roboto,arial,helvetica;--roboto-mono-font-family:\"Roboto mono\",monospace,arial,helvetica;--noto-color-emoji:\"Noto Color Emoji\",sans-serif;--uni-waze-boing-regular:\"WazeBoingRegular\";font-size:18px}body{word-wrap:break-word;background:#fff;color:#5f6368;cursor:auto;font-family:Google...",
+   "category": "मॉडल्स",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+   "published": "2026-12-15T09:55:26Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "4c61b8d3dea8",
    "title": "2026 में AI की वजह से हुई छंटनी",
    "summary_hi": "साल 2026 में कई बड़ी ग्लोबल कंपनियों ने अपनी छंटनी के लिए AI को जिम्मेदार ठहराया है। कंपनियों का कहना है कि वे अपने बजट को AI और दूसरे ग्रोथ एरिया में लगाने के लिए ऐसा कर रही हैं। वीजा जैसी बड़ी कंपनी ने भी अपने वर्कफोर्स में कटौती की है। हालांकि, इन छंटनियों के साथ ही कर्मचारियों को नई स्किल्स सिखाने का वादा भी किया जा रहा है। भारत के टेक वर्कर्स के लिए यह बदलाव एक साथ आया है।",
@@ -797,48 +839,6 @@
    "url": "https://openai.com/index/norad-tracks-santa-2026",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
    "published": "2026-12-14T20:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ec0f21b96f97",
-   "title": "OpenAI ने ChatGPT के \"Work\" मोड को रेगुलर चैट में शामिल किया",
-   "summary_hi": "OpenAI ने अपना अलग \"Work\" मोड खत्म कर दिया है. कंपनी अब एडवांस्ड एजेंट फीचर्स को सीधे रेगुलर ChatGPT चैट में ही दे रही है. जटिल टास्क के लिए ChatGPT अपने आप हाई रीजनलिंग लेवल पर स्विच हो जाता है या इसका सुझाव देता है. इसके अलावा ChatGPT और Codex अब एक ही टोकन अलाउंस शेयर करेंगे. \"Instant\" मोड में टेक्स्ट-ओनली चैट्स अनलिमिटेड रहेंगी, लेकिन हाई रीजनलिंग लेवल का इस्तेमाल इस शेयर किए गए टोकन अलाउंस से ही होगा.",
-   "title_en": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "summary_en": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat appeared first on The Decoder .",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
-   "published": "2026-12-14T19:48:19Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dd0a1ccf9ed9",
-   "title": "OpenAI का नया टूल Skydive अब आपकी आवाज से चलेगा कंप्यूटर",
-   "summary_hi": "OpenAI ने Skydive नाम का एक नया प्रोडक्ट पेश किया है। इसकी मदद से आप अपने कंप्यूटर को सिर्फ बोलकर कंट्रोल कर सकते हैं। यह टूल OpenAI के AI मॉडल पर काम करता है और बहुत तेजी से रिस्पॉन्स देता है। कंपनी का मानना है कि अगर लोग इसे इस्तेमाल करना शुरू कर देते हैं, तो ऑफिस में काम करने का तरीका पूरी तरह बदल जाएगा। यह नई टेक्नोलॉजी कंप्यूटर चलाने के अनुभव को पहले से काफी आसान और तेज बना देगी।",
-   "title_en": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "summary_en": "Skydive allows you to control your computer by speaking to OpenAI's models OpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz 11:38 AM PST · December 14, 2026 The background hum in your office may take on a new tone if OpenAI’s newest product catches on.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-   "published": "2026-12-14T19:38:11Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "91f91bd975c7",
-   "title": "Apple के नए सॉफ्टवेयर अपडेट में Siri के ये फीचर्स नहीं मिलेंगे",
-   "summary_hi": "Apple ने अपने लेटेस्ट सॉफ्टवेयर अपडेट के साथ नए Siri AI टूल्स को पेश किया है। हालांकि, कंपनी ने साफ किया है कि इस अपडेट में Siri Recap और Live Rewind जैसे ऑडियो इंटेलिजेंस फीचर्स शामिल नहीं होंगे। Apple अभी भी इन फीचर्स को बेहतर बनाने पर काम कर रही है। फिलहाल यूजर्स को इन खास टूल्स के लिए थोड़ा और इंतजार करना होगा। कंपनी अपने डिवाइसेस और ऐप्स में लगातार नए AI फीचर्स जोड़ रही है।",
-   "title_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "summary_en": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices. Apple says Siri Recap and Live Rewind won’t ship with its latest software update Sarah Perez 11:32 AM PST · December 14, 2026 Apple’s latest software release brings new Siri AI features to its devices, but it doesn’t include the audio intelligence tools Siri Recap and Live Rewind.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
-   "published": "2026-12-14T19:32:28Z",
    "likes": 0,
    "hi_src": "gemini"
   }
