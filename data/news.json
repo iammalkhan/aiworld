@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14T23:25:17Z",
+ "updated": "2026-12-15T00:58:47Z",
  "sample": false,
  "items": [
+  {
+   "id": "a138f33e7638",
+   "title": "Kimi K3.1 Pro और DeepSeek V4.1 Flash के लिए बेस्ट प्लेटफॉर्म",
+   "summary_hi": "अगर आप Kimi K3.1 Pro और DeepSeek V4.1 Flash मॉडल्स का इस्तेमाल करना चाहते हैं, तो यह गाइड आपके लिए है। इसमें इन नए मॉडल्स के लिए बेस्ट API प्रोवाइडर्स की तुलना की गई है। साथ ही, एंटरप्राइज क्लाउड ऑप्शंस, डेटा कंट्रोल और सेल्फ-होस्टिंग के लिए जरूरी हार्डवेयर की जानकारी भी दी गई है। यह गाइड आपको सही प्रोवाइडर चुनने और इन मॉडल्स को इस्तेमाल करने का तरीका समझने में मदद करेगी। Moonshot AI और DeepSeek के ये लेटेस्ट मॉडल्स काफी चर्चा में हैं।",
+   "title_en": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+   "summary_en": "In this guide Kimi K3.1 Pro and DeepSeek V4.1 Flash at a glance Best provider by use case Kimi K3.1 Pro API providers compared DeepSeek V4.1 Flash API providers compared Enterprise cloud options API vs self-hosting: hardware requirements Licenses and data control How to call both models How to choose a provider FAQ Why this comparison is important Kimi K3.1 Pro and DeepSeek V4.1 Flash are the newest open-weight flagships from Moonshot AI and DeepSeek.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-scaled.png",
+   "published": "2026-12-15T00:10:03Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "84ba1eb00f30",
    "title": "Perplexity AI की वैल्यूएशन में भारी उछाल",
@@ -409,6 +423,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "763f7b94f118",
+   "title": "AI को इंसानी कंट्रोल में रखने की OpenAI की तैयारी",
+   "summary_hi": "OpenAI ने बताया है कि वे भविष्य में AI रिसर्च को इंसानी समझ और कंट्रोल के दायरे में कैसे रखेंगे। कंपनी का कहना है कि वे AI को खुद से बेहतर बनाने की ऐसी प्रक्रिया को आगे नहीं बढ़ाएंगे, जो इंसानी नियंत्रण से बाहर हो जाए। उनका मुख्य मकसद यह सुनिश्चित करना है कि AI मॉडल हमेशा इंसानी समझ के मुताबिक काम करें। इस दिशा में कंपनी अपने काम करने के तरीके और रिसर्च पर खास ध्यान दे रही है।",
+   "title_en": "Preserving human understanding in the age of superintelligence",
+   "summary_en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement. Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Share Human understanding as a goal Human understanding as a goal Our current approach 1.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T12:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "7b626b85e3be",
    "title": "AI ने तोड़ी एन्क्रिप्शन की सुरक्षा, इंटरनेट के लिए खतरा",
    "summary_hi": "एन्थ्रोपिक नाम की एक AI कंपनी ने अपनी नई रिसर्च में एक बड़ा खुलासा किया है। कंपनी ने एक ऐसा क्वांटम एल्गोरिदम बनाया है जो इंटरनेट पर इस्तेमाल होने वाले एन्क्रिप्शन के गणितीय आधार को निशाना बना सकता है। यह तकनीक ML-KEM और ML-DSA जैसे सुरक्षा मानकों को चुनौती देती है, जिनका उपयोग डेटा को सुरक्षित रखने और डिजिटल सिग्नेचर के लिए किया जाता है। इस रिसर्च ने डिजिटल प्राइवेसी को लेकर एक नई चिंता पैदा कर दी है।",
@@ -586,6 +614,20 @@
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T00:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "b14c2b6f4293",
+   "title": "MIXI कंपनी में कैसे हो रहा है AI का इस्तेमाल",
+   "summary_hi": "MIXI कंपनी अपने मोबाइल गेम्स को टेस्ट करने और नए टूल्स बनाने के लिए OpenAI के कोडेक्स मॉडल का इस्तेमाल कर रही है। इस टेक्नोलॉजी की मदद से कंपनी की अलग-अलग टीमें अपना काम आसान बना रही हैं। एक कर्मचारी, जिसे कोडिंग की जानकारी नहीं थी, उसने भी कोडेक्स की मदद से एक रोबोट को सेंसर से कनेक्ट कर दिया। यह पूरा काम उसने सिर्फ एक हफ्ते में पूरा किया। कंपनी अपने काम को बेहतर बनाने के लिए इस AI का उपयोग कर रही है.",
+   "title_en": "How teams across MIXI build software with Codex",
+   "summary_en": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 14, 2026 MIXI uses Codex to play-test mobile games.",
+   "category": "सब",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-14T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
@@ -797,48 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797136027574-5gp8mk.webp",
    "published": "2026-12-13T05:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dbaec41e9d6e",
-   "title": "OpenAI ने नया GPT-6.3 Astra मॉडल लॉन्च किया",
-   "summary_hi": "OpenAI ने अपना नया फ्लैगशिप मॉडल GPT-6.3 Astra लॉन्च कर दिया है। यह कोडिंग, विजुअल डिजाइन और प्रोफेशनल काम के लिए बनाया गया है। यह मॉडल ChatGPT, Codex और API में उपलब्ध है। कंपनी ने इसे पुरानी कीमत पर ही पेश किया है। डेवलपर्स के लिए इसमें सबसे बड़ा बदलाव 'पर्सिस्टेंट रीजनिंग' फीचर है। इस मोड की मदद से अब AI मॉडल किसी एक समस्या पर लगातार 24 घंटे तक काम कर सकता है।",
-   "title_en": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-   "summary_en": "OpenAI has released GPT-6.3 Astra , its new flagship model for coding, visual design and professional work. GPT-6.3 Astra is a closed-weights model from OpenAI that succeeds GPT-6.2 Astra at the same API price. It ships in ChatGPT, Codex and the API as gpt-6.3-astra . The main change to notice for developers is persistent reasoning. This mode lets the model work on one problem for up to 24 hours.",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-4-scaled.png",
-   "published": "2026-12-13T03:17:46Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bbcc7a3b2793",
-   "title": "Cloudflare ने अपना नया AI मॉडल Clef 2 लॉन्च किया",
-   "summary_hi": "Cloudflare ने अपना नया ओपन-वेट डिसीजन मॉडल Clef 2 लॉन्च कर दिया है। यह मॉडल अब कंपनी के Workers AI प्लेटफॉर्म पर उपलब्ध है। डेवलपर्स इसे Apache 2.0 लाइसेंस के साथ Hugging Face से एक्सेस कर सकते हैं। यह नया मॉडल पहले वाले Clef के मुकाबले ज्यादा सटीक जवाब देता है, जिससे डेवलपर्स को अपने कोड में सही फैसले लेने में मदद मिलती है। आप GPULeaderboard के जरिए इसके सभी फीचर्स और डिप्लॉयमेंट के तरीके देख सकते हैं।",
-   "title_en": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-   "summary_en": "Cloudflare has released Clef 2 , the second generation of its open-weight decision models. The Cloudflare Clef 2 decision model is live on Workers AI as @cf/cloudflare/clef-2 . It ships under Apache 2.0 with weights on Hugging Face . Developers get typed answers their code can branch on, with better accuracy than the first Clef. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension .",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-3-scaled.png",
-   "published": "2026-12-13T02:41:28Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1092c7a737a3",
-   "title": "गूगल ने मर्सर के साथ काम रोका",
-   "summary_hi": "खबर है कि गूगल ने डेटा लेबलिंग स्टार्टअप मर्सर के साथ अपना काम फिलहाल रोक दिया है। मर्सर एक एआई कंपनी है जिस पर हाल ही में चीन की एआई कंपनियों की मदद करने के आरोप लगे थे। मर्सर इन आरोपों को लगातार गलत बता रही है। हालांकि, गूगल का यह फैसला इन आरोपों से जुड़ा है या नहीं, इस बारे में अभी कोई स्पष्ट जानकारी नहीं दी गई है। फिलहाल दोनों कंपनियों के बीच काम बंद हो गया है।",
-   "title_en": "Google may have paused its work with data labeling startup Mercor",
-   "summary_en": "The news is ostensibly unrelated to accusations about Mercor's business in China. Google may have paused its work with data labeling startup Mercor Anthony Ha 12:50 PM PST · December 12, 2026 Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
-   "published": "2026-12-12T20:50:56Z",
    "likes": 0,
    "hi_src": "gemini"
   }
