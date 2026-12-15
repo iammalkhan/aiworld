@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-15T06:53:46Z",
+ "updated": "2026-12-15T09:15:22Z",
  "sample": false,
  "items": [
+  {
+   "id": "4be2f6ec4246",
+   "title": "AI ने रोबोट्स को सोचना सिखाया, अब उन्हें चलना सीखना होगा",
+   "summary_hi": "आज के रोबोट्स प्लानिंग में बहुत अच्छे हैं, लेकिन वे प्लांस को भरोसेमंद तरीके से या तेजी से लागू नहीं कर पाते. सिमेंटिक समझ, इंटरनेट डेटा, इंसानों के वीडियो या किसी इंसान को देखने से यह हल नहीं होगा. हर काम की प्रैक्टिस रोबोट को अपनी खुद की बॉडी पर करनी होगी. इसे समझने के लिए नोबेल पुरस्कार विजेता साइकोलॉजिस्ट डैनियल काह्नमैन की किताब थिंकिंग फास्ट एंड स्लो में बताई दो तरह की सोच को देखें.",
+   "title_en": "AI taught robots to think. Now they need to learn to move.",
+   "summary_en": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow .",
+   "category": "सब",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+   "published": "2026-12-15T08:24:23Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "1b76b829a8e6",
+   "title": "भारत में AI टैलेंट के लिए बदल रहा है सैलरी का तरीका",
+   "summary_hi": "भारत में काम करने वाली बड़ी ग्लोबल कैपेबिलिटी सेंटर्स (GCCs) अब कर्मचारियों की सैलरी देने के तरीके में बदलाव कर रही हैं। अब सैलरी का बढ़ना आपकी सीनियरिटी के बजाय आपकी स्किल्स और काम की काबिलियत पर निर्भर करेगा। SBM Offshore जैसी कंपनियां अब इसी नए तरीके को अपना रही हैं। वहीं गूगल जैसी बड़ी कंपनियां भी अपने बजट को लेकर नए फैसले ले रही हैं। कुल मिलाकर, आने वाले समय में AI और नई टेक्नोलॉजी के काम के लिए सैलरी का ढांचा पूरी तरह बदल जाएगा।",
+   "title_en": "India’s GCCs Will Pay a Premium for AI Talent. Just Not Their Own",
+   "summary_en": "This year, pay changes at some of India’s largest global capability centres (GCCs) signalled how tech work is being reshaped for 2027. At SBM Offshore’s Bengaluru hub, annual raises now depend on assessed skill proficiency rather than seniority. Google, which runs large engineering centres in Bengaluru and Hyderabad, made its 2026 pay cycle budget-neutral.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/indias-gccs-will-pay-a-premium-for-ai-talent-just-not-their-own",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797320607753-5b5n6.jpg",
+   "published": "2026-12-15T07:56:48Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "0f5d5ee10255",
    "title": "Perplexity AI की वैल्यूएशन बढ़कर 35 बिलियन डॉलर हुई",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
    "published": "2026-12-13T15:08:42Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4d64bf9561c2",
-   "title": "AI साइबर हमलों को रोकने के लिए वीडियो गेम्स का इस्तेमाल",
-   "summary_hi": "रिसर्चर्स ने AI से होने वाले साइबर हमलों को रोकने का एक अनोखा तरीका ढूंढा है। सिक्योरिटी कंपनी Tracebit के मुताबिक, टेट्रिस, स्पेस इनवेडर्स और फ्रॉगर जैसे पुराने वीडियो गेम्स इस काम में मददगार साबित हो सकते हैं। कंपनी ने अपने AI एजेंट्स को अमेज़न वेब सर्विसेज के एनवायरनमेंट में कमियां ढूंढने का काम सौंपा था। इस रिसर्च से पता चला है कि ये गेम्स AI के हमलों को रोकने में एक अलग तरह की भूमिका निभा सकते हैं।",
-   "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "summary_en": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks. Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger. As reported in BleepingComputer , Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment.",
-   "category": "रिसर्च",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
-   "published": "2026-12-13T15:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "17d5598f5291",
-   "title": "OpenAI के नए AI मॉडल ने सीखा माइक्रोफिल्म स्कैनर चलाना",
-   "summary_hi": "हिस्टोरियन मार्क हम्फ्रीज ने एक टेस्ट किया जिसमें OpenAI के GPT-6.3 Astra मॉडल ने खुद से माइक्रोफिल्म स्कैनर चलाना सीख लिया। यह AI मॉडल कंप्यूटर का इस्तेमाल करके फोकस और ज़ूम जैसी सेटिंग्स को ठीक कर सकता है और फाइलों के नाम भी रख सकता है। इस काम को सीखने में इसे बहुत कम समय लगा। अब AI एजेंट्स का इस्तेमाल आर्काइव्स में फिजिकल काम करने के लिए किया जा रहा है, जो एक नई शुरुआत है।",
-   "title_en": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-   "summary_en": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
-   "published": "2026-12-13T14:35:39Z",
    "likes": 0,
    "hi_src": "gemini"
   }
