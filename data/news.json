@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-15T00:58:47Z",
+ "updated": "2026-12-15T02:51:55Z",
  "sample": false,
  "items": [
+  {
+   "id": "aa83af113eb3",
+   "title": "ओरेकल का दावा, 2030 तक AI के लिए पूरी फंडिंग तैयार है",
+   "summary_hi": "ओरेकल कंपनी ने अपने इन्वेस्टर्स को भरोसा दिलाया है कि उनके AI प्रोजेक्ट्स पूरी तरह से सुरक्षित हैं। कंपनी का कहना है कि उन्होंने 2030 तक अपने AI बिल्ड-आउट के लिए पूरी फंडिंग का इंतजाम कर लिया है। हालांकि, कंपनी के खर्च और कमाई के बीच एक बड़ा अंतर भी देखने को मिल रहा है, लेकिन ओरेकल ने इन चिंताओं को खारिज करते हुए कहा है कि उनके पास भविष्य के लिए पर्याप्त संसाधन मौजूद हैं और काम सही दिशा में चल रहा है।",
+   "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "summary_en": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue. Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out Julie Bort 4:46 PM PST · December 14, 2026 Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+   "published": "2026-12-15T00:46:47Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a138f33e7638",
    "title": "Kimi K3.1 Pro और DeepSeek V4.1 Flash के लिए बेस्ट प्लेटफॉर्म",
@@ -633,6 +647,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "e7d1442e1656",
+   "title": "Ollive AI का नया कदम, AI की गलतियों पर रखेगा नजर",
+   "summary_hi": "Ollive AI एक ऐसी नई सर्विस बना रही है जो AI के काम में होने वाली गलतियों और जोखिमों को कम करेगी। इसके लिए कंपनी Decisions API का इस्तेमाल कर रही है ताकि किसी भी तरह के नियमों के उल्लंघन को तुरंत पकड़ा जा सके। साथ ही, कंपनी Codex का उपयोग करके उन समस्याओं को ठीक करने के तरीके भी टेस्ट कर रही है। कुल मिलाकर, यह कंपनी AI के काम को ज्यादा सुरक्षित और भरोसेमंद बनाने की कोशिश कर रही है।",
+   "title_en": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "summary_en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 14, 2026 Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "category": "सब",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T00:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "602f3ea3b04b",
    "title": "Claude के यूजर्स की सबसे बड़ी मांग AI सेफ्टी है",
    "summary_hi": "कंपनी एंथ्रोपिक ने अपने क्लाउड और क्लाउड कोड यूजर्स के बीच एक सर्वे किया है। इस सर्वे में कंपनी ने लोगों से पूछा कि AI ने उनकी जिंदगी पर कैसा असर डाला है और वे कंपनी से क्या उम्मीद रखते हैं। सर्वे के नतीजों से पता चला है कि यूजर्स की सबसे बड़ी मांग AI सेफ्टी को लेकर है। कंपनी ने इन यूजर्स से उनके अनुभव और सुझावों के बारे में विस्तार से जानकारी ली है।",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
    "published": "2026-12-13T10:41:16Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0cbb7db22e60",
-   "title": "Google DeepMind ने AlphaFold Kinome लॉन्च किया",
-   "summary_hi": "Google DeepMind ने AlphaFold 3 पर आधारित नया मॉडल AlphaFold Kinome पेश किया है। यह मॉडल यह प्रेडिक्ट करता है कि कौन सा काइनेज प्रोटीन साइट पर फॉस्फेट टैग जोड़ता है। कंपनी ने 6 प्रजातियों के लिए लाखों प्रेडिक्शन डेटाबेस में जारी किए हैं। इस टूल की मदद से कंप्यूटेशनल बायोलॉजिस्ट्स के लिए लैब में होने वाली महंगी रिसर्च आसान हो जाएगी। अब उन्हें किसी भी प्रोटीन के लिए सीधे एक शॉर्टलिस्ट मिल जाएगी, जिससे उनका काफी समय और मेहनत बच सकेगी।",
-   "title_en": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-   "summary_en": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score. The research team released 154,683,151 predictions across 6 species in the AlphaFold Database . For computational biologists, this turns a costly wet-lab search into a ranked shortlist.",
-   "category": "रिसर्च",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-2-scaled.png",
-   "published": "2026-12-13T10:25:40Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e8e24b71459b",
-   "title": "भारत को ग्लोबल AI मिशन की जरूरत",
-   "summary_hi": "स्मॉलेस्ट AI के CEO सुदर्शन कामथ का कहना है कि भारत को सिर्फ अपने देश के लिए मॉडल बनाने से आगे बढ़ना होगा। उनका मानना है कि भारत को ऐसे एडवांस AI सिस्टम बनाने पर ध्यान देना चाहिए जो दुनिया भर में मुकाबला कर सकें। सिर्फ लोकल भाषा या छोटे कामों के लिए AI बनाने से भारत पीछे रह सकता है। कंपनी को ग्लोबल लेवल पर रिसर्च और नई टेक्नोलॉजी को आगे बढ़ाने की जरूरत है ताकि हम दुनिया के साथ चल सकें।",
-   "title_en": "'India Needs a World AI Mission'",
-   "summary_en": "India needs to look beyond building sovereign models and focus on developing frontier AI systems that can compete globally, according to Sudarshan Kamath, Founder and CEO of Smallest AI . In an exclusive interview with AIM , Kamath says India’s efforts to develop domestic AI capabilities are important, but the country risks falling behind if it focuses too heavily on local use cases, such as Indic language models, rather than pushing the boundaries of AI research.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797136027574-5gp8mk.webp",
-   "published": "2026-12-13T05:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
