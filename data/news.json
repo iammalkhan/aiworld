@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T21:57:12Z",
+ "updated": "2026-12-16T22:54:08Z",
  "sample": false,
  "items": [
+  {
+   "id": "d475ccd61a36",
+   "title": "Google ने अपना पहला साइबर सिक्योरिटी AI मॉडल Titanium लॉन्च किया",
+   "summary_hi": "Google ने अपना पहला डेडिकेटेड साइबर सिक्योरिटी फ्रंटियर मॉडल Titanium लॉन्च कर दिया है। कंपनी ने इसे अभी कुछ चुनिंदा पार्टनर ऑर्गेनाइजेशन्स के लिए ही उपलब्ध कराया है। Google का कहना है कि यह नया AI मॉडल काफी पावरफुल है। इस मॉडल का इस्तेमाल करके रिसर्चर्स ने क्रिटिकल सिस्टम्स में मौजूद जीरो-डे वल्नरेबिलिटीज़ को ढूंढने में मदद की है। यह मॉडल साइबर सुरक्षा के क्षेत्र में कंपनी का एक बड़ा कदम माना जा रहा है।",
+   "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+   "summary_en": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says. Google launches Titanium, its first dedicated frontier cyber model Lucas Ropek 2:01 PM PST · December 16, 2026 Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday.",
+   "category": "रिसर्च",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+   "published": "2026-12-16T22:01:11Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "c958c4d0f87e",
    "title": "AI को कंट्रोल करने के लिए नए कानून की जरूरत नहीं: स्टेट अटॉर्नी जनरल",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-scaled.png",
    "published": "2026-12-16T01:13:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bab42aca1526",
-   "title": "Deutsche Telekom का नया AI फीचर",
-   "summary_hi": "Deutsche Telekom ने OpenAI के मॉडल्स और Codex का इस्तेमाल करके एक नया Magenta AI Assistant बनाया है। यह टेक्नोलॉजी फोन कॉल्स के दौरान रियल-टाइम में भाषा का अनुवाद करने में मदद करती है। इससे लोगों के बीच बातचीत करना आसान हो गया है और भाषा की रुकावटें खत्म हो रही हैं। कंपनी इस AI का इस्तेमाल करके अपनी सर्विस को बेहतर बना रही है ताकि लोग एक-दूसरे से आसानी से जुड़ सकें और बातचीत को बेहतर तरीके से समझ सकें।",
-   "title_en": "How Deutsche Telekom turns conversation into connection",
-   "summary_en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 16, 2026 Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
-   "category": "सब",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-16T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
