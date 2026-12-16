@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T01:00:03Z",
+ "updated": "2026-12-16T02:22:39Z",
  "sample": false,
  "items": [
+  {
+   "id": "59e8352edf03",
+   "title": "अलीबाबा ने ओपन-सोर्स किया OpenGuardrail, एआई एजेंट्स के रिस्की एक्शंस पर लगाएगा रोक",
+   "summary_hi": "अलीबाबा ने OpenGuardrail नाम की एक सेल्फ-होस्टेड सर्विस को ओपन-सोर्स किया है. यह टूल एआई एजेंट्स के रिस्की एक्शंस पर रोक लगाता है. यह Apache 2.0 टूल सबमिट किए गए एविडेंस को ALLOW या DENY के फैसले में बदलता है. फाइल्स डिलीट करने, डेटाबेस बदलने या रोलआउट जारी रखने से पहले एग्जीक्यूशन टूल्स इस फैसले को चेक करते हैं. अलीबाबा टीम इसका इस्तेमाल प्रोडक्शन रोलआउट्स के पहले बैच को रिव्यू करने के लिए इंटरनली कर रही है.",
+   "title_en": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "summary_en": "Alibaba has open-sourced OpenGuardrail , a self-hosted service that gates risky AI agent actions. Alibaba OpenGuardrail is an Apache 2.0 tool that turns submitted evidence into an ALLOW or DENY decision. Execution tools check that decision before they delete files, change databases or continue a rollout. Alibaba team states that it uses the tool internally to review the first batch of production rollouts.",
+   "category": "सब",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-scaled.png",
+   "published": "2026-12-16T01:13:58Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "244b9197c2f1",
    "title": "ऑलस्टेट ने माना, AI साइबर अटैक की वजह से ठप हुआ था सिस्टम",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-scaled.png",
    "published": "2026-12-15T00:10:03Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "84ba1eb00f30",
-   "title": "Perplexity AI की वैल्यूएशन में भारी उछाल",
-   "summary_hi": "AI कंपनी Perplexity ने अपनी नई फंडिंग राउंड पूरी कर ली है। कंपनी के CEO अरविंद श्रीनिवास ने बताया कि अब उनकी कंपनी की वैल्यूएशन काफी बढ़ गई है। इस राउंड में Nvidia ने भी बड़ा निवेश किया है। Perplexity का फोकस अब एंटरप्राइज AI पर है और यह रणनीति काफी काम कर रही है। हालांकि, कंपनी ने इस बार जुटाई गई कुल रकम का खुलासा नहीं किया है, लेकिन यह खबर टेक जगत के लिए काफी बड़ी मानी जा रही है।",
-   "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-   "summary_en": "Perplexity's pivot to enterprise AI is working. In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-   "published": "2026-12-14T20:41:52Z",
    "likes": 0,
    "hi_src": "gemini"
   }
