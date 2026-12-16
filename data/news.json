@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-15T23:27:36Z",
+ "updated": "2026-12-16T01:00:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "244b9197c2f1",
+   "title": "ऑलस्टेट ने माना, AI साइबर अटैक की वजह से ठप हुआ था सिस्टम",
+   "summary_hi": "इंश्योरेंस कंपनी ऑलस्टेट ने आखिरकार मान लिया है कि उनके सिस्टम में आई भारी तकनीकी खराबी के पीछे AI आधारित साइबर अटैक था। पहले कंपनी ने इसे जरूरी मेंटेनेंस बताया था, लेकिन अब उन्होंने हमले की बात स्वीकार कर ली है। कंपनी अभी भी इस घटना के असर और दायरे की जांच कर रही है। हालांकि, ऑलस्टेट का कहना है कि उन्हें इस घटना से किसी बड़े आर्थिक नुकसान की उम्मीद नहीं है।",
+   "title_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "summary_en": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks Sarah Perez 3:48 PM PST · December 15, 2026 After telling employees its massive systems outage was “necessary ,” Allstate on Tuesday finally admitted as to why: the company had experienced a cyberattack.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+   "published": "2026-12-15T23:48:41Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "7bb051d5bf71",
+   "title": "AI सेफ्टी स्टार्टअप Goodfire ने जुटाए 200 मिलियन डॉलर",
+   "summary_hi": "Goodfire नाम की एक AI सेफ्टी कंपनी ने 200 मिलियन डॉलर की फंडिंग जुटाई है। यह कंपनी OpenAI के साथ मिलकर काम करती है और उनके AI मॉडल को समझने और कंट्रोल करने में मदद करती है। आजकल बड़ी कंपनियां पावरफुल AI मॉडल तो बना लेती हैं, लेकिन उनका व्यवहार हमेशा प्रेडिक्टेबल नहीं होता। Goodfire जैसी स्टार्टअप्स इसी समस्या को हल करने और AI के काम करने के तरीके को बेहतर ढंग से समझने का काम करती हैं।",
+   "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "summary_en": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable).",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+   "published": "2026-12-15T23:35:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "940236a6ee9b",
    "title": "Mac पर अब फ्री में इस्तेमाल करें Gemini का कंप्यूटर फीचर",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
    "published": "2026-12-14T20:41:52Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b7ec5f09b0d6",
-   "title": "OpenAI ने लॉन्च किया Skydive, लाइव वीडियो से ChatGPT करेगा कंप्यूटर कंट्रोल",
-   "summary_hi": "OpenAI ने macOS के ChatGPT ऐप के लिए 'Skydive' लॉन्च किया है. यह AI को कंप्यूटर का इस्तेमाल बहुत तेज़ करने में मदद करता है. अब एक बार में एक स्क्रीनशॉट को एनालाइज़ करने के बजाय, यह AI स्क्रीन की लाइव वीडियो फीड देखता है. साइंस फिक्शन में वॉइस कंट्रोल काफी समय से मौजूद है, लेकिन असल कंप्यूटरों पर यह बहुत बेसिक रहा है. नया Skydive फीचर ChatGPT के कंप्यूटर यूज़ को काफी फास्ट बनाता है.",
-   "title_en": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "summary_en": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder . Easy Perspectives Terms Own question Voice control has long been a staple of science fiction, but on actual computers it has mostly been rudimentary.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
-   "published": "2026-12-14T20:08:32Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "596894ac2d3e",
-   "title": "OpenAI और NORAD ने मिलकर पेश किया सांता का खास अनुभव",
-   "summary_hi": "OpenAI और NORAD ने इस बार छुट्टियों के लिए एक खास हॉलिडे वर्कशॉप शुरू की है। इसमें आप तीन मजेदार एक्टिविटीज का आनंद ले सकते हैं। आप अपनी पसंद के हिसाब से एक एल्फ को तैयार कर सकते हैं, अपना खुद का खिलौना डिजाइन कर सकते हैं या फिर किसी पुरानी हॉलिडे कहानी को अपने अंदाज में बदल सकते हैं। यह नया अनुभव लोगों के लिए छुट्टियों के सीजन को और भी ज्यादा यादगार और मजेदार बनाने के लिए तैयार किया गया है।",
-   "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "summary_en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "category": "रिसर्च",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
-   "published": "2026-12-14T20:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
