@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T10:08:17Z",
+ "updated": "2026-12-16T11:07:56Z",
  "sample": false,
  "items": [
+  {
+   "id": "6cab301d6c69",
+   "title": "बजाज फाइनेंस ने वाणी एआई में किया निवेश",
+   "summary_hi": "बजाज फाइनेंस ने अपनी कंपनी फिनसर्व इंटेलिजेंस के जरिए बेंगलुरु की वाणी एआई रिसर्च में निवेश किया है। वाणी एआई ऐसी नई टेक्नोलॉजी पर काम कर रही है जो अलग-अलग भाषाओं, बोलियों और लहजों को आसानी से समझ सके। इस निवेश का मकसद ऐसे स्पीच मॉडल तैयार करना है जो भारत जैसे विविध भाषाओं वाले देशों के लिए किफायती और बेहतर साबित हों। इससे भविष्य में रियल-टाइम वॉइस इंफ्रास्ट्रक्चर को और मजबूत बनाने में काफी मदद मिलेगी।",
+   "title_en": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
+   "summary_en": "Bajaj Finance invested $1 million in Bengaluru-based Vaani AI Research through Finserv Intelligence, Bajaj Finserv's group-wide initiative in applied research and innovation. Vaani AI is developing proprietary foundation speech models and real-time voice infrastructure designed to support conversations across languages, accents and dialects. The investment will support the development of scalable and cost-efficient speech technologies for India and other linguistically diverse markets, the company said.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243185967-8319ff6e-3759-416f-8ac0-a39678e7e4c7-roz4df.webp",
+   "published": "2026-12-16T09:53:40Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9e3f9dbecbb2",
    "title": "इंडिया-यूएस ट्रेड डील के पीछे $200 बिलियन का डेटा सेंटर मौका",
@@ -237,6 +251,20 @@
    "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-scaled.png",
    "published": "2026-12-16T01:13:58Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "bab42aca1526",
+   "title": "Deutsche Telekom का नया AI फीचर",
+   "summary_hi": "Deutsche Telekom ने OpenAI के मॉडल्स और Codex का इस्तेमाल करके एक नया Magenta AI Assistant बनाया है। यह टेक्नोलॉजी फोन कॉल्स के दौरान रियल-टाइम में भाषा का अनुवाद करने में मदद करती है। इससे लोगों के बीच बातचीत करना आसान हो गया है और भाषा की रुकावटें खत्म हो रही हैं। कंपनी इस AI का इस्तेमाल करके अपनी सर्विस को बेहतर बना रही है ताकि लोग एक-दूसरे से आसानी से जुड़ सकें और बातचीत को बेहतर तरीके से समझ सकें।",
+   "title_en": "How Deutsche Telekom turns conversation into connection",
+   "summary_en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 16, 2026 Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
+   "category": "सब",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-16T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/11/perplexity.png",
    "published": "2026-12-15T11:45:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "84a262f90c68",
-   "title": "एक डेवलपर ने AI की मदद से पूरी की कॉलेज की पढ़ाई",
-   "summary_hi": "राइली वाल्ज नाम के एक डेवलपर ने न्यूलेन यूनिवर्सिटी से अपनी डिग्री पूरी की है। उसने खुद पढ़ाई करने के बजाय एक AI एजेंट का इस्तेमाल किया। इस AI ने उसके लिए सभी कोर्स पूरे किए और वीडियो एग्जाम में भी मदद की। AI ने जानबूझकर साधारण जवाब दिए ताकि किसी को शक न हो। अब मार्केट में ऐसे कई AI टूल्स और एजेंट्स मौजूद हैं, जिनकी मदद से कोई भी आसानी से इस तरह की चीजें कर सकता है।",
-   "title_en": "This developer got a real college diploma while an AI agent handled his coursework and exams",
-   "summary_en": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now make it far easier for others to do the same.",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/AI-Agent-Education.jpg",
-   "published": "2026-12-15T11:37:14Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f75bb34ebc0e",
-   "title": "फुजीफिल्म ने कस्टम फर्मवेयर को लेकर दी चेतावनी",
-   "summary_hi": "आजकल AI टूल्स की मदद से लोग अपने कैमरों में कस्टम फर्मवेयर डाल रहे हैं, जो काफी वायरल हो रहा है। लेकिन फुजीफिल्म कंपनी ने अपने यूजर्स को ऐसा करने से मना किया है। कंपनी का कहना है कि अगर आप ओरिजिनल सॉफ्टवेयर के अलावा कुछ और इंस्टॉल करते हैं, तो इससे आपका कैमरा खराब हो सकता है। साथ ही, ऐसा करने पर आपके कैमरे की वारंटी भी खत्म हो जाएगी। इसलिए कंपनी ने सिर्फ ऑफिशियल सॉफ्टवेयर इस्तेमाल करने की सलाह दी है।",
-   "title_en": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "summary_en": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-15T11:30:59Z",
    "likes": 0,
    "hi_src": "gemini"
   }
