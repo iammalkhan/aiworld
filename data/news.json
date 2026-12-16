@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-16T04:30:03Z",
+ "updated": "2026-12-16T05:30:58Z",
  "sample": false,
  "items": [
+  {
+   "id": "5f869bdb5491",
+   "title": "फॉरवर्ड डिप्लॉयड इंजीनियर का बढ़ा क्रेज",
+   "summary_hi": "पहले फॉरवर्ड डिप्लॉयड इंजीनियर का रोल सिर्फ पलेंटियर कंपनी तक सीमित था। इसमें इंजीनियर सीधे कस्टमर के साथ बैठकर उनकी असली समस्या समझते थे और सॉफ्टवेयर के पूरी तरह चलने तक वहीं रुकते थे। लेकिन 2026 में यह जॉब प्रोफाइल हर AI कंपनी, आईटी सर्विस फर्म और ट्रेनिंग प्रोवाइडर की पहली पसंद बन गई है। अब हर कंपनी को ऐसे इंजीनियरों की जरूरत है जो क्लाइंट के साथ मिलकर काम कर सकें और उनके डेटा और मॉडल को सही से लागू कर सकें।",
+   "title_en": "The Year the Forward Deployed Engineer Went Mainstream",
+   "summary_en": "For most of its life, the forward-deployed engineer (FDE) was a Palantir job title: an engineer who sits with a customer, figures out the real problem, and stays until the software runs in production. In 2026, it became the job every AI company, IT services firm and training provider wanted a piece of. The reason was simple.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/2026-the-year-the-forward-deployed-engineer-went-mainstream",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1791580863111-5ym44.webp",
+   "published": "2026-12-16T04:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "bdbf3bef2122",
+   "title": "मेटा ने भारत में अपना नया AI एजेंट Muse लॉन्च किया",
+   "summary_hi": "मेटा ने भारत में अपना AI एजेंट Muse लॉन्च कर दिया है। यह ऐप अभी सिर्फ iOS यूजर्स के लिए उपलब्ध है। कंपनी ने यह कदम तब उठाया है जब उसने WhatsApp से Instinct और Twin जैसे दूसरे AI मॉडल्स को हटा दिया है। भारत WhatsApp का सबसे बड़ा मार्केट है और अमेरिका में लॉन्च होने के तीन महीने बाद अब इसे भारतीय यूजर्स के लिए पेश किया गया है। यह नया AI अब भारतीय यूजर्स के लिए उपलब्ध है।",
+   "title_en": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "summary_en": "Muse app will be available only on iOS in India at launch Meta brings Muse to India after forcing Instinct off WhatsApp Jagmeet Singh Ivan Mehta 7:42 PM PST · December 15, 2026 Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform.",
+   "category": "भारत",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "published": "2026-12-16T03:42:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "08dca12ebae5",
    "title": "Base Labs ने लॉन्च किया नया AI मॉडल Nibbling",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/openai-unveils-skydive-to-control-computers-through-voice-in-real-time",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1774865656585-gm0qz.webp",
    "published": "2026-12-15T05:29:28Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f20909546875",
-   "title": "Google का नया Gemini AI अब आपके लिए काम करेगा",
-   "summary_hi": "Google ने अपना नया Gemini AI एजेंट पेश किया है। यह नया मॉडल सिर्फ सवालों के जवाब ही नहीं देगा, बल्कि आपके लिए काम भी करेगा। यह Gmail, Calendar, Drive और Photos जैसे ऐप्स से जुड़कर अपॉइंटमेंट बुक करने, ईमेल लिखने, प्रोडक्ट्स की रिसर्च करने और ऑनलाइन शॉपिंग करने में आपकी मदद करेगा। कंपनी का लक्ष्य ऐसे AI एजेंट बनाना है जो वेब और ऐप्स पर आपके सभी जरूरी काम एक ही बातचीत में आसानी से पूरे कर सकें।",
-   "title_en": "Gemini Can Now Call Businesses, Book Services and Buy Things for You",
-   "summary_en": "Google has introduced a new Gemini agent that can handle multiple tasks across its apps and the web in a single conversation, as the company steps up its push towards AI agents that execute tasks rather than simply respond to prompts. The new agent can access Gmail, Google Calendar, Drive, Photos and saved logins to manage tasks such as scheduling appointments, drafting emails, researching products, comparing prices and making purchases.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243488892-3425e581-828b-4d54-acc2-45f8cd5670b1-begmkg.webp",
-   "published": "2026-12-15T05:19:25Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "aa83af113eb3",
-   "title": "ओरेकल का दावा, 2030 तक AI के लिए पूरी फंडिंग तैयार है",
-   "summary_hi": "ओरेकल कंपनी ने अपने इन्वेस्टर्स को भरोसा दिलाया है कि उनके AI प्रोजेक्ट्स पूरी तरह से सुरक्षित हैं। कंपनी का कहना है कि उन्होंने 2030 तक अपने AI बिल्ड-आउट के लिए पूरी फंडिंग का इंतजाम कर लिया है। हालांकि, कंपनी के खर्च और कमाई के बीच एक बड़ा अंतर भी देखने को मिल रहा है, लेकिन ओरेकल ने इन चिंताओं को खारिज करते हुए कहा है कि उनके पास भविष्य के लिए पर्याप्त संसाधन मौजूद हैं और काम सही दिशा में चल रहा है।",
-   "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-   "summary_en": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue. Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out Julie Bort 4:46 PM PST · December 14, 2026 Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-   "published": "2026-12-15T00:46:47Z",
    "likes": 0,
    "hi_src": "gemini"
   }
