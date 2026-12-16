@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-16T11:07:56Z",
+ "updated": "2026-12-16T12:03:05Z",
  "sample": false,
  "items": [
+  {
+   "id": "45a35627bc7a",
+   "title": "NVIDIA ने AI एजेंट्स के लिए नया Nemotron 3.5 मॉडल लॉन्च किया",
+   "summary_hi": "NVIDIA ने अपना नया Nemotron 3.5 Decision मॉडल पेश किया है। यह खास तौर पर AI एजेंट्स के लिए बनाया गया है। यह मॉडल किसी भी सवाल और दिए गए विकल्पों को पढ़कर हर विकल्प के सही होने की संभावना बताता है। यह कोई टेक्स्ट नहीं लिखता, बल्कि एजेंट्स को यह तय करने में मदद करता है कि कौन सा टूल इस्तेमाल करना है और कब कोई एक्शन लेना सुरक्षित है। यह एक ओपन मॉडल है जो बड़े डेटा को प्रोसेस कर सकता है।",
+   "title_en": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+   "summary_en": "NVIDIA has released Nemotron 3.5 Decision , an open 8B decision model for AI agents. It reads evidence, a question and your list of options. It returns a probability for each option and writes no text. Agents constantly decide which tool to call, whether an action is safe and when to escalate. TL;DR Size: 8.49B parameters , dense, with up to 131,072 input tokens per read.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-4-scaled.png",
+   "published": "2026-12-16T11:04:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "466c26b8dc63",
+   "title": "मीरा मुराती का नया सफर और ओपनएआई से अलग होने पर सफाई",
+   "summary_hi": "ओपनएआई की पूर्व लीडर मीरा मुराती ने अब अपनी नई कंपनी शुरू की है। उन्होंने साफ किया है कि उन्होंने किसी के साथ धोखा नहीं किया है। वह एक ऐसी नई एआई कंपनी बना रही हैं जो ओपन-वेट मॉडल पर काम करेगी। अपनी नई स्टार्टअप के लिए वह फंड जुटाने की कोशिश कर रही हैं। उन्होंने हॉलीवुड में अपनी छवि और काम को लेकर भी बात की है। उनका पूरा ध्यान अब एक नई और बेहतर एआई तकनीक बनाने पर है।",
+   "title_en": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+   "summary_en": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+   "category": "कंपनियां",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+   "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
+   "published": "2026-12-16T11:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "6cab301d6c69",
    "title": "बजाज फाइनेंस ने वाणी एआई में किया निवेश",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-15T12:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c4d4f807ae61",
-   "title": "फैक्ट्री में काम करने के तरीके को बदल रहा है AI",
-   "summary_hi": "फैक्ट्री में काम करने के पुराने मैनुअल अक्सर पुराने हो जाते थे, लेकिन अब AI इस समस्या को हल कर रहा है। Squint जैसी कंपनियां वर्कर के काम के वीडियो से तुरंत ट्रेनिंग गाइड बना रही हैं। Nailor Industries जैसी कंपनियां इस तकनीक से अपने प्रोडक्शन प्रोसेस में सुधार कर रही हैं। इसके अलावा, टेस्ला और फिगर जैसी कंपनियां इस तरह के डेटा का इस्तेमाल अपने ह्यूमनॉइड रोबोट्स को ट्रेन करने के लिए कर रही हैं।",
-   "title_en": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-   "summary_en": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots.",
-   "category": "कंपनियां",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_training_at_factory-scaled.jpg",
-   "published": "2026-12-15T11:55:06Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d22f478bf94e",
-   "title": "Perplexity का दावा: AI मॉडल को साथ जोड़ना ज्यादा असरदार है",
-   "summary_hi": "Perplexity ने बताया है कि अगर एक पावरफुल AI मॉडल छोटे कामों के लिए किसी सस्ते मॉडल की मदद लेता है, तो यह तरीका ऑटोमैटिक मॉडल राउटर्स से कहीं ज्यादा बेहतर काम करता है। कंपनी के मुताबिक, इस तरह से काम बांटने पर एजेंट टास्क में बेहतर रिजल्ट मिलते हैं। यह तरीका दो अलग-अलग ऑटोमैटिक राउटर्स के मुकाबले ज्यादा सटीक साबित हुआ है। इस तरह के तालमेल से AI सिस्टम की परफॉरमेंस और काम करने की क्षमता में सुधार देखा गया है।",
-   "title_en": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-   "summary_en": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder . A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/perplexity.png",
-   "published": "2026-12-15T11:45:18Z",
    "likes": 0,
    "hi_src": "gemini"
   }
