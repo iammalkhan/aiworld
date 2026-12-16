@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-16T17:53:03Z",
+ "updated": "2026-12-16T18:52:32Z",
  "sample": false,
  "items": [
+  {
+   "id": "0b0d32334bf4",
+   "title": "गूगल को बच्चों के डेटा मामले में भरना पड़ा भारी जुर्माना",
+   "summary_hi": "गूगल ने फेडरल ट्रेड कमीशन के साथ एक बड़ी डील की है। कंपनी पर आरोप था कि उसने 13 साल से कम उम्र के बच्चों के लिए जेमिनी एआई को गलत तरीके से पेश किया और उनका डेटा भी इकट्ठा किया। स्कूल में बच्चों के लिए एआई फीचर्स को बंद करने का विकल्प न देने पर पैरेंट्स ने काफी विरोध किया था। अब इस मामले को सुलझाने के लिए गूगल को एक बिलियन डॉलर का भुगतान करना होगा।",
+   "title_en": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "summary_en": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data. An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google's initial plan to offer no way to disable AI features when kids use its search tools at school.",
+   "category": "मॉडल्स",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+   "published": "2026-12-16T17:49:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "db43181a3d67",
+   "title": "गूगल अब स्कूलों को AI बंद करने की सुविधा देगा",
+   "summary_hi": "गूगल ने अब स्कूलों के लिए अपने सर्च में AI फीचर्स को बंद करने का विकल्प देने का फैसला किया है। पहले कंपनी का कहना था कि AI और सर्च इतने जुड़े हुए हैं कि उन्हें अलग करना मुमकिन नहीं है। लेकिन FTC के साथ हुए सेटलमेंट के बाद गूगल ने यह बदलाव किया है। अब स्कूलों और बच्चों के लिए AI का इस्तेमाल करना पूरी तरह से उनके कंट्रोल में होगा। यह फैसला AI के इस्तेमाल को लेकर काफी महत्वपूर्ण माना जा रहा है।",
+   "title_en": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "summary_en": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search. Google will let schools switch off AI in Search after $1B FTC settlement Sarah Perez 9:39 AM PST · December 16, 2026 Google is conceding the fight over AI, at least when it comes to its use by schools and children.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+   "published": "2026-12-16T17:39:53Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "61d42df4b0a0",
    "title": "AI की वजह से अभी नौकरियां नहीं जा रही हैं: एंथ्रोपिक",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
    "published": "2026-12-15T19:48:51Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "10637463227e",
-   "title": "कंपनियां AI का इस्तेमाल बढ़ा रही हैं, लेकिन टॉप कंपनियां आगे निकल रही हैं",
-   "summary_hi": "OpenAI की एक रिपोर्ट के मुताबिक, कंपनियां अब पहले से ज्यादा AI का इस्तेमाल कर रही हैं। हालांकि, टॉप 10 प्रतिशत कंपनियां बाकी कंपनियों के मुकाबले काफी तेजी से आगे बढ़ रही हैं। इस अंतर के बढ़ने के पीछे मुख्य कारण AI एजेंट्स जैसे कि Codex और Dots हैं। पिछले कुछ महीनों में इन AI एजेंट्स का इस्तेमाल कंपनियों में काफी ज्यादा बढ़ गया है, जिससे काम करने का तरीका और आउटपुट दोनों में बड़ा बदलाव आया है।",
-   "title_en": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "summary_en": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months.",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-   "published": "2026-12-15T19:27:47Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0e42f2c1452f",
-   "title": "Google ने Mac यूजर्स के लिए Gemini में नए फीचर्स जोड़े",
-   "summary_hi": "Google ने Mac के फ्री Gemini ऐप में कंप्यूटर यूज़ फीचर को ओपन कर दिया है। अब यह AI बैकग्राउंड में वेब फॉर्म भरने और फोटो एडिट करने जैसे काम कर सकता है, जिससे आपका माउस और स्क्रीन फ्री रहती है। इसके अलावा, इसमें Apple मेल इंटीग्रेशन, फाइल बनाने की सुविधा और विंडोज मिनी-चैट जैसे नए अपडेट्स भी दिए गए हैं। आप Alt+G दबाकर इस मिनी-चैट को आसानी से ओपन कर सकते हैं।",
-   "title_en": "Google opens background Computer Use to free Gemini Mac users",
-   "summary_en": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article Google opens background Computer Use to free Gemini Mac users appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "published": "2026-12-15T19:20:13Z",
    "likes": 0,
    "hi_src": "gemini"
   }
