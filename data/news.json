@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-16T03:29:08Z",
+ "updated": "2026-12-16T04:30:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "08dca12ebae5",
+   "title": "Base Labs ने लॉन्च किया नया AI मॉडल Nibbling",
+   "summary_hi": "Base Labs ने अपना नया AI मॉडल Nibbling लॉन्च कर दिया है। यह मॉडल Thinking Machines के Inkling 2 Small का एक नया वर्शन है। इस मॉडल को बनाने का मुख्य मकसद बेहतर एफिशिएंसी हासिल करना है, न कि कोई नया रिकॉर्ड बनाना। टेस्टिंग के दौरान देखा गया कि यह मॉडल कम टोकन्स का इस्तेमाल करके भी पुराने मॉडल के बराबर रिजल्ट देता है। कंपनी का कहना है कि यह मॉडल कम डेटा और कम टोकन्स के साथ भी अच्छा काम करता है।",
+   "title_en": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+   "summary_en": "Base Labs, the research arm of Baseten, has released Nibbling . The model is a post-trained version of Thinking Machines’ Inkling 2 Small . The goal is efficiency, not a new accuracy record. On 15 public benchmarks it never trained on, Nibbling scores 44.5 against 45.0 for its base model. It does so with 65% of the output tokens. TL;DR Size: 594B total, 17B active .",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-1-scaled.png",
+   "published": "2026-12-16T02:12:42Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "59e8352edf03",
    "title": "अलीबाबा ने ओपन-सोर्स किया OpenGuardrail, एआई एजेंट्स के रिस्की एक्शंस पर लगाएगा रोक",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
    "published": "2026-12-15T00:46:47Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a138f33e7638",
-   "title": "Kimi K3.1 Pro और DeepSeek V4.1 Flash के लिए बेस्ट प्लेटफॉर्म",
-   "summary_hi": "अगर आप Kimi K3.1 Pro और DeepSeek V4.1 Flash मॉडल्स का इस्तेमाल करना चाहते हैं, तो यह गाइड आपके लिए है। इसमें इन नए मॉडल्स के लिए बेस्ट API प्रोवाइडर्स की तुलना की गई है। साथ ही, एंटरप्राइज क्लाउड ऑप्शंस, डेटा कंट्रोल और सेल्फ-होस्टिंग के लिए जरूरी हार्डवेयर की जानकारी भी दी गई है। यह गाइड आपको सही प्रोवाइडर चुनने और इन मॉडल्स को इस्तेमाल करने का तरीका समझने में मदद करेगी। Moonshot AI और DeepSeek के ये लेटेस्ट मॉडल्स काफी चर्चा में हैं।",
-   "title_en": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-   "summary_en": "In this guide Kimi K3.1 Pro and DeepSeek V4.1 Flash at a glance Best provider by use case Kimi K3.1 Pro API providers compared DeepSeek V4.1 Flash API providers compared Enterprise cloud options API vs self-hosting: hardware requirements Licenses and data control How to call both models How to choose a provider FAQ Why this comparison is important Kimi K3.1 Pro and DeepSeek V4.1 Flash are the newest open-weight flagships from Moonshot AI and DeepSeek.",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-scaled.png",
-   "published": "2026-12-15T00:10:03Z",
    "likes": 0,
    "hi_src": "gemini"
   }
