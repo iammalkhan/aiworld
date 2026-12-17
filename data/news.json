@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T05:57:55Z",
+ "updated": "2026-12-17T06:52:46Z",
  "sample": false,
  "items": [
+  {
+   "id": "619e4f0a0258",
+   "title": "MapmyIndia ने लॉन्च किया नया 3D AI प्लेटफॉर्म",
+   "summary_hi": "MapmyIndia बनाने वाली कंपनी CE Info Systems ने अपना नया 3D प्लेटफॉर्म Mappls World लॉन्च किया है। यह प्लेटफॉर्म एक खास AI वर्ल्ड मॉडल पर काम करता है, जो फिजिकल दुनिया को डिजिटल रूप में दिखाता है। फिलहाल इसे लिमिटेड बीटा वर्जन के तौर पर वेब पर शुरू किया गया है। इसमें 3D मैप्स के साथ रियल-टाइम वॉइस और विजुअल नेविगेशन की सुविधा भी दी गई है। कंपनी इसे अभी केवल इनवाइट के जरिए ही एक्सेस करने दे रही है।",
+   "title_en": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
+   "summary_en": "CE Info Systems, the company behind MapmyIndia, has launched Mappls World, a 3D mapping and navigation platform powered by what the company describes as a foundational World Model of the physical environment. The platform is being rolled out as a limited, invite-only beta, starting with its web version. Mappls World combines a 3D representation of the Earth with real-time visual and voice navigation.",
+   "category": "मॉडल्स",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769104292891-1b728b84-a65f-4827-8625-3c2ecbda9afb-0rgxf.webp",
+   "published": "2026-12-17T06:22:52Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "43bc8488a56b",
    "title": "Perplexity AI ने सिक्योरिटी के लिए नया मॉडल लॉन्च किया",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/ltm-adds-ai-services-to-existing-raymond-james-partnership",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768663811498-7c6509f2-dcdd-4b8e-9a24-4548ce870056-vm9eri.webp",
    "published": "2026-12-16T06:00:31Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "61406f127608",
-   "title": "मेटा ने भारत में अपना नया AI एजेंट 'म्यूज' लॉन्च किया",
-   "summary_hi": "मेटा ने भारत में अपना पर्सनल AI एजेंट 'म्यूज' पेश कर दिया है। अब यूजर्स इस AI की मदद से खाना ऑर्डर करने, ट्रैवल बुकिंग, ऑनलाइन शॉपिंग और अपॉइंटमेंट मैनेज करने जैसे काम आसानी से कर पाएंगे। यह सर्विस फिलहाल iOS ऐप और व्हाट्सएप पर उपलब्ध है, जबकि इसका एंड्रॉइड वर्जन जल्द ही आएगा। अमेरिका में लॉन्च होने के कुछ महीनों बाद अब भारतीय यूजर्स भी इस नए AI मॉडल का इस्तेमाल कर सकेंगे। यह कंपनी का एक बड़ा कदम है।",
-   "title_en": "Meta’s Muse Arrives in India After WhatsApp Restricts Rival AI Agents",
-   "summary_en": "Meta has launched its personal AI agent Muse in India, allowing users to delegate tasks such as ordering food, booking travel, shopping online and managing appointments through its conversational interface. The agent is available through its iOS app and WhatsApp, with an Android version expected later. India is WhatsApp's largest market, with more than 500 million users. Muse's launch comes more than three months after its US debut in September.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1793799453231-fqn67.webp",
-   "published": "2026-12-16T06:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
