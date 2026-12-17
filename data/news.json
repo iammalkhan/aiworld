@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T20:52:55Z",
+ "updated": "2026-12-17T21:54:12Z",
  "sample": false,
  "items": [
+  {
+   "id": "6ee19beacb8e",
+   "title": "Mercor ने माना, सिक्योरिटी इश्यू के कारण क्लाइंट्स ने काम रोका",
+   "summary_hi": "AI डेटा-लेबलिंग कंपनी Mercor ने यह माना है कि एक सिक्योरिटी इश्यू की वजह से उनके कुछ क्लाइंट्स ने अपने प्रोजेक्ट्स को फिलहाल रोक दिया है। इससे पहले ऐसी खबरें आई थीं कि सिलिकॉन वैली की कई बड़ी AI कंपनियां Mercor के साथ काम बंद कर रही हैं। कंपनी के CEO ने चीन से जुड़े आरोपों पर भी बात की है, जो एक कॉम्पिटिटर से जुड़े गुमनाम अकाउंट द्वारा लगाए गए थे। फिलहाल कंपनी इन समस्याओं को सुलझाने में लगी है।",
+   "title_en": "Mercor acknowledges customers paused projects after security incident",
+   "summary_en": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims. Mercor acknowledges customers paused projects after security incident Jagmeet Singh 12:58 PM PST · December 17, 2026 Days after reports suggested that some of Silicon Valley’s leading AI companies had suspended work with Mercor , the AI data-labeling startup has publicly acknowledged that a security incident prompted some customers to temporarily pause projects.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+   "published": "2026-12-17T20:58:38Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "1671aa9739a9",
+   "title": "Nvidia के CEO जेनसन हुआंग के समर्थन में आए कॉमर्स सेक्रेटरी",
+   "summary_hi": "अमेरिकी कॉमर्स सेक्रेटरी हॉवर्ड लटनिक ने सीनेट बैंकिंग कमेटी के सामने Nvidia के CEO जेनसन हुआंग का बचाव किया है। लटनिक ने कहा कि उन्हें ऐसी कोई जानकारी नहीं है जिससे यह साबित हो सके कि हुआंग ने नेशनल सिक्योरिटी को खतरे में डाला है। सीनेट में सुनवाई के दौरान लटनिक ने हुआंग का समर्थन करते हुए कहा कि उन पर लगे आरोप सही नहीं हैं। इस बयान के बाद अब हुआंग को लेकर चल रही चर्चाओं ने नया मोड़ ले लिया है।",
+   "title_en": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "summary_en": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk. Lutnick stands by embattled Nvidia CEO Jensen Huang Amanda Silberling 12:52 PM PST · December 17, 2026 United States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday.",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
+   "published": "2026-12-17T20:52:29Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f6b630bb46eb",
    "title": "Claude का नया फीचर अब टाइपिंग को बनाएगा आसान",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
    "published": "2026-12-17T00:21:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3bf7f4bcfffb",
-   "title": "PerfectTed का कमाल: AI से बदल रही है काम करने की रफ्तार",
-   "summary_hi": "PerfectTed कंपनी अब अपने काम को आसान बनाने के लिए OpenAI के ChatGPT और Codex जैसे AI मॉडल का इस्तेमाल कर रही है। इस टेक्नोलॉजी की मदद से टीम अपनी क्रिएटिविटी बढ़ा रही है और अपने काम को ऑटोमेट कर रही है। कंपनी अपने ब्रांड को ग्लोबल लेवल पर बढ़ाने के लिए डेटा और AI का सही इस्तेमाल कर रही है। शुरुआती आइडिया से लेकर बड़े कैंपेन तक, PerfectTed अपनी पूरी टीम को बेहतर तरीके से काम करने में मदद कर रही है।",
-   "title_en": "PerfectTed is making AI everyone’s advantage",
-   "summary_en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. Why OpenAI Products Solutions Resources Customers Pricing Try OpenAI Contact sales Why OpenAI Products Solutions Resources Customers Pricing Contact sales Try OpenAI OpenAI December 17, 2026 From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a growing team make more of its own ideas.",
-   "category": "सब",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-17T00:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d475ccd61a36",
-   "title": "Google ने अपना पहला साइबर सिक्योरिटी AI मॉडल Titanium लॉन्च किया",
-   "summary_hi": "Google ने अपना पहला डेडिकेटेड साइबर सिक्योरिटी फ्रंटियर मॉडल Titanium लॉन्च कर दिया है। कंपनी ने इसे अभी कुछ चुनिंदा पार्टनर ऑर्गेनाइजेशन्स के लिए ही उपलब्ध कराया है। Google का कहना है कि यह नया AI मॉडल काफी पावरफुल है। इस मॉडल का इस्तेमाल करके रिसर्चर्स ने क्रिटिकल सिस्टम्स में मौजूद जीरो-डे वल्नरेबिलिटीज़ को ढूंढने में मदद की है। यह मॉडल साइबर सुरक्षा के क्षेत्र में कंपनी का एक बड़ा कदम माना जा रहा है।",
-   "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
-   "summary_en": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says. Google launches Titanium, its first dedicated frontier cyber model Lucas Ropek 2:01 PM PST · December 16, 2026 Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday.",
-   "category": "रिसर्च",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
-   "published": "2026-12-16T22:01:11Z",
    "likes": 0,
    "hi_src": "gemini"
   }
