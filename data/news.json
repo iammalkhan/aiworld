@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17T01:58:59Z",
+ "updated": "2026-12-17T02:56:20Z",
  "sample": false,
  "items": [
+  {
+   "id": "1e5f1687cb0d",
+   "title": "2026 के बेस्ट AI डिसीजन मॉडल की रैंकिंग",
+   "summary_hi": "AI डिसीजन मॉडल किसी फिक्स्ड लिस्ट में से जवाब चुनते हैं और हर ऑप्शन के लिए प्रोबेबिलिटी बताते हैं। ये मॉडल कोई टेक्स्ट नहीं लिखते, इसलिए आपको सिर्फ इनपुट डेटा के लिए पैसे देने पड़ते हैं। टाइपसेफ कंपनी द्वारा जेव लॉन्च करने के बाद इस कैटेगरी में काफी तेजी आई है। अब आर्टिफिशियल एनालिसिस ने मार्केट में मौजूद कई मॉडल्स को टेस्ट करके उनकी रैंकिंग जारी की है। इस गाइड में 2026 के सबसे बेहतरीन डिसीजन मॉडल्स की लिस्ट दी गई है।",
+   "title_en": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+   "summary_en": "AI decision models pick from a fixed list of answers and return a probability for each one. They write no text, so you pay only for input tokens. The category took off when TypeSafe announced Jev on September 15, 2026 . 3 months later, Artificial Analysis ranks 34 of them . This guide ranks the best decision models in 2026 by independent score.",
+   "category": "सब",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works-150x150.png",
+   "published": "2026-12-17T02:26:09Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "624cc6e8f081",
    "title": "मेटा के म्यूज टूल में अब इमेज और वीडियो बनाने का नया फीचर",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-decision-2-with-just-120ms-latency",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ai-news-updates/gmail-enters-gemini-era-with-ai-overviews-writing-tools-inbox-prioritisation-1769241916735-Google-Gemini-2-Dera.webp",
    "published": "2026-12-16T05:37:12Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "5f869bdb5491",
-   "title": "फॉरवर्ड डिप्लॉयड इंजीनियर का बढ़ा क्रेज",
-   "summary_hi": "पहले फॉरवर्ड डिप्लॉयड इंजीनियर का रोल सिर्फ पलेंटियर कंपनी तक सीमित था। इसमें इंजीनियर सीधे कस्टमर के साथ बैठकर उनकी असली समस्या समझते थे और सॉफ्टवेयर के पूरी तरह चलने तक वहीं रुकते थे। लेकिन 2026 में यह जॉब प्रोफाइल हर AI कंपनी, आईटी सर्विस फर्म और ट्रेनिंग प्रोवाइडर की पहली पसंद बन गई है। अब हर कंपनी को ऐसे इंजीनियरों की जरूरत है जो क्लाइंट के साथ मिलकर काम कर सकें और उनके डेटा और मॉडल को सही से लागू कर सकें।",
-   "title_en": "The Year the Forward Deployed Engineer Went Mainstream",
-   "summary_en": "For most of its life, the forward-deployed engineer (FDE) was a Palantir job title: an engineer who sits with a customer, figures out the real problem, and stays until the software runs in production. In 2026, it became the job every AI company, IT services firm and training provider wanted a piece of. The reason was simple.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/2026-the-year-the-forward-deployed-engineer-went-mainstream",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1791580863111-5ym44.webp",
-   "published": "2026-12-16T04:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
