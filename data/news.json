@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-17T12:49:28Z",
+ "updated": "2026-12-17T14:10:56Z",
  "sample": false,
  "items": [
+  {
+   "id": "beea060f0914",
+   "title": "AI एजेंट के साथ पैसों का लेन-देन करना हो सकता है रिस्की",
+   "summary_hi": "आजकल लोग अपने बैंक अकाउंट्स का एक्सेस AI एजेंट्स को दे रहे हैं। इसे लेकर सिटी बैंक, बैंक ऑफ अमेरिका और जेपी मॉर्गन चेस जैसे बड़े बैंकों ने अपने कस्टमर्स को चेतावनी दी है। बैंकों का कहना है कि अगर AI एजेंट आपके पैसों के साथ कुछ गलत करता है, तो इसके लिए बैंक जिम्मेदार नहीं होंगे। कंपनियां अपनी पॉलिसी में नए नियम जोड़ रही हैं ताकि मेटा के Muse या ChatGPT के Dots जैसे एजेंट्स से जुड़ी जवाबदेही साफ रहे।",
+   "title_en": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "summary_en": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-17T13:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "d34f3a94bc89",
+   "title": "GPT-6.3 Astra का इस्तेमाल कर बिटकॉइन एन्क्रिप्शन पर रिसर्च",
+   "summary_hi": "सिंगुआ यूनिवर्सिटी के एक रिसर्चर ने OpenAI के GPT-6.3 Astra मॉडल का इस्तेमाल करके बिटकॉइन और वेब एन्क्रिप्शन को तोड़ने का एक थ्योरेटिकल तरीका खोजा है। हालांकि यह तरीका अभी बहुत धीमा है और असल दुनिया में इसका इस्तेमाल नहीं हो सकता, लेकिन एक्सपर्ट्स का कहना है कि AI भविष्य में इसे बेहतर बना सकता है। कंपनी और रिसर्चर दोनों ने सलाह दी है कि सुरक्षा के लिए अब हमें जल्दी से पोस्ट-क्वांटम क्रिप्टोग्राफी की तरफ बढ़ना चाहिए।",
+   "title_en": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+   "summary_en": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png",
+   "published": "2026-12-17T12:47:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2ab8cde16788",
    "title": "OpenAI का नया AI टूल साइबर हमलों को और खतरनाक बना रहा है",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-16T13:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "466db88afb32",
-   "title": "AI के दौर में डेटा सिक्योरिटी को बनाना एक फायदा",
-   "summary_hi": "आजकल कंपनियां अपने डेटा से नई वैल्यू निकालने के लिए AI का इस्तेमाल बढ़ा रही हैं। इससे एनालिटिक्स तेज हो रहा है और बेहतर AI मॉडल तैयार किए जा रहे हैं। लेकिन कंपनियों के सामने एक बड़ी चुनौती यह है कि वे ज्यादा डेटा को कैसे एक्सेस करें, ताकि संवेदनशील जानकारी लीक होने का खतरा न बढ़े। पोस्ट-क्वांटम क्रिप्टोग्राफी के नियमों के बीच डेटा सिक्योरिटी और AI का इस्तेमाल साथ-साथ करना कंपनियों के लिए एक मुश्किल काम बन गया है।",
-   "title_en": "Making data security an advantage in the AI era",
-   "summary_en": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact.",
-   "category": "सेफ्टी",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-   "published": "2026-12-16T13:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0ae450082934",
-   "title": "बेंगलुरु की AI रिक्रूटिंग स्टार्टअप Kello को मिली फंडिंग",
-   "summary_hi": "बेंगलुरु की AI रिक्रूटिंग स्टार्टअप कंपनी Kello ने अपनी सीड फंडिंग राउंड में निवेश जुटाया है। इस राउंड को Peak XV ने लीड किया है और इसमें कुणाल शाह तथा Day Zero Ventures ने भी हिस्सा लिया है। कंपनी इस फंड का इस्तेमाल अपनी सर्च टेक्नोलॉजी को बेहतर बनाने, अपनी टीम को बढ़ाने और ग्लोबल लेवल पर अपने बिजनेस का विस्तार करने के लिए करेगी। यह निवेश कंपनी को मार्केट में आगे बढ़ने में मदद करेगा।",
-   "title_en": "AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV",
-   "summary_en": "Bengaluru-based AI recruiting startup Kello has raised $3.71 million in a seed round led by Peak XV . The round also saw participation from CRED founder and WhatsApp CEO Kunal Shah and Day Zero Ventures. The company will use the capital to expand globally, develop its proprietary search technology, and grow its team.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243719489-e5b0b88b-962e-4949-9962-2859ae2c13e8-ln8zdq.webp",
-   "published": "2026-12-16T12:40:43Z",
    "likes": 0,
    "hi_src": "gemini"
   }
