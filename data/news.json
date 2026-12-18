@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T04:00:15Z",
+ "updated": "2026-12-18T04:58:16Z",
  "sample": false,
  "items": [
+  {
+   "id": "51ece29d8d93",
+   "title": "मेटा का नया AI डेटा सेंटर और बिजली का संकट",
+   "summary_hi": "मेटा लुइसियाना में अपना एक बड़ा AI डेटा सेंटर बनाने की तैयारी कर रही है। इस प्रोजेक्ट को बिजली देने के लिए एंटरजी कंपनी सात नए गैस पावर प्लांट बनाना चाहती है। इस वजह से स्थानीय लोगों को डर है कि बिजली का खर्च बढ़ सकता है। यह मामला दिखाता है कि कैसे AI मॉडल की बढ़ती भूख के कारण आम लोगों पर बिजली के बिल का बोझ बढ़ सकता है और नई सरकारी पॉलिसी की परीक्षा हो रही है।",
+   "title_en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "summary_en": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
+   "category": "सेफ्टी",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-18T02:01:55Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1fd9096066a5",
    "title": "Thinking Machines ने अपना रियल-टाइम AI मॉडल लॉन्च किया",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-5-scaled.png",
    "published": "2026-12-17T05:25:14Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4b07678ec5ad",
-   "title": "Character.AI की बिक्री को कोर्ट से मिली मंजूरी",
-   "summary_hi": "Character.AI कंपनी को अपना ऐप और चैटबॉट बिजनेस बेचने के लिए कोर्ट से मंजूरी मिल गई है। कंपनी इसे Smirks and Pangs नाम की फर्म को बेचेगी। इस डील को लेकर डेटा सुरक्षा से जुड़ी चिंताएं भी जताई गई थीं, लेकिन जज ने उन्हें दरकिनार कर दिया। एक दूसरी कंपनी ने ज्यादा पैसों की बोली लगाई थी, जिसे कोर्ट ने खारिज कर दिया। अब यह डील पूरी होने का रास्ता साफ हो गया है।",
-   "title_en": "Character.AI's $25 Million Bankruptcy Sale Gets Court Nod Despite Data Concerns",
-   "summary_en": "Character.AI has received US bankruptcy court approval to sell its app and chatbot business for $24.7 million to Smirks and Pangs, a company backed by venture fund Octave, after a judge rejected objections from a competing bidder that had offered $40 million. US Bankruptcy Judge Brendan Shannon approved the transaction on December 16, at a hearing in Wilmington, Delaware.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1794631175832-exesxr.webp",
-   "published": "2026-12-17T05:24:46Z",
    "likes": 0,
    "hi_src": "gemini"
   }
