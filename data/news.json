@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T17:51:15Z",
+ "updated": "2026-12-18T18:48:10Z",
  "sample": false,
  "items": [
+  {
+   "id": "964c096dc983",
+   "title": "डॉल्फिन की तरह बात करने वाले ड्रोन अब समुद्र में करेंगे निगरानी",
+   "summary_hi": "जर्मनी की कंपनियां यूरोएटलस और इवोलॉजिक्स ने मिलकर एक खास अंडरवॉटर ड्रोन बनाया है। यह ड्रोन डॉल्फिन की तरह आवाज निकालकर आपस में बात कर सकता है, जिससे दुश्मन को इनकी बातचीत का पता नहीं चलेगा। ये ड्रोन समुद्र के अंदर छिपी हुई सबमरीन और माइन्स का पता लगाने में मदद करेंगे। यूरोप के पास समुद्र में बिछी केबल्स की सुरक्षा के लिए इन ड्रोन का इस्तेमाल किया जाएगा। यह तकनीक समुद्र में निगरानी को और भी ज्यादा सुरक्षित और गुप्त बना देगी।",
+   "title_en": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "summary_en": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics .",
+   "category": "कंपनियां",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+   "published": "2026-12-18T17:59:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f77cb564e224",
+   "title": "ChatGPT अब देख, सुन और बोल सकता है",
+   "summary_hi": "OpenAI ने अपने पुराने वॉइस मोड को हटाकर नया GPT-Live-1.2 मॉडल पेश किया है। इस नए अपडेट के साथ ChatGPT अब लाइव वीडियो को प्रोसेस कर सकता है। यह कैमरा या शेयर की गई स्क्रीन पर जो भी देखता है, उस पर तुरंत जवाब दे सकता है। इसके अलावा, कंपनी ने इसमें 15 नई आवाज़ें भी जोड़ी हैं। डेवलपर्स अब API के जरिए फुल-डुप्लेक्स वीडियो का इस्तेमाल कर सकते हैं। यह फीचर ChatGPT को पहले से कहीं ज्यादा स्मार्ट बनाता है।",
+   "title_en": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "summary_en": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+   "published": "2026-12-18T17:43:37Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f4b16f7d1d98",
    "title": "एक्सेन्चर का साइबर सिक्योरिटी बिजनेस तेजी से बढ़ रहा है",
@@ -367,6 +395,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "d7e1ba763c15",
+   "title": "ChatGPT में इंटेलिजेंट UI कैसे बनाया गया",
+   "summary_hi": "OpenAI ने बताया है कि उन्होंने ChatGPT में इंटेलिजेंट UI को कैसे तैयार किया है। इसके लिए कंपनी ने एक नए रिस्पॉन्स फॉर्मेट का इस्तेमाल किया है। साथ ही, इसमें सर्वर-साइड कंपाइलर, क्लाइंट रनटाइम और प्लेटफॉर्म-नेटिव रेंडरर्स जैसी तकनीकें शामिल की गई हैं। इन सभी चीजों को मिलाकर इस नए इंटरफेस को बनाया गया है, जिससे यूजर का अनुभव और बेहतर हो सके। यह जानकारी उन लोगों के लिए है जो AI मॉडल के काम करने के तरीके को समझना चाहते हैं।",
+   "title_en": "How we built Intelligent UI in ChatGPT",
+   "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T08:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "13912be3e1bf",
    "title": "साल 2026 में भारत के डीप टेक सेक्टर में निवेश का हाल",
    "summary_hi": "साल 2026 में भारत के डीप टेक इकोसिस्टम में इन्वेस्टर्स ने काफी दिलचस्पी दिखाई है। स्पेस टेक्नोलॉजी, सेमीकंडक्टर, रोबोटिक्स और क्वांटम कंप्यूटिंग जैसी फील्ड्स में स्टार्टअप्स को काफी फंडिंग मिली है। इन कंपनियों का फोकस अपना हार्डवेयर बनाने, मैन्युफैक्चरिंग बढ़ाने और प्रोडक्ट्स को मार्केट में लाने पर है। इंडिया डीप टेक एलायंस की रिपोर्ट के मुताबिक, कई स्टार्टअप्स ने अपने काम को आगे बढ़ाने के लिए बड़ी फंडिंग जुटाई है। यह निवेश पिछले एक साल के दौरान अलग-अलग कंपनियों में हुआ है।",
@@ -503,6 +545,20 @@
    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
    "published": "2026-12-18T01:02:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "73dd2a7b8870",
+   "title": "ChatGPT का नया मार्केटिंग प्लगइन",
+   "summary_hi": "अब आप ChatGPT के नए मार्केटिंग प्लगइन का इस्तेमाल करके अपने मार्केटिंग के काम को आसान बना सकते हैं। यह टूल कस्टमर डेटा और रिसर्च को समझने में आपकी मदद करता है। इसकी मदद से आप आसानी से कैंपेन ब्रीफ, ब्रांड के हिसाब से ईमेल, विज्ञापन और वीडियो कंटेंट तैयार कर सकते हैं। यह नया फीचर मार्केटिंग से जुड़े कामों को तेजी से पूरा करने के लिए एक बेहतरीन विकल्प है। कंपनी ने इसे खास तौर पर मार्केटिंग प्रोफेशनल के लिए बनाया है।",
+   "title_en": "Market beyond your means",
+   "summary_en": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -783,62 +839,6 @@
    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
    "published": "2026-12-17T18:00:08Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "20d7738e2d90",
-   "title": "Nvidia के बोर्ड को चिप स्मगलिंग पर देनी होगी गवाही",
-   "summary_hi": "Nvidia के चेयरमैन हार्वे जोन्स को अगले साल जनवरी में पब्लिक के सामने गवाही देने के लिए कहा गया है। मामला कंपनी के एडवांस्ड AI चिप्स की चीन में कथित स्मगलिंग से जुड़ा है। लॉ मेकर्स इस बात से परेशान हैं और वे इस पूरे मामले में कंपनी से और जवाब चाहते हैं। इसी वजह से Nvidia के बोर्ड को इस मामले में सफाई देने के लिए बुलाया गया है ताकि सच्चाई सामने आ सके।",
-   "title_en": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "summary_en": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China. Nvidia’s board told to testify publicly about chip smuggling next year Tim Fernholz 9:42 AM PST · December 17, 2026 Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China.",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-   "published": "2026-12-17T17:42:57Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "758ae1dccfc5",
-   "title": "रोबोटिक्स और इंडस्ट्री के लिए Arm और Anthropic ला रहे हैं नया स्टैंडर्ड",
-   "summary_hi": "Arm, Anthropic और Janelia Research Campus मिलकर Model Hardware Standard को रोबोटिक्स और इंडस्ट्री में बढ़ा रहे हैं। यह स्टैंडर्ड अलग-अलग कंपनियों के डिवाइसेस को एक नेटवर्क पर AI एजेंट्स के जरिए कंट्रोल करने में मदद करेगा। AWS और Infineon जैसी कंपनियां अभी इसे टेस्ट कर रही हैं। इस टेक्नोलॉजी का ओपन-सोर्स वर्जन साल 2027 की पहली छमाही में रिलीज किया जाएगा। इससे अलग-अलग मैन्युफैक्चरर्स के डिवाइसेस को एक साथ जोड़कर काम करना काफी आसान हो जाएगा।",
-   "title_en": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-   "summary_en": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthropic want one standard for AI agents in robotics and industry appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png",
-   "published": "2026-12-17T17:41:20Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f3dbced320f5",
-   "title": "iPhone पर आया Google Finance का नया ऐप",
-   "summary_hi": "अब iPhone यूजर्स के लिए Google Finance का नया ऐप आ गया है। इस ऐप की मदद से यूजर्स आसानी से मार्केट और अपने पोर्टफोलियो को ट्रैक कर पाएंगे। Google ने इस ऐप को पूरी दुनिया में लॉन्च कर दिया है। इससे पहले यह ऐप Android यूजर्स के लिए उपलब्ध कराया गया था। अब iPhone यूजर्स भी AI की मदद से अपने फाइनेंस से जुड़े सवालों के जवाब पा सकेंगे और मार्केट पर नजर रख पाएंगे।",
-   "title_en": "Google Finance lands on iPhone with AI answers about your portfolio",
-   "summary_en": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder . iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. Google is launching the iOS version worldwide, about six months after the Android app made its own global debut.",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/google_logo_wall-2.png",
-   "published": "2026-12-17T17:00:48Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "fbd471c91c49",
-   "title": "पॉकेट कंपनी का नया कदम और बिजनेस ग्रोथ",
-   "summary_hi": "पॉकेट कंपनी अब काम को ऑटोमेट करने के लिए एक नया AI एजेंट लाने की तैयारी कर रही है। कंपनी ने बताया है कि उन्होंने अपने डिवाइस की काफी बिक्री की है। कंपनी की कमाई में भी काफी बढ़ोतरी देखी गई है। अब उनकी कुल कमाई का एक बड़ा हिस्सा सॉफ्टवेयर से आ रहा है। कंपनी का बिजनेस लगातार बढ़ रहा है और वे अपने काम को और बेहतर बनाने के लिए नए AI मॉडल पर काम कर रहे हैं।",
-   "title_en": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "summary_en": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
-   "published": "2026-12-17T17:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
