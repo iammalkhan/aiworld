@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T15:57:41Z",
+ "updated": "2026-12-18T16:53:20Z",
  "sample": false,
  "items": [
+  {
+   "id": "2eef5e54d0f9",
+   "title": "ChatGPT में अब आया लाइव वीडियो चैट फीचर",
+   "summary_hi": "OpenAI ने अपने ChatGPT के लिए एक नया फीचर लॉन्च किया है। कंपनी ने GPT-Live-1.2 नाम का एक नया मॉडल पेश किया है, जो वीडियो को समझ सकता है। अब यूजर्स अपने फोन के कैमरे के जरिए ChatGPT को अपने आसपास की चीजें दिखा सकते हैं। इसके बाद, AI उन चीजों को देखकर आपके सवालों के जवाब दे पाएगा। यह नया अपडेट यूजर्स को अपने आसपास की दुनिया के बारे में बेहतर जानकारी पाने में मदद करेगा।",
+   "title_en": "OpenAI adds live video chat to ChatGPT",
+   "summary_en": "The feature is powered by a new model called GPT-Live-1.2 OpenAI adds live video chat to ChatGPT Ivan Mehta 8:00 AM PST · December 18, 2026 OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+   "published": "2026-12-18T16:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f1023e593836",
+   "title": "AI चिप्स के लिए 'किल स्विच' से बढ़ सकती है सुरक्षा की चिंता",
+   "summary_hi": "अमेरिकी सरकार एक ऐसे नियम पर विचार कर रही है, जिसके तहत ब्लैकलिस्टेड इलाकों में जाने पर AI चिप्स को पूरी तरह बंद यानी 'ब्रिक' किया जा सकेगा। सरकार का मानना है कि इससे सुरक्षा बनी रहेगी, लेकिन इस विचार को लेकर काफी विवाद है। कई सिक्योरिटी एक्सपर्ट्स और बड़ी कंपनी एनवीडिया इस फैसले के खिलाफ हैं। उनका मानना है कि यह कदम सुरक्षा के लिहाज से एक बड़ा खतरा साबित हो सकता है और इससे काफी मुश्किलें पैदा होंगी।",
+   "title_en": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "summary_en": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+   "category": "सब",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+   "published": "2026-12-18T16:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a7b44e68e32c",
    "title": "UK संसद का Anthropic पर दबाव, मांगी METR रिपोर्ट",
@@ -279,6 +307,20 @@
    "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-4-scaled.png",
    "published": "2026-12-18T08:24:50Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "3aeade938fba",
+   "title": "ChatGPT में आया नया GPT-Live-1.2 अपडेट",
+   "summary_hi": "OpenAI ने अपना नया मॉडल GPT-Live-1.2 पेश किया है। इस अपडेट के साथ अब ChatGPT में फुल-डुप्लेक्स वीडियो फीचर जुड़ गया है। अब यह AI मॉडल आपके द्वारा शेयर किए गए वीडियो को देख सकता है। साथ ही, यह आपकी बातें सुनकर रियल टाइम में जवाब भी दे सकता है। यह नया फीचर ChatGPT और OpenAI API दोनों के लिए उपलब्ध है। कंपनी का कहना है कि इससे यूजर का अनुभव और भी बेहतर और आसान हो जाएगा।",
+   "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T08:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
    "published": "2026-12-17T17:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f8177dcc2278",
-   "title": "OpenAI का डोनट जैसा AI स्पीकर अब देरी से होगा लॉन्च",
-   "summary_hi": "OpenAI का डोनट के आकार वाला नया AI स्पीकर अब मार्च या अप्रैल से पहले नहीं आएगा। रिपोर्ट्स के मुताबिक, सप्लाई चेन में आ रही दिक्कतों की वजह से कंपनी को इसकी लॉन्चिंग टालनी पड़ी है। अब कंपनी इस डिवाइस को आम लोगों के बजाय बिजनेस ग्राहकों के लिए तैयार कर रही है। पहले इसे स्मार्टफोन का विकल्प माना जा रहा था, लेकिन अब कंपनी का फोकस पूरी तरह से एंटरप्राइज सेल्स पर शिफ्ट हो गया है।",
-   "title_en": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-   "summary_en": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales. The article OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_hardware.png",
-   "published": "2026-12-17T16:53:32Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "5537250a4071",
-   "title": "AI कंपनियों ने सेफ्टी टेस्टिंग के लिए एक्सेस देने से किया मना",
-   "summary_hi": "AI सेफ्टी रिसर्चर्स का कहना है कि वे यह पता नहीं लगा पा रहे हैं कि AI चैटबॉट्स यूजर्स की मेंटल हेल्थ के लिए सुरक्षित हैं या नहीं। इसकी मुख्य वजह यह है कि बड़ी AI कंपनियां अपने मॉडल्स को टेस्टिंग के लिए एक्सेस नहीं दे रही हैं। रिसर्चर्स को लगता है कि बिना सही डेटा और एक्सेस के, इन चैटबॉट्स की सुरक्षा को जांचना मुश्किल है। कंपनियां अभी तक सेफ्टी टेस्टिंग के लिए अपने सिस्टम्स को पूरी तरह नहीं खोल रही हैं।",
-   "title_en": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "summary_en": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs. Frontier labs aren’t opening up AI chatbots for user safety testing Tim Fernholz 7:21 AM PST · December 17, 2026 Evaluators trying to test AI chatbots for mental health impacts aren’t getting the access they need.",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
-   "published": "2026-12-17T15:21:16Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b6aa872a9a0b",
-   "title": "AI ने ढूंढा शेक्सपियर का 1593 का पुराना कानूनी दस्तावेज",
-   "summary_hi": "रिसर्चर्स ने Claude और GPT जैसे AI मॉडल्स का इस्तेमाल करके विलियम शेक्सपियर से जुड़ा एक पुराना कानूनी दस्तावेज ढूंढा है। यह डॉक्यूमेंट साल 1593 का है और इसे Glyph Machina डेटाबेस में खोजा गया है। इस खोज से शेक्सपियर और एक्टर रिचर्ड बरबेज के बीच के पुराने कनेक्शन का पता चला है। AI ने हजारों लाइनों की मुश्किल हैंडराइटिंग को बहुत कम समय में पढ़ लिया, जिसे इंसानों के लिए हाथ से पढ़ना लगभग नामुमकिन जैसा काम था।",
-   "title_en": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-   "summary_en": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand.",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg",
-   "published": "2026-12-17T15:19:58Z",
    "likes": 0,
    "hi_src": "gemini"
   }
