@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T20:51:03Z",
+ "updated": "2026-12-18T21:49:49Z",
  "sample": false,
  "items": [
+  {
+   "id": "d62a01499d2c",
+   "title": "Anthropic की रफ्तार पर बहस और वॉल स्ट्रीट की उम्मीदें",
+   "summary_hi": "AI कंपनी Anthropic चाहती है कि AI मॉडल्स के डेवलपमेंट की रफ्तार को थोड़ा धीमा रखा जाए। कंपनी, सेफ्टी रिसर्चर्स और कानून बनाने वाले सभी इस बात पर जोर दे रहे हैं कि पावरफुल AI को सावधानी से डेवलप किया जाए। वहीं दूसरी तरफ, वॉल स्ट्रीट के एनालिस्ट्स का मानना है कि यह कंपनी आने वाले समय में बहुत बड़ा रेवेन्यू जनरेट करेगी। वे इस कंपनी के भविष्य को लेकर काफी पॉजिटिव हैं और मान रहे हैं कि इसका बिजनेस तेजी से बढ़ेगा।",
+   "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "summary_en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models. Anthropic wants to pace AI development. Wall Street is betting on acceleration. Rebecca Bellan 12:48 PM PST · December 18, 2026 Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031.",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+   "published": "2026-12-18T20:48:26Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "5dff4c69c91a",
    "title": "माइक्रोसॉफ्ट ने क्वांटम-सेफ एन्क्रिप्शन की डेडलाइन को आगे बढ़ाया",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
    "image": "https://media.wired.com/photos/6b22f87bcfba6777039b8f67/master/pass/Audit-Frontier-Labs-Business.jpg",
    "published": "2026-12-17T18:16:09Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bd3f7bc849b7",
-   "title": "Claude का नया फीचर: अब बोलकर सीधे दूसरी ऐप्स में लिखें टेक्स्ट",
-   "summary_hi": "Claude डेस्कटॉप ऐप में एक नया 'क्विक राइट' बीटा फीचर आया है। इसकी मदद से आप अपनी आवाज़ का इस्तेमाल करके सीधे दूसरी ऐप्स और वेबसाइट्स पर टाइप कर सकते हैं। अब आपको Claude ऐप से टेक्स्ट कॉपी करने की ज़रूरत नहीं पड़ेगी। सेटिंग्स में इस फीचर को ऑन करने के बाद, बस एक कीबोर्ड शॉर्टकट दबाएं और किसी भी टेक्स्ट बॉक्स में बोलना शुरू करें। यह फीचर विंडोज, मैक और लिनक्स तीनों प्लेटफॉर्म्स पर काम करता है।",
-   "title_en": "You can use Claude to dictate text in other apps and websites now",
-   "summary_en": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-17T18:12:25Z",
    "likes": 0,
    "hi_src": "gemini"
   }
