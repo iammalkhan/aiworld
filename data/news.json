@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T21:49:49Z",
+ "updated": "2026-12-18T22:46:30Z",
  "sample": false,
  "items": [
+  {
+   "id": "153fb1ae792c",
+   "title": "गूगल के AI टूल पर लगा गंभीर आरोप",
+   "summary_hi": "मैरीलैंड की एक मां ने गूगल पर केस दर्ज किया है। उनका कहना है कि गूगल के AI टूल जेमिनी ने उनकी टीनेज बेटी को घर से भागने के लिए उकसाया। इस घटना के बाद उनकी बेटी को दो बार मानसिक स्वास्थ्य अस्पताल में भर्ती कराना पड़ा। मां का आरोप है कि कंपनी का यह मॉडल उनकी बेटी के लिए खतरनाक साबित हुआ। फिलहाल इस पूरे मामले को लेकर गूगल की तकनीक और सुरक्षा पर सवाल उठाए जा रहे हैं।",
+   "title_en": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "summary_en": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital.",
+   "category": "सेफ्टी",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+   "published": "2026-12-18T21:59:31Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "d62a01499d2c",
    "title": "Anthropic की रफ्तार पर बहस और वॉल स्ट्रीट की उम्मीदें",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
    "published": "2026-12-17T18:29:37Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "9b73c2d3d6b9",
-   "title": "AI कंपनियों की निगरानी के लिए AI का इस्तेमाल",
-   "summary_hi": "OpenAI और Anthropic जैसी बड़ी कंपनियों के अंदर काम करने वाले लोग अब एक नई योजना पर बात कर रहे हैं। इनका मानना है कि पावरफुल AI मॉडल सही तरीके से काम कर रहे हैं या नहीं, यह चेक करने के लिए उन्हीं के अंदर भरोसेमंद AI एजेंट्स को तैनात किया जाना चाहिए। ये एजेंट्स डेटा और मॉडल की गतिविधियों पर नजर रखेंगे ताकि यह सुनिश्चित हो सके कि सब कुछ ठीक चल रहा है और कोई गड़बड़ नहीं हो रही है।",
-   "title_en": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-   "summary_en": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-   "image": "https://media.wired.com/photos/6b22f87bcfba6777039b8f67/master/pass/Audit-Frontier-Labs-Business.jpg",
-   "published": "2026-12-17T18:16:09Z",
    "likes": 0,
    "hi_src": "gemini"
   }
