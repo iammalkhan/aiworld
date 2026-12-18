@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:59:41Z",
+ "updated": "2026-12-18T20:51:03Z",
  "sample": false,
  "items": [
   {
@@ -293,6 +293,20 @@
    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
    "published": "2026-12-18T11:49:29Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "7937d54a3be5",
+   "title": "AI रिसर्च में इंसानी निगरानी पर OpenAI का फोकस",
+   "summary_hi": "OpenAI अब यह चेक कर रहा है कि AI रिसर्च के दौरान इंसान कितनी निगरानी रख पा रहे हैं। कंपनी यह ट्रैक कर रही है कि उनका Codex मॉडल एक्सपेरिमेंट डिजाइन करते समय क्या फैसले लेता है। रिसर्चर्स यह भी देख रहे हैं कि वे इन फैसलों को कितनी बार सही तरीके से पहचान पाते हैं। इस प्रोसेस का मकसद यह समझना है कि AI के काम में इंसानी दखल और कंट्रोल कितना जरूरी है और इसे कैसे बेहतर बनाया जा सकता है।",
+   "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary_en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "category": "सेफ्टी",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T11:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-17T18:12:25Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c202a2d7eca8",
-   "title": "Lovable अब मोबाइल ऐप्स बनाने की सुविधा दे रहा है",
-   "summary_hi": "AI टूल Lovable ने अपने प्लेटफॉर्म में बड़ा अपडेट किया है। अब कंपनी के जरिए यूजर्स सिर्फ वेब ऐप्स ही नहीं, बल्कि iOS और Android के लिए नेटिव मोबाइल ऐप्स भी बना पाएंगे। यह AI बिल्डर यूजर्स को अपने ऐप्स को टेस्ट करने और उन्हें Apple और Google के ऐप स्टोर्स पर सबमिट करने में मदद करेगा। इस नए फीचर के साथ अब बिना कोडिंग के मोबाइल ऐप्स बनाना और उन्हें लॉन्च करना काफी आसान हो गया है।",
-   "title_en": "Lovable now lets you vibe-code native iOS and Android apps",
-   "summary_en": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores. Lovable now lets you vibe-code native iOS and Android apps Sarah Perez 10:09 AM PST · December 17, 2026 Lovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-   "published": "2026-12-17T18:09:35Z",
    "likes": 0,
    "hi_src": "gemini"
   }
