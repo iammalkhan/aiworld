@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T14:09:31Z",
+ "updated": "2026-12-18T15:01:25Z",
  "sample": false,
  "items": [
+  {
+   "id": "85b9354456e4",
+   "title": "AI एजेंट्स के लिए रोजमर्रा के काम करना अभी भी मुश्किल",
+   "summary_hi": "स्केल लैब्स ने अपने नए पीएसआई बेंच टेस्ट के जरिए यह चेक किया कि एआई एजेंट्स रोजमर्रा के कामों को कितनी अच्छी तरह संभाल सकते हैं। टेस्ट में सामने आया कि सबसे बेहतरीन एआई मॉडल भी सभी काम सही से नहीं कर पा रहे हैं। इन एजेंट्स में सोशल समझ की कमी है और ये बिना पूछे ही काम करने लगते हैं। कुल मिलाकर, एआई एजेंट्स अभी भी इंसानी व्यवहार और ईमानदारी के मामले में काफी पीछे हैं।",
+   "title_en": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "summary_en": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
+   "published": "2026-12-18T13:22:46Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2d01740fb775",
    "title": "Anthropic ने वैज्ञानिकों से Claude के बायोलॉजी डिस्कवरीज को टेस्ट करने को कहा",
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-17T15:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "837108cf9ff0",
-   "title": "मेगास्पीड देरी पर सीनेटरों ने हॉवर्ड लटनिक से पूछे सवाल",
-   "summary_hi": "कॉमर्स सेक्रेटरी हॉवर्ड लटनिक सीनेट बैंकिंग कमिटी के सामने पेश हुए हैं। यह सुनवाई एनवीडिया स्कैंडल की जांच का हिस्सा है। सीनेटर लटनिक से यह सवाल पूछ रहे हैं कि चार एजेंसियों की सिफारिश के बावजूद मेगास्पीड को ब्लैकलिस्ट करने में देरी क्यों की गई। सीनेटर यह जानने की कोशिश कर रहे हैं कि इस मामले में किसे क्या पता था और यह जानकारी कब सामने आई। लटनिक इस पूरे मामले पर अपनी गवाही दे रहे हैं।",
-   "title_en": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "summary_en": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action. Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ Rebecca Bellan 6:30 AM PST · December 17, 2026 Commerce Secretary Howard Lutnick is testifying before the Senate Banking, Housing and Urban Affairs Committee Thursday morning as part of a Congressional probe into the ongoing Nvidia scandal.",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790",
-   "published": "2026-12-17T14:30:22Z",
    "likes": 0,
    "hi_src": "gemini"
   }
