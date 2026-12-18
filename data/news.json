@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T18:48:10Z",
+ "updated": "2026-12-18T19:59:41Z",
  "sample": false,
  "items": [
+  {
+   "id": "5dff4c69c91a",
+   "title": "माइक्रोसॉफ्ट ने क्वांटम-सेफ एन्क्रिप्शन की डेडलाइन को आगे बढ़ाया",
+   "summary_hi": "माइक्रोसॉफ्ट ने अपने जरूरी प्रोडक्ट्स और सर्विसेज के लिए क्वांटम-सेफ एन्क्रिप्शन अपनाने की डेडलाइन को साल 2029 से घटाकर 2027 के अंत तक कर दिया है। कंपनी ने यह फैसला इसलिए लिया है क्योंकि AI के बढ़ते इस्तेमाल से मौजूदा एन्क्रिप्शन पर खतरा बढ़ गया है। AI नए तरीके से डेटा को नुकसान पहुंचा सकता है। इसके अलावा, माइक्रोसॉफ्ट अब पोस्ट-क्वांटम क्रिप्टोग्राफी एलायंस का हिस्सा भी बन गई है ताकि सुरक्षा को और मजबूत किया जा सके।",
+   "title_en": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "summary_en": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder .",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
+   "published": "2026-12-18T19:14:55Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "a377a07b8ee6",
+   "title": "गूगल ने लॉन्च किया नया AI मॉडल जेमिनी हीलियम",
+   "summary_hi": "गूगल ने अपना नया AI मॉडल जेमिनी हीलियम लॉन्च कर दिया है। यह मॉडल काफी तेज है और इसे खास तौर पर कोडिंग, रोजमर्रा के काम और AI एजेंट्स के लिए बनाया गया है। कंपनी का कहना है कि यह मॉडल कम खर्च में बेहतर परफॉरमेंस देता है। यह मॉडल जटिल कामों को आसानी से पूरा करने में सक्षम है। कुल मिलाकर, यह नया अपडेट उन लोगों के लिए बहुत उपयोगी है जो अपने डेली वर्क में AI का इस्तेमाल करते हैं।",
+   "title_en": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "summary_en": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+   "published": "2026-12-18T18:34:29Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "964c096dc983",
    "title": "डॉल्फिन की तरह बात करने वाले ड्रोन अब समुद्र में करेंगे निगरानी",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
    "published": "2026-12-17T18:09:35Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c8730a398a65",
-   "title": "मेटा का म्यूज अब आपके ऐप्स के लिए भी उपलब्ध",
-   "summary_hi": "मेटा ने अपना नया म्यूज रियलटाइम वॉइस मॉडल डेवलपर्स के लिए जारी कर दिया है। यह वही मॉडल है जो पहले से ही म्यूज असिस्टेंट को पावर दे रहा है। यह स्पीच-टू-स्पीच मॉडल बहुत तेजी से जवाब देने और बेसिक रीजनिंग के लिए बनाया गया है। अब जो डेवलपर्स अपने ऐप्स में वॉइस एजेंट जोड़ना चाहते हैं, वे इस मॉडल का इस्तेमाल कर सकते हैं। कंपनी ने इसे खास तौर पर बेहतर और फास्ट वॉइस एक्सपीरियंस देने के लिए तैयार किया है।",
-   "title_en": "Meta’s Muse wants to be the voice of your app",
-   "summary_en": "The same model powering Muse's voice interactions is now available to developers. Meta has added a new model to its API called Muse Realtime Voice , a speech-to-speech model meant to provide fast replies with low-level reasoning. It’s not a new model exactly: it’s been powering the Muse assistant since launch, with help from various tools. Now that same model is available to developers who want to build a voice agent into their own app.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "published": "2026-12-17T18:00:31Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c2548b031d4f",
-   "title": "Claude AI में अब मिलेगा वॉइस फीचर",
-   "summary_hi": "Claude AI ने अपने प्लेटफॉर्म पर नए वॉइस फीचर्स पेश किए हैं। अब आप अपनी आवाज का इस्तेमाल करके जरूरी टास्क पूरे कर सकते हैं और ईमेल भी लिख सकते हैं। इसके अलावा, Claude अब किसी दूसरे व्यक्ति के साथ बातचीत का लाइव ट्रांसलेशन भी कर सकेगा। आजकल हर बड़ी कंपनी अपने नए AI मॉडल और वॉइस फीचर्स लाने की होड़ में लगी है। इसी कड़ी में अब Claude ने भी अपने यूजर्स के लिए ये काम आसान बना दिए हैं।",
-   "title_en": "Claude will now let you trigger tasks and write emails by voice",
-   "summary_en": "Claude can also now live translate a conversation with another person Claude will now let you trigger tasks and write emails by voice Ivan Mehta 10:00 AM PST · December 17, 2026 Every company is in a race to release voice-based features and models before the holidays. OpenAI launched its Skydive computer use feature , Google launched its first full-duplex model , and today, Meta released its Muse Realtime Speech-to-speech model.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-   "published": "2026-12-17T18:00:08Z",
    "likes": 0,
    "hi_src": "gemini"
   }
