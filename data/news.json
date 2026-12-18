@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T10:03:47Z",
+ "updated": "2026-12-18T11:01:05Z",
  "sample": false,
  "items": [
+  {
+   "id": "721ecb317152",
+   "title": "Nous Research ने लॉन्च किया Hermes मोबाइल ऐप",
+   "summary_hi": "Nous Research ने अपने ओपन-सोर्स Hermes एजेंट के लिए iPhone, iPad और Android पर एक नया ऐप लॉन्च किया है। इस ऐप में आप वॉयस चैट, ग्रुप चैट और कई तरह के रूटीन का इस्तेमाल कर सकते हैं। हालांकि, अगर आप ऐप स्टोर के जरिए इसका सब्सक्रिप्शन लेते हैं, तो आपको वेब के मुकाबले काफी ज्यादा पैसे देने होंगे। यह कीमत ऐप स्टोर के सामान्य कमीशन से भी ज्यादा है, इसलिए यूजर्स को वेब से सब्सक्राइब करना बेहतर विकल्प हो सकता है।",
+   "title_en": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+   "summary_en": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+   "published": "2026-12-18T10:03:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2a115ce16c31",
    "title": "जनवरी 2027 से गूगल अपने एड प्लेटफॉर्म्स पर AI एजेंट्स को रोकेगा",
@@ -825,20 +839,6 @@
    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
    "published": "2026-12-17T09:40:09Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7ae56d666427",
-   "title": "मेटा ने लॉन्च किए नए AI मॉडल Muse Video 2 और Muse Image 2",
-   "summary_hi": "मेटा कंपनी ने अपने नए AI मॉडल Muse Video 2 और Muse Image 2 पेश किए हैं। ये नए मॉडल वीडियो और इमेज बनाने के काम आते हैं। कंपनी ने अपनी टेक्नोलॉजी को और बेहतर बनाने के लिए इन्हें लॉन्च किया है। इन मॉडल्स की मदद से अब यूजर्स आसानी से वीडियो और फोटो जनरेट कर पाएंगे। मेटा लगातार AI के क्षेत्र में नए बदलाव कर रहा है ताकि लोगों को बेहतर अनुभव मिल सके।",
-   "title_en": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "summary_en": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder . Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
-   "published": "2026-12-17T09:33:28Z",
    "likes": 0,
    "hi_src": "gemini"
   }
