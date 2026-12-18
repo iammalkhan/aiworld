@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T15:01:25Z",
+ "updated": "2026-12-18T15:57:41Z",
  "sample": false,
  "items": [
+  {
+   "id": "a7b44e68e32c",
+   "title": "UK संसद का Anthropic पर दबाव, मांगी METR रिपोर्ट",
+   "summary_hi": "UK की संसद अब AI कंपनी Anthropic पर METR की सुरक्षा रिपोर्ट को लेकर दबाव बना रही है। कमेटी के चेयर लियाम बर्न चाहते हैं कि कंपनी इस रिपोर्ट को एक सुरक्षित रूम में देखने की अनुमति दे। उन्होंने Anthropic की UK चीफ पिप व्हाइट को दोबारा गवाही के लिए बुलाया है। पहले कंपनी ने इस रिपोर्ट को देने या सांसदों को इसे देखने देने से मना कर दिया था। अब संसद इस मामले में और सख्ती दिखा रही है।",
+   "title_en": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "summary_en": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder .",
+   "category": "सेफ्टी",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+   "published": "2026-12-18T15:10:36Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "49167c4c1b3f",
+   "title": "Google DeepMind ने मेडिकल AI के लिए नया EmbeddingGemma मॉडल लॉन्च किया",
+   "summary_hi": "Google DeepMind ने हेल्थ AI डेवलपर्स के लिए EmbeddingGemma नाम का एक नया मॉडल पेश किया है। यह मॉडल मेडिकल इमेज, क्लिनिकल टेक्स्ट और जीन डेटा को एक साथ प्रोसेस कर सकता है। इसकी सबसे बड़ी खासियत यह है कि इसे हॉस्पिटल के सर्वर या ऑफलाइन सिस्टम पर चलाया जा सकता है, जिससे डेटा पूरी तरह सुरक्षित रहता है। मेडिकल सर्च और क्लासिफिकेशन के काम में यह एक ही मॉडल कई अलग-अलग टूल्स की जगह ले सकता है।",
+   "title_en": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+   "summary_en": "Google DeepMind has released EmbeddingGemma for Biomedicine , an open multimodal embedding model for health AI developers. It maps medical images, clinical text and single-cell gene expression into 1 shared vector space. The model runs on hospital servers, workstations or fully offline , so sensitive records stay local. For teams building medical search, classification or RAG, it replaces several single-modality encoders with 1 compact checkpoint.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-1-scaled.png",
+   "published": "2026-12-18T14:43:28Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "85b9354456e4",
    "title": "AI एजेंट्स के लिए रोजमर्रा के काम करना अभी भी मुश्किल",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg",
    "published": "2026-12-17T15:19:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7842febc9e89",
-   "title": "Physical Intelligence ने नया रोबोटिक मॉडल π1 पेश किया",
-   "summary_hi": "Physical Intelligence कंपनी ने अपना नया रोबोटिक मॉडल π1 लॉन्च किया है। यह मॉडल पहली बार भाषा, इमेज और वीडियो के साथ-साथ मूवमेंट पर भी काम करता है। कंपनी के इंटरनल टेस्ट में इस मॉडल ने लंबे समय तक चलने वाले टास्क को पूरा करके दिखाया है। अब इंडस्ट्री में यह चर्चा है कि क्या यह खास मॉडल OpenAI के जनरल-पर्पस एजेंट्स को टक्कर दे पाएगा। यह एक बड़ा कदम है क्योंकि पहले के मॉडल बहुत कम समय के लिए काम कर पाते थे।",
-   "title_en": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-   "summary_en": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting.png",
-   "published": "2026-12-17T15:06:45Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0fefa541990c",
-   "title": "सिग्नल की प्रेसिडेंट का AI को लेकर बड़ा अलर्ट",
-   "summary_hi": "सिग्नल फाउंडेशन की प्रेसिडेंट मेरेडिथ व्हिटेकर ने AI को लेकर चेतावनी दी है। उनका कहना है कि आने वाले दो सालों में AI की वजह से प्राइवेट मैसेजिंग पूरी तरह खत्म हो सकती है। मेरेडिथ AI नाउ इंस्टीट्यूट की को-फाउंडर भी हैं और लंबे समय से AI और सिक्योर मैसेजिंग पर काम कर रही हैं। अब उनका मानना है कि इन दोनों फील्ड्स के बीच का फर्क तेजी से कम हो रहा है, जो प्राइवेसी के लिए खतरा बन सकता है।",
-   "title_en": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "summary_en": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change.",
-   "category": "रिसर्च",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-17T15:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
