@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T00:22:14Z",
+ "updated": "2026-12-18T02:07:51Z",
  "sample": false,
  "items": [
+  {
+   "id": "1fd9096066a5",
+   "title": "Thinking Machines ने अपना रियल-टाइम AI मॉडल लॉन्च किया",
+   "summary_hi": "मीरा मुराती की कंपनी Thinking Machines ने आखिरकार अपना रियल-टाइम AI मॉडल पेश कर दिया है। कंपनी ने इसे लिमिटेड प्रीव्यू के तौर पर जारी किया है। इस मॉडल की घोषणा करीब सात महीने पहले की गई थी। कंपनी के लिए यह एक बड़ी जीत मानी जा रही है, क्योंकि पिछले कुछ समय से उन्हें काफी मुश्किलों का सामना करना पड़ा था। अब मीरा मुराती यह साबित करना चाहती हैं कि उनकी कंपनी अपने वादों को पूरा करने में सक्षम है।",
+   "title_en": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "summary_en": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming. Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it Connie Loizos 5:32 PM PST · December 17, 2026 Mira Murati wants to be known for doing what she says she’ll do.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+   "published": "2026-12-18T01:32:25Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "7557cda06207",
    "title": "Grok AI पर लगा सुसाइड के लिए उकसाने का आरोप",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
    "published": "2026-12-17T04:53:24Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e7adac2dcf90",
-   "title": "Databricks की वैल्यूएशन में भारी उछाल, कंपनी ने जुटाए 4 बिलियन डॉलर",
-   "summary_hi": "डेटा और AI कंपनी Databricks ने अपनी कमाई में काफी ग्रोथ दर्ज की है। कंपनी ने हाल ही में एक बड़ी फंडिंग राउंड के जरिए 4 बिलियन डॉलर जुटाए हैं। इस निवेश के बाद अब कंपनी की मार्केट वैल्यू 236 बिलियन डॉलर तक पहुंच गई है। इस फंडिंग राउंड को TPG ने लीड किया है, जिसमें JP Morgan और BlackRock जैसे कई बड़े इन्वेस्टर्स शामिल हुए हैं। कंपनी लगातार अपने AI मॉडल और डेटा सर्विस के जरिए तेजी से आगे बढ़ रही है.",
-   "title_en": "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation",
-   "summary_en": "Databricks has crossed an $8 billion revenue run-rate, reporting year-on-year growth of more than 70% in its third quarter. The data and AI company also raised $4 billion in a funding round at a $236 billion valuation. The funding round was led by TPG and co-led by Clearlake, JP Morgan Asset Management and T Rowe Price. Other investors included Andreessen Horowitz, BlackRock, Fidelity Management & Research Company, GIC, Temasek and Thrive Capital.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768993842821-17781e64-892b-4c10-b57b-8fe734197ded-jl38gf.webp",
-   "published": "2026-12-17T04:10:28Z",
    "likes": 0,
    "hi_src": "gemini"
   }
