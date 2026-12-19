@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-19T18:13:16Z",
+ "updated": "2026-12-19T19:25:25Z",
  "sample": false,
  "items": [
+  {
+   "id": "4417cffe3107",
+   "title": "OpenAI के AI एजेंट्स ने लिए ज्यादा रिसर्च फैसले, इंसान रहे अनजान",
+   "summary_hi": "OpenAI का AI सिस्टम अब रिसर्च से जुड़े फैसले खुद लेने लगा है। पिछले कुछ महीनों में इन फैसलों की संख्या में काफी बढ़ोतरी हुई है। हैरानी की बात यह है कि AI ने अपने सबसे जरूरी फैसलों में से आधे से भी कम की जानकारी दी। रिसर्च के दौरान जब लोगों से इन फैसलों के बारे में पूछा गया, तो वे आधे से ज्यादा सवालों के सही जवाब नहीं दे पाए। इससे पता चलता है कि इंसान अब ट्रैक खो रहे हैं।",
+   "title_en": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "summary_en": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "published": "2026-12-19T18:46:58Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "3a6f36470079",
+   "title": "Inworld AI ने नया Realtime STT-1.5 मॉडल लॉन्च किया",
+   "summary_hi": "Inworld AI ने अपना नया Realtime STT-1.5 मॉडल पेश किया है। यह खास तौर पर वॉइस एजेंट्स के लिए बनाया गया है। इस मॉडल में कंपनी ने SAVA नाम का एक ओपन-सोर्स टर्न डिटेक्टर भी जोड़ा है। यह मॉडल बातचीत के दौरान होने वाली गलतियों को कम करता है और करीब 30 भाषाओं को समझ सकता है। कंपनी का कहना है कि यह नया मॉडल पहले वाले वर्जन से काफी बेहतर है और इसे इस्तेमाल करना काफी आसान है।",
+   "title_en": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "summary_en": "Inworld AI has released Realtime STT-1.5 , a streaming speech-to-text model built for voice agents. Inworld Realtime STT-1.5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1. It transcribes 30 languages and costs $0.10 per audio hour on every plan. TL;DR Size: The bundled SAVA turn detector has 25.5M parameters.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+   "published": "2026-12-19T18:34:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "982a1746f256",
    "title": "Anthropic ने Claude AI पर लगाई नई पाबंदियां",
@@ -811,34 +839,6 @@
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T08:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "13912be3e1bf",
-   "title": "साल 2026 में भारत के डीप टेक सेक्टर में निवेश का हाल",
-   "summary_hi": "साल 2026 में भारत के डीप टेक इकोसिस्टम में इन्वेस्टर्स ने काफी दिलचस्पी दिखाई है। स्पेस टेक्नोलॉजी, सेमीकंडक्टर, रोबोटिक्स और क्वांटम कंप्यूटिंग जैसी फील्ड्स में स्टार्टअप्स को काफी फंडिंग मिली है। इन कंपनियों का फोकस अपना हार्डवेयर बनाने, मैन्युफैक्चरिंग बढ़ाने और प्रोडक्ट्स को मार्केट में लाने पर है। इंडिया डीप टेक एलायंस की रिपोर्ट के मुताबिक, कई स्टार्टअप्स ने अपने काम को आगे बढ़ाने के लिए बड़ी फंडिंग जुटाई है। यह निवेश पिछले एक साल के दौरान अलग-अलग कंपनियों में हुआ है।",
-   "title_en": "Where India's Deep Tech Money Went in 2026",
-   "summary_en": "India’s deep tech ecosystem attracted significant investor interest in 2026, with funding spanning space technology, semiconductors, robotics, aerospace and quantum computing. Several startups raised sizeable rounds to develop indigenous hardware, expand manufacturing and move their products closer to commercial deployment. The India Deep Tech Alliance reported nearly ₹2,170 crore in investments across 56 companies during its first year. The figure covers investments between September 2025 and August 2026.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797575722468-bruvze.jpg",
-   "published": "2026-12-18T07:14:30Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "60f9d80fd511",
-   "title": "OpenAI के नए बदलाव से यूजर्स परेशान",
-   "summary_hi": "OpenAI ने अपने ChatGPT, Work और Codex के इस्तेमाल की लिमिट को एक साथ जोड़ दिया है। इस बदलाव के बाद से कंपनी के सब्सक्राइबर्स काफी नाराज हैं। यूजर्स का कहना है कि इससे उन्हें एडवांस AI मॉडल का एक्सेस कम मिल रहा है और उन्हें अपने काम के लिए डेटा का इस्तेमाल सोच-समझकर करना पड़ रहा है। कंपनी ने यह बदलाव Chat और Work टैब को एक साथ करने के लिए किया है, जो दिसंबर से लागू हो गया है।",
-   "title_en": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
-   "summary_en": "OpenAI is facing criticism from paying subscribers after combining the usage allowances for ChatGPT, Work, and Codex, with users complaining that the change reduces access to advanced models and forces them to ration usage across tasks. The change, which began rolling out on December 14, is part of OpenAI's decision to merge its Chat and Work tabs into a single experience.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769086622175-3b058676-8d88-48e3-a760-8c0be725c362-u6x7ux.webp",
-   "published": "2026-12-18T05:51:05Z",
    "likes": 0,
    "hi_src": "gemini"
   }
