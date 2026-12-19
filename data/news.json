@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T13:33:24Z",
+ "updated": "2026-12-19T14:22:26Z",
  "sample": false,
  "items": [
+  {
+   "id": "20c92dd6f723",
+   "title": "OpenAI ने लॉन्च किया नया GPT-Live-1.2 मॉडल",
+   "summary_hi": "OpenAI ने अपना नया AI मॉडल GPT-Live-1.2 लॉन्च कर दिया है। इस अपडेट के बाद ChatGPT अब रियल-टाइम में देख, सुन और बात कर सकता है। यह मॉडल ऑडियो और वीडियो को एक साथ प्रोसेस करने में सक्षम है। अब यूजर बातचीत के दौरान अपने फोन की स्क्रीन या कैमरा फीड शेयर कर सकते हैं, जिसे यह AI मॉडल आसानी से समझ और एनालाइज कर सकता है। यह पहले के मुकाबले काफी एडवांस है और यूजर के साथ बेहतर तरीके से जुड़ सकता है।",
+   "title_en": "OpenAI’s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time",
+   "summary_en": "OpenAI has launched GPT-Live-1.2, a voice model that can process audio and video simultaneously, allowing ChatGPT to see, listen, and respond to users in real-time. The model introduces native full-duplex video capabilities, extending the audio architecture of its predecessor, GPT-Live-1, to visual inputs. It can analyse live camera feeds and shared phone screens during voice conversations.",
+   "category": "मॉडल्स",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openai-launches-gpt-live-12-a-model-that-can-see-listen-and-respond-simultaneously",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243291672-b32549b5-c0f1-4fa5-a6cd-42a043010dee-kwmzim.webp",
+   "published": "2026-12-19T13:38:06Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "45e0d3d1be6c",
    "title": "बॉर्डर कंट्रोल डेटा लीक पर जांच शुरू",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-7-scaled.png",
    "published": "2026-12-18T02:26:21Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "51ece29d8d93",
-   "title": "मेटा का नया AI डेटा सेंटर और बिजली का संकट",
-   "summary_hi": "मेटा लुइसियाना में अपना एक बड़ा AI डेटा सेंटर बनाने की तैयारी कर रही है। इस प्रोजेक्ट को बिजली देने के लिए एंटरजी कंपनी सात नए गैस पावर प्लांट बनाना चाहती है। इस वजह से स्थानीय लोगों को डर है कि बिजली का खर्च बढ़ सकता है। यह मामला दिखाता है कि कैसे AI मॉडल की बढ़ती भूख के कारण आम लोगों पर बिजली के बिल का बोझ बढ़ सकता है और नई सरकारी पॉलिसी की परीक्षा हो रही है।",
-   "title_en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "summary_en": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-18T02:01:55Z",
    "likes": 0,
    "hi_src": "gemini"
   }
