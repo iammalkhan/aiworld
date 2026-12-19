@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T00:49:55Z",
+ "updated": "2026-12-19T02:09:21Z",
  "sample": false,
  "items": [
+  {
+   "id": "9af0d333f216",
+   "title": "मेटा ने पेश किया नया Muse Realtime Voice मॉडल",
+   "summary_hi": "मेटा की सुपरइंटेलिजेंस लैब्स ने Muse Realtime Voice नाम का एक नया मॉडल लॉन्च किया है। यह एक स्पीच-टू-स्पीच मॉडल है, जिसे खास तौर पर वॉइस एजेंट्स बनाने के लिए तैयार किया गया है। इसकी खासियत यह है कि जब बैकग्राउंड में कोई दूसरा रीजनिंग मॉडल काम कर रहा होता है, तब भी यह बातचीत जारी रखता है। डेवलपर्स इसे मेटा मॉडल एपीआई के जरिए इस्तेमाल कर सकते हैं। एक सेशन में यह मॉडल साठ मिनट तक लगातार काम कर सकता है।",
+   "title_en": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+   "summary_en": "Meta Superintelligence Labs released Muse Realtime Voice . It is a speech-to-speech model for building voice agents. The model keeps talking while a reasoning model or your own agent works in the background. Developers get it through the Meta Model API at $0.02 per minute. TL;DR Size: Meta publishes no parameter count or context length. Sessions last up to 60 minutes.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f399.png",
+   "published": "2026-12-19T01:33:27Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2cdcfbd5f187",
    "title": "AI सिक्योरिटी को लेकर डरने की जरूरत नहीं है: मार्टिन कसाडो",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
    "published": "2026-12-17T19:55:41Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4dbfecb42e16",
-   "title": "ऑटोफैक कंपनी पाइप बनाने के काम को ऑटोमेट करने की तैयारी में है.",
-   "summary_hi": "वेंचर कैपिटल कंपनियां अक्सर रॉकेट और न्यूक्लियर रिएक्टर जैसे बड़े प्रोजेक्ट्स पर ध्यान देती हैं. लेकिन अब नई संभावनाएं पाइप और फ्लूइड लाइन्स के क्षेत्र में दिख रही हैं. ऑटोफैक नाम की कंपनी इस काम को ऑटोमेट करने की कोशिश कर रही है. पाइप बनाने का काम काफी बारीकी वाला होता है और इसमें काफी मेहनत लगती है. अगर यह कंपनी अपने मॉडल के जरिए इसे आसान बना लेती है, तो यह एक बड़ा बिजनेस बन सकता है.",
-   "title_en": "Small pipes could be a big business—if Autofac can automate it",
-   "summary_en": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
-   "published": "2026-12-17T19:30:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
