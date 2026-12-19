@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T04:54:49Z",
+ "updated": "2026-12-19T05:52:09Z",
  "sample": false,
  "items": [
+  {
+   "id": "1c00416641b4",
+   "title": "साल 2026 में भारतीय AI स्टार्टअप्स की फंडिंग का पूरा हाल",
+   "summary_hi": "साल 2026 भारतीय AI स्टार्टअप्स के लिए काफी बड़ा रहा है। इस दौरान देश की AI और डीप-टेक कंपनियों को काफी इन्वेस्टमेंट मिला है। हालांकि, यह पैसा सभी स्टार्टअप्स में बराबर नहीं बंटा है। रिपोर्ट के मुताबिक, साल भर में कुल 90 फंडिंग राउंड हुए हैं। इस डेटा में सिर्फ वही राउंड शामिल किए गए हैं जो पूरी तरह क्लोज और अनाउंस हो चुके हैं। इसमें सरकारी ग्रांट और बड़े इंफ्रास्ट्रक्चर डील्स को अलग रखा गया है।",
+   "title_en": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+   "summary_en": "Indian AI startups had a big year in 2026, but the money did not spread evenly. Across the year, AIM's newsroom reported 90 venture rounds into Indian AI and deep-tech startups. Together they came to about $1.87 billion. That figure covers rounds that closed and were announced. It leaves out reports of talks, government grants and the giant infrastructure deals, which we list separately below because they would swamp everything else.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767090318938-5acb2b7c-d93e-4414-a6bf-271c4ed50be2-29y45.webp",
+   "published": "2026-12-19T04:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9af0d333f216",
    "title": "मेटा ने पेश किया नया Muse Realtime Voice मॉडल",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
    "published": "2026-12-17T20:52:29Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f6b630bb46eb",
-   "title": "Claude का नया फीचर अब टाइपिंग को बनाएगा आसान",
-   "summary_hi": "Anthropic ने अपने Claude डेस्कटॉप ऐप में Quick Write फीचर लॉन्च किया है। अब Mac, Windows और Linux यूजर्स किसी भी ऐप में बोलकर टाइप कर सकते हैं और AI अपने आप उसे ठीक कर देता है। इस अपडेट में 60 भाषाओं में डिक्टेशन, स्मार्टफोन पर लाइव ट्रांसलेशन और वॉइस मोड जैसे फीचर्स भी दिए गए हैं। वॉइस मोड की मदद से आप बोलते हुए प्रेजेंटेशन या डॉक्यूमेंट्स तैयार कर सकते हैं। यह फीचर काम को काफी आसान बना देगा।",
-   "title_en": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-   "summary_en": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
-   "published": "2026-12-17T20:02:05Z",
    "likes": 0,
    "hi_src": "gemini"
   }
