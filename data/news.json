@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-19T20:16:25Z",
+ "updated": "2026-12-19T21:17:35Z",
  "sample": false,
  "items": [
+  {
+   "id": "ec58ed4a7e9c",
+   "title": "FAA के AI सिस्टम से एयर ट्रैफिक कंट्रोलर्स परेशान",
+   "summary_hi": "FAA के एक एयर ट्रैफिक कंट्रोलर माइकल रीजेंट ने शिकायत की है कि SMART नाम के AI टूल को बहुत जल्दी लागू किया गया है। इस वजह से काम करने वाले लोग काफी कन्फ्यूज और परेशान हैं। रीजेंट ने इस बारे में कांग्रेस को जानकारी दी है और इसे लेकर अपनी चिंता जाहिर की है। उनका कहना है कि इस नए सिस्टम के आने से कंट्रोलर्स को काफी दिक्कतों का सामना करना पड़ रहा है और वे इसे लेकर खुश नहीं हैं।",
+   "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "summary_en": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress .",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+   "published": "2026-12-19T20:43:28Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "a064e7997338",
+   "title": "क्या एंथ्रोपिक सुरक्षा के नाम पर अपने कॉम्पिटिटर्स को पीछे छोड़ना चाहती है?",
+   "summary_hi": "AI कंपनी एंथ्रोपिक ने अपने रिसर्च के तरीके को लेकर एक बड़ा बयान दिया है। कंपनी का कहना है कि उन्हें पता है कि उनका यह नया फैसला लोगों को पसंद नहीं आएगा। अब सवाल यह उठ रहा है कि क्या एंथ्रोपिक अपने AI मॉडल और डेटा को सुरक्षा के लिए सीमित कर रही है, या फिर इसके पीछे का असली मकसद अपने कॉम्पिटिटर्स को मार्केट में कमजोर करना है। इस कदम पर अब काफी चर्चा हो रही है।",
+   "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "summary_en": "Anthropic said, \"We expect this approach to be unpopular.\" Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "published": "2026-12-19T20:05:57Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f06dbd23f189",
    "title": "Mixture of Experts क्या है और यह कैसे काम करता है?",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
    "published": "2026-12-18T08:55:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0e93a504389b",
-   "title": "Mistral AI ने पेश किए नए AI मॉडल",
-   "summary_hi": "Mistral AI ने अपने नए AI मॉडल Mistral 5 Flash और Nano को ओपन-वेट प्रीव्यू के तौर पर लॉन्च किया है। कंपनी ने इन्हें प्यार से NemoChonks नाम दिया है। ये दोनों मॉडल Mixture-of-Experts तकनीक पर आधारित हैं और इनमें 1M-token की बड़ी कॉन्टेक्स्ट विंडो दी गई है। इन मॉडल्स को NVIDIA के साथ मिलकर तैयार किया गया है। डेवलपर्स के लिए ये कम कीमत में बेहतर परफॉरमेंस देने वाले विकल्प हैं। Nano मॉडल एक सिंगल H100 या H200 पर आसानी से चल सकता है।",
-   "title_en": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-   "summary_en": "Mistral AI released Mistral 5 Flash and Mistral 5 Nano as open-weight previews . Both are Mixture-of-Experts (MoE) models with a 1M-token context window. Mistral nicknames them the “NemoChonks.” NVIDIA co-pretrained both through the Nemotron Coalition. For developers, the message is strong agentic scores at low active parameter counts and low prices. Nano activates 6.7B parameters per token and runs on a single H100 or H200.",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-4-scaled.png",
-   "published": "2026-12-18T08:24:50Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3aeade938fba",
-   "title": "ChatGPT में आया नया GPT-Live-1.2 अपडेट",
-   "summary_hi": "OpenAI ने अपना नया मॉडल GPT-Live-1.2 पेश किया है। इस अपडेट के साथ अब ChatGPT में फुल-डुप्लेक्स वीडियो फीचर जुड़ गया है। अब यह AI मॉडल आपके द्वारा शेयर किए गए वीडियो को देख सकता है। साथ ही, यह आपकी बातें सुनकर रियल टाइम में जवाब भी दे सकता है। यह नया फीचर ChatGPT और OpenAI API दोनों के लिए उपलब्ध है। कंपनी का कहना है कि इससे यूजर का अनुभव और भी बेहतर और आसान हो जाएगा।",
-   "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
-   "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "category": "रिसर्च",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-18T08:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
