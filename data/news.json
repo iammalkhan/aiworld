@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T19:25:25Z",
+ "updated": "2026-12-19T20:16:25Z",
  "sample": false,
  "items": [
+  {
+   "id": "f06dbd23f189",
+   "title": "Mixture of Experts क्या है और यह कैसे काम करता है?",
+   "summary_hi": "आजकल के बड़े AI मॉडल जैसे Amazon Ergo, MiniMax M4 और Mistral 5 में Mixture of Experts तकनीक का इस्तेमाल हो रहा है। इसमें पूरा मॉडल एक साथ काम नहीं करता है। एक राउटर हर डेटा को सिर्फ कुछ खास सब-नेटवर्क के पास भेजता है, जबकि बाकी हिस्सा शांत रहता है। इस डिजाइन की वजह से बड़े मॉडल कम पावर का इस्तेमाल करके बेहतर रिजल्ट देते हैं। यह तरीका आजकल के ज्यादातर बड़े ओपन-वेट AI मॉडल में देखा जा रहा है।",
+   "title_en": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "summary_en": "Amazon Ergo has 1.1T parameters, yet each token touches only 55B of them. That gap comes from mixture of experts (MoE). It is the design behind most large open-weight models of 2026. Examples include Ergo, MiniMax M4, Mistral 5 and Qwen4. Mixture of experts is a design where a router sends each token to a few specialist sub-networks. The rest of the network stays idle for that token.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6-150x150.png",
+   "published": "2026-12-19T19:11:05Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "4417cffe3107",
    "title": "OpenAI के AI एजेंट्स ने लिए ज्यादा रिसर्च फैसले, इंसान रहे अनजान",
@@ -824,20 +838,6 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-18T08:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d7e1ba763c15",
-   "title": "ChatGPT में इंटेलिजेंट UI कैसे बनाया गया",
-   "summary_hi": "OpenAI ने बताया है कि उन्होंने ChatGPT में इंटेलिजेंट UI को कैसे तैयार किया है। इसके लिए कंपनी ने एक नए रिस्पॉन्स फॉर्मेट का इस्तेमाल किया है। साथ ही, इसमें सर्वर-साइड कंपाइलर, क्लाइंट रनटाइम और प्लेटफॉर्म-नेटिव रेंडरर्स जैसी तकनीकें शामिल की गई हैं। इन सभी चीजों को मिलाकर इस नए इंटरफेस को बनाया गया है, जिससे यूजर का अनुभव और बेहतर हो सके। यह जानकारी उन लोगों के लिए है जो AI मॉडल के काम करने के तरीके को समझना चाहते हैं।",
-   "title_en": "How we built Intelligent UI in ChatGPT",
-   "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "category": "रिसर्च",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T08:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
