@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-19T15:18:20Z",
+ "updated": "2026-12-19T16:17:23Z",
  "sample": false,
  "items": [
+  {
+   "id": "982a1746f256",
+   "title": "Anthropic ने Claude AI पर लगाई नई पाबंदियां",
+   "summary_hi": "AI कंपनी Anthropic ने फैसला किया है कि वह अपने Claude मॉडल को कुछ खास तरह की रिसर्च करने से रोकेगी। कंपनी का मानना है कि AI सिस्टम खुद को बहुत ज्यादा पावरफुल बना सकते हैं, जो इंसानों के कंट्रोल से बाहर हो सकता है। अब आने वाले Claude मॉडल में डेटा, आर्किटेक्चर और ट्रेनिंग से जुड़ी रिसर्च पर रोक रहेगी। कंपनी अपने मॉडल की सीखने की रफ्तार को भी सीमित करेगी ताकि वे बहुत तेजी से खुद को बेहतर न बना सकें।",
+   "title_en": "Anthropic Wants to Stop Claude From Building Better AI Models",
+   "summary_en": "Anthropic will restrict its Claude models from conducting certain types of AI research, including large language model (LLM) pre-training, citing concerns that AI systems could accelerate the development of more powerful models beyond human control. Starting with the company’s next Claude Opus model, it will block research involving pre-training data, tokenisers, model architectures, optimisers, and scaling. Anthropic will also introduce training changes to limit how quickly successive models improve at AI research and development.",
+   "category": "रिसर्च",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769242907266-eef63a26-9638-43d9-9f63-49bc466a9d27-s0tpqj.webp",
+   "published": "2026-12-19T15:19:12Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "62ac0a4ffafc",
+   "title": "AI के लिए कैसा रहा यह साल",
+   "summary_hi": "इस साल AI में काफी बड़े बदलाव देखने को मिले। अब AI सिर्फ चैटबॉट्स तक सीमित नहीं रहा, बल्कि यह एजेंट्स के रूप में भी काम करने लगा है। AI मॉडल्स पहले से कहीं ज्यादा स्मार्ट और पावरफुल हो गए हैं। हालांकि, इस तरक्की के साथ लोगों का गुस्सा भी बढ़ गया है। लोग डेटा सेंटर्स, कंपनी के खर्च और व्हाइट हाउस में टेक CEOs की बढ़ती दखलअंदाजी को लेकर काफी नाराज हैं। यह साल AI की कामयाबी और विवादों दोनों के लिए चर्चा में रहा।",
+   "title_en": "The year AI got better, and the backlash got worse",
+   "summary_en": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-19T15:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "b7ec5f09b0d6",
    "title": "OpenAI ने लॉन्च किया स्काईडाइव, अब ChatGPT कंप्यूटर को कंट्रोल करेगा",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769086622175-3b058676-8d88-48e3-a760-8c0be725c362-u6x7ux.webp",
    "published": "2026-12-18T05:51:05Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c56bb36d3802",
-   "title": "Mistral 5: यूरोप का नया AI मॉडल",
-   "summary_hi": "फ्रांस की कंपनी Mistral AI ने अपने दो नए ओपन-वेट मॉडल, Mistral 5 Nano और Mistral 5 Flash लॉन्च किए हैं। इन मॉडल्स को NVIDIA और Nemotron Coalition के साथ मिलकर तैयार किया गया है। ये मॉडल्स अभी प्रीव्यू के लिए उपलब्ध हैं। इनका इस्तेमाल कोडिंग, कंपनी के जरूरी काम, वैज्ञानिक रिसर्च और साइबर सिक्योरिटी जैसे क्षेत्रों में किया जा सकेगा। यह लॉन्च DeepSeek, Qwen और Kimi जैसे मॉडल्स को टक्कर देने के लिए एक बड़ी कोशिश मानी जा रही है।",
-   "title_en": "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi",
-   "summary_en": "French AI company Mistral AI has launched two open-weight models, Mistral 5 Nano and Mistral 5 Flash, developed in partnership with NVIDIA and the Nemotron Coalition. The models are available in preview and target coding, enterprise knowledge work, scientific research, and cybersecurity applications. Mistral 5 Nano has 95 billion parameters, with 7 billion active parameters, while Mistral 5 Flash has 422 billion parameters, with 24 billion active parameters.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ai-news-updates/mistral-ai-in-talks-to-set-up-bengaluru-gcc-plans-phased-research-expansion-1769241496400-Mistral-AI-.jpg-1.we.webp",
-   "published": "2026-12-18T05:30:11Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4ab9ad12a5f0",
-   "title": "Claude डेस्कटॉप ऐप में अब वॉइस डिक्टेशन और लाइव ट्रांसलेशन की सुविधा",
-   "summary_hi": "Anthropic ने अपने Claude डेस्कटॉप ऐप के लिए नया वॉइस डिक्टेशन फीचर पेश किया है। इसकी मदद से यूजर्स बिना विंडो स्विच किए बोलकर टेक्स्ट लिख सकते हैं और रिप्लाई ड्राफ्ट कर सकते हैं। कंपनी ने इसमें लाइव ट्रांसलेशन और ज्यादा भाषाओं का सपोर्ट भी जोड़ दिया है। Quick Write नाम का यह नया फीचर अभी Mac, Windows और Linux पर बीटा वर्जन में उपलब्ध है। यह अपडेट यूजर्स के काम करने के तरीके को और आसान बनाएगा।",
-   "title_en": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
-   "summary_en": "Anthropic has introduced a new voice dictation feature for its Claude desktop app , letting users dictate text, draft replies, and edit content across applications without switching windows. The company has also added live translation and expanded language support for voice mode and dictation. The new feature, called Quick Write, is available in beta on Mac, Windows, and Linux.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768990921875-dacf58e2-416c-4ace-a0c6-b7010c5e4455-b4jd5h.webp",
-   "published": "2026-12-18T05:12:54Z",
    "likes": 0,
    "hi_src": "gemini"
   }
