@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-19T08:00:51Z",
+ "updated": "2026-12-19T08:54:27Z",
  "sample": false,
  "items": [
+  {
+   "id": "987823be0a0b",
+   "title": "क्या यह भारतीय AI स्टार्टअप 6 संक्रामक बीमारियों को खत्म करने में मदद कर सकता है?",
+   "summary_hi": "पुणे में हेल्थ वर्कर्स को टीबी की स्क्रीनिंग करने में काफी मुश्किल आ रही थी क्योंकि उन्हें यह नहीं पता था कि बीमारी के हॉटस्पॉट कहां हैं। इस समस्या को हल करने के लिए उन्होंने पुणे के एक AI स्टार्टअप Froncort.AI की मदद ली। इस कंपनी ने AI-NETRA नाम का एक मॉडल बनाया है। इस टूल ने उन इलाकों को मैप किया जहां टीबी होने का खतरा ज्यादा है, जिससे टीम को अपना काम प्लान करने में काफी मदद मिली।",
+   "title_en": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
+   "summary_en": "In Pune, a team of frontline health workers set out to screen people for tuberculosis (TB). On their own, they could not cover large areas without knowing the hotspots. That’s when they decided to use an AI system. Developed by Pune-based health tech AI startup Froncort.AI , AI-NETRA mapped neighbourhoods with a higher likelihood of TB and helped the team plan where to go.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797510648585-mqqmdc.jpg",
+   "published": "2026-12-19T05:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "e069a49e574c",
+   "title": "Anthropic ने लॉन्च की Rattle, AI कोड चेक करने वाली नई प्रोग्रामिंग भाषा",
+   "summary_hi": "Anthropic कंपनी ने Rattle नाम की एक नई प्रोग्रामिंग भाषा पेश की है। इसे GitHub पर रिसर्च प्रिव्यू के तौर पर जारी किया गया है। इसका मुख्य काम यह चेक करना है कि सॉफ्टवेयर सही तरीके से काम कर रहा है या नहीं। जैसे-जैसे AI मॉडल कोडिंग का काम ज्यादा कर रहे हैं, वैसे-वैसे यह भाषा सॉफ्टवेयर की क्वालिटी और सटीकता को बेहतर बनाने में मदद करेगी। कंपनी का कहना है कि इससे भरोसेमंद और हाई-परफॉर्मेंस प्रोग्राम बनाना आसान होगा।",
+   "title_en": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+   "summary_en": "Anthropic has released Rattle, a new programming language that uses formal verification to establish whether software behaves as intended. The company has published the project as a research preview on GitHub, positioning it as a way to improve software correctness as large language models (LLMs) take on more coding tasks. “We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase,” Anthropic said in the project’s GitHub repository.",
+   "category": "रिसर्च",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787916785299-2ai6du.webp",
+   "published": "2026-12-19T05:26:48Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1c00416641b4",
    "title": "साल 2026 में भारतीय AI स्टार्टअप्स की फंडिंग का पूरा हाल",
@@ -811,34 +839,6 @@
    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
    "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
    "published": "2026-12-17T21:19:42Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6ee19beacb8e",
-   "title": "Mercor ने माना, सिक्योरिटी इश्यू के कारण क्लाइंट्स ने काम रोका",
-   "summary_hi": "AI डेटा-लेबलिंग कंपनी Mercor ने यह माना है कि एक सिक्योरिटी इश्यू की वजह से उनके कुछ क्लाइंट्स ने अपने प्रोजेक्ट्स को फिलहाल रोक दिया है। इससे पहले ऐसी खबरें आई थीं कि सिलिकॉन वैली की कई बड़ी AI कंपनियां Mercor के साथ काम बंद कर रही हैं। कंपनी के CEO ने चीन से जुड़े आरोपों पर भी बात की है, जो एक कॉम्पिटिटर से जुड़े गुमनाम अकाउंट द्वारा लगाए गए थे। फिलहाल कंपनी इन समस्याओं को सुलझाने में लगी है।",
-   "title_en": "Mercor acknowledges customers paused projects after security incident",
-   "summary_en": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims. Mercor acknowledges customers paused projects after security incident Jagmeet Singh 12:58 PM PST · December 17, 2026 Days after reports suggested that some of Silicon Valley’s leading AI companies had suspended work with Mercor , the AI data-labeling startup has publicly acknowledged that a security incident prompted some customers to temporarily pause projects.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
-   "published": "2026-12-17T20:58:38Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1671aa9739a9",
-   "title": "Nvidia के CEO जेनसन हुआंग के समर्थन में आए कॉमर्स सेक्रेटरी",
-   "summary_hi": "अमेरिकी कॉमर्स सेक्रेटरी हॉवर्ड लटनिक ने सीनेट बैंकिंग कमेटी के सामने Nvidia के CEO जेनसन हुआंग का बचाव किया है। लटनिक ने कहा कि उन्हें ऐसी कोई जानकारी नहीं है जिससे यह साबित हो सके कि हुआंग ने नेशनल सिक्योरिटी को खतरे में डाला है। सीनेट में सुनवाई के दौरान लटनिक ने हुआंग का समर्थन करते हुए कहा कि उन पर लगे आरोप सही नहीं हैं। इस बयान के बाद अब हुआंग को लेकर चल रही चर्चाओं ने नया मोड़ ले लिया है।",
-   "title_en": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "summary_en": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk. Lutnick stands by embattled Nvidia CEO Jensen Huang Amanda Silberling 12:52 PM PST · December 17, 2026 United States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday.",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
-   "published": "2026-12-17T20:52:29Z",
    "likes": 0,
    "hi_src": "gemini"
   }
