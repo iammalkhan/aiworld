@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-19T09:50:50Z",
+ "updated": "2026-12-19T10:45:11Z",
  "sample": false,
  "items": [
+  {
+   "id": "02816b136f9d",
+   "title": "Meta ने लॉन्च किया नया Muse Glimmer 1.5 मॉडल",
+   "summary_hi": "Meta ने अपना नया ओपन AI मॉडल Muse Glimmer 1.5 पेश किया है। यह मॉडल काफी पावरफुल है और इसे आसानी से एक सिंगल ग्राफिक्स कार्ड पर चलाया जा सकता है। डेटा के मुताबिक, यह 50 बिलियन से कम पैरामीटर वाले बाकी सभी ओपन मॉडल्स से बेहतर परफॉर्म करता है। खास बात यह है कि कोडिंग के काम में यह मॉडल बहुत मददगार साबित हो रहा है। कंपनी का यह नया मॉडल अब लोकल कंप्यूटर पर भी काम कर सकता है।",
+   "title_en": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+   "summary_en": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+   "published": "2026-12-19T10:00:53Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "42c86b39ca8d",
+   "title": "Liquid AI ने पेश किया नया ParaTTT मॉडल",
+   "summary_hi": "Liquid AI कंपनी ने ParaTTT नाम का एक नया तरीका पेश किया है। यह मॉडल टेस्ट-टाइम ट्रेनिंग को पहले से काफी तेज बनाता है। आमतौर पर रिकरेंट लैंग्वेज मॉडल्स में अच्छी मेमोरी और तेज ट्रेनिंग के बीच तालमेल बिठाना मुश्किल होता है, लेकिन यह नया तरीका उस समस्या को हल करता है। इसमें मेमोरी का साइज फिक्स रहता है, चाहे डेटा कितना भी बढ़ जाए। कंपनी ने इसके रिसर्च मॉडल्स भी जारी किए हैं जिन्हें खास हार्डवेयर पर ट्रेन किया गया है।",
+   "title_en": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+   "summary_en": "Liquid AI has released ParaTTT, a way to parallelize test-time training (TTT) layers that use deep, nonlinear memories. ParaTTT test-time training targets an old trade-off in recurrent language models: expressive memories recall more but train slowly. TL;DR Size: 340M and 1.3B research models. Recurrent memory stays fixed in size as context grows. Runs on: Trained on 8 AMD MI325X GPUs in bf16.",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-5-1-scaled.png",
+   "published": "2026-12-19T09:26:59Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a66c2eff5397",
    "title": "GPT-6.3 Astra ने बिज़नेस सिम्युलेशन में किया कमाल",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
    "published": "2026-12-17T22:16:36Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "cdc41b42f54c",
-   "title": "अमेरिकी कॉमर्स सेक्रेटरी हॉवर्ड लटनिक पर भड़के सीनेटर",
-   "summary_hi": "अमेरिकी कॉमर्स सेक्रेटरी हॉवर्ड लटनिक को सीनेट की सुनवाई के दौरान काफी मुश्किलों का सामना करना पड़ा। सीनेटरों ने उन पर चीन में Nvidia के एडवांस चिप्स की तस्करी रोकने में नाकाम रहने का आरोप लगाया। दोनों पार्टियों के नेताओं ने लटनिक की काबिलियत पर सवाल उठाए और उन्हें कड़ी फटकार लगाई। सीनेटरों ने कहा कि उनके फैसलों से देश को नुकसान हो रहा है। सुनवाई के दौरान लटनिक का बचाव पूरी तरह से बेअसर रहा और उन्हें काफी तीखे सवालों का सामना करना पड़ा।",
-   "title_en": "Congress found a guy they’re madder at than Jensen Huang",
-   "summary_en": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.",
-   "category": "सब",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-17T21:56:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b5db69034a8d",
-   "title": "OpenAI ने स्मार्ट स्पीकर लॉन्च करने में की देरी",
-   "summary_hi": "खबरों के मुताबिक, OpenAI ने अपने स्मार्ट स्पीकर को लॉन्च करने का प्लान फिलहाल टाल दिया है। इस डिवाइस के बारे में जानकारी रखने वाले लोगों का कहना है कि कंपनी अभी इस पर काम कर रही है। पिछले एक साल से ऐसी चर्चाएं चल रही थीं कि OpenAI अपना खुद का स्मार्ट स्पीकर ला सकता है। हालांकि, अब कंपनी ने इसे रिलीज करने में देरी कर दी है। अभी यह साफ नहीं है कि कंपनी इसे कब तक पेश करेगी।",
-   "title_en": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "summary_en": "OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over a year , OpenAI has been rumored to be working on a smart speaker.",
-   "category": "मॉडल्स",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-   "published": "2026-12-17T21:45:45Z",
    "likes": 0,
    "hi_src": "gemini"
   }
