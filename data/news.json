@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-20T16:27:31Z",
+ "updated": "2026-12-20T17:43:39Z",
  "sample": false,
  "items": [
+  {
+   "id": "727ee636288c",
+   "title": "मार्टिन कसाडो बना रहे हैं अपना खुद का वेस्टवर्ल्ड",
+   "summary_hi": "एंड्रीसेन होरोविट्ज़ के मार्टिन कसाडो AI की दुनिया में काफी सफल रहे हैं। अब वे AI को लेकर इतने उत्साहित हैं कि उन्होंने अपना खुद का वेस्टवर्ल्ड जैसा एक खास प्रोजेक्ट शुरू किया है। उन्होंने अपने घर को ग्रोकबॉट के हवाले कर दिया है और वे इसे एक अनोखे तरीके से तैयार करवा रहे हैं। कसाडो का यह कदम AI टेक्नोलॉजी के प्रति उनके गहरे लगाव और प्रयोगों को दिखाता है, जो काफी चर्चा में है।",
+   "title_en": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "summary_en": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home. a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld Julie Bort 8:10 AM PST · December 20, 2026 2026 has been quite the year for star Andreessen Horowitz VC Martin Casado.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+   "published": "2026-12-20T16:10:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "888e8a64d740",
    "title": "2026 के बेस्ट AI एजेंट फ्रेमवर्क्स",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797596235447-h48bh.webp",
    "published": "2026-12-18T12:42:43Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "53db5fe5e4d0",
-   "title": "2026 में डेवलपर्स के लिए ओपन-सोर्स AI टूल्स का महत्व",
-   "summary_hi": "AI की दुनिया में आजकल बहुत चर्चा है, लेकिन असली बदलाव ओपन-सोर्स टूल्स की वजह से आया है। बड़ी फंडिंग और कंपनियों की होड़ से हटकर देखें, तो ओपन-सोर्स ही वह ताकत है जिसने AI को सबके लिए आसान और इस्तेमाल के लायक बनाया है। अगर डेवलपर्स को भारी डेटा या मॉडल चलाने में दिक्कत आती है, तो ये ओपन-सोर्स टूल्स ही उनकी मदद करते हैं। आज के समय में ये टूल्स ही AI के विकास की असली नींव बन गए हैं।",
-   "title_en": "The Open-Source AI Tools That Changed How Developers Built in 2026",
-   "summary_en": "Strip away the hype around endless funding rounds, hardware land grabs, and the tug-of-war over enterprise deals, and you’ll find the real backbone of the AI boom: open source. In an ecosystem notoriously hungry for capital, open source has been both a silent winner and a driving force making AI more accessible and usable. Struggling with a resource-hungry inference pipeline?",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797597363868-d0vch.jpg",
-   "published": "2026-12-18T12:37:35Z",
    "likes": 0,
    "hi_src": "gemini"
   }
