@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-20T07:39:22Z",
+ "updated": "2026-12-20T08:23:42Z",
  "sample": false,
  "items": [
+  {
+   "id": "c44dcadb7c63",
+   "title": "गूगल ने पेश किया नया मॉडल स्पेशलाइजर",
+   "summary_hi": "गूगल रिसर्च ने एक नया सिस्टम मॉडल स्पेशलाइजर पेश किया है। यह एक एजेंटिक सिस्टम है जो एआई मॉडल को फाइन-ट्यून करने में मदद करता है। इसकी मदद से एक्सपर्ट्स अपने डेटा के हिसाब से मॉडल को आसानी से ढाल सकते हैं। यह सिस्टम खुद डेटा चेक करता है और तय करता है कि फाइन-ट्यूनिंग की जरूरत है या प्रॉम्प्ट ऑप्टिमाइजेशन की। डेवलपर्स के लिए इसमें दिया गया गार्डरेल डिजाइन काफी खास है, जो इसे सुरक्षित और बेहतर बनाता है।",
+   "title_en": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "summary_en": "Google Research has introduced Model Specializer , an experimental agent system for agentic LLM fine-tuning. It lets domain experts adapt foundation models to their own data through natural language. The agent checks data, picks metrics, and chooses between fine-tuning and prompt optimization. Google team reports held-out gains in 76% of runs across 5 core tasks. For developers, the interesting part is the guardrail design, not the tuning itself.",
+   "category": "सेफ्टी",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-scaled.png",
+   "published": "2026-12-20T06:17:58Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "fc980a03765a",
+   "title": "2026 में टेक कंपनियों के बड़े अधिग्रहण",
+   "summary_hi": "साल 2026 में टेक इंडस्ट्री में काफी बदलाव देखने को मिले हैं। बड़ी कंपनियों ने खुद नई चीजें बनाने के बजाय दूसरी स्पेशलिस्ट कंपनियों को खरीदना शुरू कर दिया है। इन बड़ी कंपनियों का मुख्य मकसद अपने AI पावर को मजबूत करना, इंफ्रास्ट्रक्चर को बढ़ाना और नए मार्केट्स में अपनी पकड़ बनाना है। इस तरह के अधिग्रहण से साफ है कि अब टेक कंपनियां अपने बिजनेस को तेजी से फैलाने के लिए नई तकनीक और डेटा वाली कंपनियों को साथ जोड़ रही हैं।",
+   "title_en": "The Top 10 Biggest Tech Acquisitions of 2026 Explained",
+   "summary_en": "For any industry, one of the earliest signs of maturing is consolidation. Rather than building new capabilities, early winners and massively funded companies tend to acquire specialists to expand their area of influence. Enter Big Tech. In 2026, some of the world’s biggest players turned to billion-dollar acquisitions to strengthen their AI capabilities, scale their infrastructure businesses, and gain an edge in emerging markets.",
+   "category": "कंपनियां",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797742206041-t0v4l.jpg",
+   "published": "2026-12-20T04:50:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "e39f0bc396a0",
    "title": "भारत के AI मॉडल का सच",
@@ -811,34 +839,6 @@
    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
    "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
    "published": "2026-12-18T10:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "745e268f98ea",
-   "title": "TCS DigiBOLT AI प्लेटफॉर्म से बनाएगी महाराष्ट्र का रेंटल पोर्टल",
-   "summary_hi": "महाराष्ट्र हाउसिंग एंड एरिया डेवलपमेंट अथॉरिटी (MHADA) ने राज्य का स्टेट रेंटल हाउसिंग पोर्टल तैयार करने के लिए टाटा कंसल्टेंसी सर्विसेज (TCS) को चुना है. यह वेब और मोबाइल आधारित पोर्टल प्रॉपर्टी खोजने, वेरिफिकेशन, डॉक्यूमेंटेशन, पेमेंट रिकॉर्ड, कंप्लायंस और शिकायत सहायता जैसी सुविधाएं प्रदान करेगा. TCS इसे अपने AI-पावर्ड और लो-कोड एंटरप्राइज प्लेटफॉर्म DigiBOLT का इस्तेमाल करके बनाएगी. आगे के चरणों में AI से चलने वाली नागरिक सहायता और एडवांस एनालिटिक्स को शामिल करने की योजना है.",
-   "title_en": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
-   "summary_en": "The Maharashtra Housing and Area Development Authority (MHADA) has selected Tata Consultancy Services (TCS) to build the state's State Rental Housing Portal, with AI-enabled citizen assistance and advanced analytics planned for future phases. The web- and mobile-based portal will cover property discovery, verification, documentation, payment records, compliance, and grievance support. TCS will build it using DigiBOLT, its AI-powered, low-code enterprise platform.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243594553-7dc6d302-8576-41de-85d7-220b296a25ae-gjonyq.webp",
-   "published": "2026-12-18T10:15:50Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "721ecb317152",
-   "title": "Nous Research ने लॉन्च किया Hermes मोबाइल ऐप",
-   "summary_hi": "Nous Research ने अपने ओपन-सोर्स Hermes एजेंट के लिए iPhone, iPad और Android पर एक नया ऐप लॉन्च किया है। इस ऐप में आप वॉयस चैट, ग्रुप चैट और कई तरह के रूटीन का इस्तेमाल कर सकते हैं। हालांकि, अगर आप ऐप स्टोर के जरिए इसका सब्सक्रिप्शन लेते हैं, तो आपको वेब के मुकाबले काफी ज्यादा पैसे देने होंगे। यह कीमत ऐप स्टोर के सामान्य कमीशन से भी ज्यादा है, इसलिए यूजर्स को वेब से सब्सक्राइब करना बेहतर विकल्प हो सकता है।",
-   "title_en": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-   "summary_en": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
-   "published": "2026-12-18T10:03:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
