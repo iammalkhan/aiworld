@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-20T20:19:32Z",
+ "updated": "2026-12-20T21:35:24Z",
  "sample": false,
  "items": [
+  {
+   "id": "b58f6db9e047",
+   "title": "अमेरिका ने AI चिप्स के एक्सपोर्ट पर लगाए नए नियम",
+   "summary_hi": "अमेरिका की सीनेट ने AI चिप्स के एक्सपोर्ट को कंट्रोल करने के लिए एक नया बिल पास किया है। यह फैसला चीन को एडवांस चिप्स मिलने पर बढ़ती चिंताओं के बीच लिया गया है। इस बिल में AI ओवरवॉच एक्ट और चिप सिक्योरिटी एक्ट जैसे कई नियम शामिल किए गए हैं। अब इस बिल को हाउस में पेश किया जाएगा। एनवीडिया के मामले के बाद से ही अमेरिका अपनी टेक्नोलॉजी और डेटा को लेकर काफी सख्त हो गया है।",
+   "title_en": "US Senate passes new chip export controls",
+   "summary_en": "The House could take up the bill on Monday. As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal , the U.S. Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+   "published": "2026-12-20T21:05:06Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a0b59f8d6d20",
    "title": "टिमोथी शैलेमे ने SNL शो में AI को लेकर की अपील",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
    "published": "2026-12-18T15:10:36Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "49167c4c1b3f",
-   "title": "Google DeepMind ने मेडिकल AI के लिए नया EmbeddingGemma मॉडल लॉन्च किया",
-   "summary_hi": "Google DeepMind ने हेल्थ AI डेवलपर्स के लिए EmbeddingGemma नाम का एक नया मॉडल पेश किया है। यह मॉडल मेडिकल इमेज, क्लिनिकल टेक्स्ट और जीन डेटा को एक साथ प्रोसेस कर सकता है। इसकी सबसे बड़ी खासियत यह है कि इसे हॉस्पिटल के सर्वर या ऑफलाइन सिस्टम पर चलाया जा सकता है, जिससे डेटा पूरी तरह सुरक्षित रहता है। मेडिकल सर्च और क्लासिफिकेशन के काम में यह एक ही मॉडल कई अलग-अलग टूल्स की जगह ले सकता है।",
-   "title_en": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-   "summary_en": "Google DeepMind has released EmbeddingGemma for Biomedicine , an open multimodal embedding model for health AI developers. It maps medical images, clinical text and single-cell gene expression into 1 shared vector space. The model runs on hospital servers, workstations or fully offline , so sensitive records stay local. For teams building medical search, classification or RAG, it replaces several single-modality encoders with 1 compact checkpoint.",
-   "category": "मॉडल्स",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-1-scaled.png",
-   "published": "2026-12-18T14:43:28Z",
    "likes": 0,
    "hi_src": "gemini"
   }
