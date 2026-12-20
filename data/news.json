@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-20T05:20:31Z",
+ "updated": "2026-12-20T06:15:49Z",
  "sample": false,
  "items": [
+  {
+   "id": "e39f0bc396a0",
+   "title": "भारत के AI मॉडल का सच",
+   "summary_hi": "साल 2026 में भारत को अपने खुद के बड़े AI मॉडल मिलने वाले थे। इंडिया AI मिशन ने 12 कंपनियों को मॉडल बनाने के लिए चुना और उन्हें सब्सिडी वाले GPU दिए। फरवरी में इंडिया AI इम्पैक्ट समिट में इनके नतीजे दिखाए गए थे। लेकिन अब रिपोर्ट में यह देखा जा रहा है कि इनमें से कितने मॉडल असल में तैयार हुए हैं। क्या इन मॉडल्स के API या डेटा का इस्तेमाल लोग कर पा रहे हैं, यह बड़ा सवाल है।",
+   "title_en": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale",
+   "summary_en": "2026 was supposed to be the year India's own large language models arrived. The IndiaAI Mission picked 12 organisations to build foundation models, gave them subsidised GPUs, and put the first results on stage at the India AI Impact Summit in February. Eleven months later, AIM went back through its reporting to score each one on two questions. Did the model ship, with weights or an API people could use?",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768566847667-1865ad10-a487-4e43-a7ab-37c33929cb6b-g24o0t.webp",
+   "published": "2026-12-20T04:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ec58ed4a7e9c",
    "title": "FAA के AI सिस्टम से एयर ट्रैफिक कंट्रोलर्स परेशान",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
    "published": "2026-12-18T10:03:32Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2a115ce16c31",
-   "title": "जनवरी 2027 से गूगल अपने एड प्लेटफॉर्म्स पर AI एजेंट्स को रोकेगा",
-   "summary_hi": "गूगल ने ऐलान किया है कि जनवरी 2027 से उसके एड प्लेटफॉर्म्स पर बिना परमिशन के AI एजेंट्स और ऑटोनॉमस ब्राउजर्स का इस्तेमाल नहीं हो पाएगा। जो लोग अभी थर्ड-पार्टी टूल्स, क्लाउड VMs या कस्टम स्क्रिप्ट्स का इस्तेमाल कर रहे हैं, उन्हें अब ऑफिशियल APIs पर शिफ्ट होना होगा। गूगल का कहना है कि इस बदलाव से प्लेटफॉर्म पर होने वाली गलत गतिविधियों को रोकने और सिस्टम को स्टेबल रखने में मदद मिलेगी। यह नियम सभी यूजर्स पर लागू होगा।",
-   "title_en": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-   "summary_en": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder .",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-   "published": "2026-12-18T08:55:23Z",
    "likes": 0,
    "hi_src": "gemini"
   }
