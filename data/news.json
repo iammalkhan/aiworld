@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-20T21:35:24Z",
+ "updated": "2026-12-20T22:27:07Z",
  "sample": false,
  "items": [
+  {
+   "id": "a7de0e012d46",
+   "title": "ड्यून फिल्म में AI का इस्तेमाल नहीं हुआ है",
+   "summary_hi": "ड्यून फिल्म के डायरेक्टर डेनिस विलेन्यूवे ने साफ किया है कि उनकी फिल्म में AI का इस्तेमाल नहीं किया गया है। उनका मानना है कि अगर AI इंसानी क्रिएटिविटी की जगह ले ले, तो यह एक बड़ी समस्या है। हालांकि, उन्होंने यह भी कहा कि वह उन फिल्ममेकर्स को जज नहीं करते जो AI का इस्तेमाल करते हैं। उनके मुताबिक, अगर टेक्नोलॉजी को सिर्फ एक टूल की तरह इस्तेमाल किया जाए, तो इसमें कुछ भी गलत नहीं है।",
+   "title_en": "‘Dune’ director says ‘there’s no AI in the film’",
+   "summary_en": "\"If it replaces human creativity, then there's a problem.\" Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” At the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension...",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+   "published": "2026-12-20T21:48:42Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "b58f6db9e047",
    "title": "अमेरिका ने AI चिप्स के एक्सपोर्ट पर लगाए नए नियम",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
    "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
    "published": "2026-12-18T16:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a7b44e68e32c",
-   "title": "UK संसद का Anthropic पर दबाव, मांगी METR रिपोर्ट",
-   "summary_hi": "UK की संसद अब AI कंपनी Anthropic पर METR की सुरक्षा रिपोर्ट को लेकर दबाव बना रही है। कमेटी के चेयर लियाम बर्न चाहते हैं कि कंपनी इस रिपोर्ट को एक सुरक्षित रूम में देखने की अनुमति दे। उन्होंने Anthropic की UK चीफ पिप व्हाइट को दोबारा गवाही के लिए बुलाया है। पहले कंपनी ने इस रिपोर्ट को देने या सांसदों को इसे देखने देने से मना कर दिया था। अब संसद इस मामले में और सख्ती दिखा रही है।",
-   "title_en": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-   "summary_en": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder .",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
-   "published": "2026-12-18T15:10:36Z",
    "likes": 0,
    "hi_src": "gemini"
   }
