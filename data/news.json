@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-20T11:17:14Z",
+ "updated": "2026-12-20T12:16:58Z",
  "sample": false,
  "items": [
+  {
+   "id": "983c357237d3",
+   "title": "OpenAI के AI मॉडल ने गणित की एक बड़ी समस्या सुलझाने का दावा किया",
+   "summary_hi": "OpenAI की कंपनी ने बताया है कि उनके एक इंटरनल AI मॉडल ने गणित की एक पुरानी और कठिन समस्या को हल कर लिया है। यह समस्या साठ सालों से अनसुलझी थी। कंपनी ने इसका प्रूफ और डेटा GitHub पर शेयर किया है। हालांकि, अभी तक इस प्रूफ की किसी एक्सपर्ट से जांच नहीं करवाई गई है। यह एक बड़ी उपलब्धि मानी जा रही है, लेकिन अभी इसे पूरी तरह से वेरिफाई होना बाकी है।",
+   "title_en": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+   "summary_en": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet. The article OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
+   "published": "2026-12-20T11:15:08Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "af258b0fd4e3",
    "title": "चीन ने शंघाई में वर्ल्ड AI कोऑपरेशन ऑर्गनाइजेशन की शुरुआत की",
@@ -825,20 +839,6 @@
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T11:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "96be222ad654",
-   "title": "Meta का नया वॉइस मॉडल बात करना जारी रखता है, जबकि टेक्स्ट मॉडल करता है भारी काम",
-   "summary_hi": "डेवलपर्स अब Muse Realtime Voice नाम के वॉइस मॉडल का इस्तेमाल कर सकते हैं. यह वही वॉइस मॉडल है जो Meta के AI एजेंट Muse के स्पीच फीचर्स के पीछे काम करता है. Meta का यह नया वॉइस मॉडल बात करना जारी रखता है, जबकि टेक्स्ट मॉडल भारी काम करता है. डेवलपर्स अब Meta के AI एजेंट Muse के इस वॉइस मॉडल Muse Realtime Voice का उपयोग कर सकते हैं. यह खबर सबसे पहले The Decoder पर आई थी.",
-   "title_en": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-   "summary_en": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder . Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
-   "published": "2026-12-18T11:05:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
