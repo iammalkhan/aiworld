@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-20T12:16:58Z",
+ "updated": "2026-12-20T13:39:32Z",
  "sample": false,
  "items": [
+  {
+   "id": "c42d35410246",
+   "title": "OpenAI ने गणित की एक बड़ी समस्या को सुलझाने का किया दावा",
+   "summary_hi": "OpenAI ने दावा किया है कि उनके AI मॉडल ने गणित की एक बहुत पुरानी और कठिन समस्या को हल कर लिया है। यह ऐसी चुनौती थी जिसे दुनिया के बेहतरीन गणितज्ञ भी दशकों से सुलझा नहीं पा रहे थे। अगर यह दावा सही साबित होता है, तो यह AI की दुनिया में एक बड़ी उपलब्धि होगी। इस खबर ने गणित के क्षेत्र में हलचल मचा दी है और एक्सपर्ट्स भी इस तेजी से हो रहे बदलाव को देखकर हैरान हैं।",
+   "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "summary_en": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+   "category": "रिसर्च",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-20T11:59:15Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f65b349a0494",
+   "title": "AI अब इंसानों की तरह सोच सकता है: नील लॉरेंस",
+   "summary_hi": "कैम्ब्रिज के AI रिसर्चर नील लॉरेंस का कहना है कि अब मशीनें इंसानों की तरह हर तरह की लॉजिकल और एब्सट्रैक्ट थिंकिंग कर सकती हैं। उनके मुताबिक, असली चुनौती यह है कि AI का इस्तेमाल हेल्थकेयर और एजुकेशन जैसे क्षेत्रों में कैसे किया जाए। लॉरेंस का मानना है कि सरकारें असल समस्याओं पर ध्यान देने के बजाय साइंस फिक्शन फिल्मों से प्रेरित होकर फैसले ले रही हैं। हमें अब सोशल इंटेलिजेंस पर ज्यादा फोकस करने की जरूरत है।",
+   "title_en": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+   "summary_en": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction.",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png",
+   "published": "2026-12-20T11:56:11Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "983c357237d3",
    "title": "OpenAI के AI मॉडल ने गणित की एक बड़ी समस्या सुलझाने का दावा किया",
@@ -811,34 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-2-2-scaled.png",
    "published": "2026-12-18T11:58:44Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "9a9d591df1ef",
-   "title": "Mistral ने लॉन्च किए नए AI मॉडल",
-   "summary_hi": "Mistral कंपनी ने अपने दो नए ओपन-वेट AI मॉडल, Flash और Nano लॉन्च किए हैं। ये मॉडल साइज में छोटे होने के बावजूद कंपनी के पुराने Large 4 मॉडल से बेहतर प्रदर्शन कर रहे हैं। आर्टिफिशियल एनालिसिस इंटेलिजेंस इंडेक्स में Flash ने 40 पॉइंट्स हासिल किए हैं, जिससे यह चीन के बाहर का सबसे मजबूत ओपन मॉडल बन गया है। हालांकि, अभी भी OpenAI, Anthropic और Google के टॉप क्लोज्ड मॉडल्स के मुकाबले इसमें काफी अंतर है।",
-   "title_en": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-   "summary_en": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
-   "published": "2026-12-18T11:49:29Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7937d54a3be5",
-   "title": "AI रिसर्च में इंसानी निगरानी पर OpenAI का फोकस",
-   "summary_hi": "OpenAI अब यह चेक कर रहा है कि AI रिसर्च के दौरान इंसान कितनी निगरानी रख पा रहे हैं। कंपनी यह ट्रैक कर रही है कि उनका Codex मॉडल एक्सपेरिमेंट डिजाइन करते समय क्या फैसले लेता है। रिसर्चर्स यह भी देख रहे हैं कि वे इन फैसलों को कितनी बार सही तरीके से पहचान पाते हैं। इस प्रोसेस का मकसद यह समझना है कि AI के काम में इंसानी दखल और कंट्रोल कितना जरूरी है और इसे कैसे बेहतर बनाया जा सकता है।",
-   "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary_en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "category": "सेफ्टी",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-18T11:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
