@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-21T08:37:43Z",
+ "updated": "2026-12-21T09:52:15Z",
  "sample": false,
  "items": [
+  {
+   "id": "bc28977e89aa",
+   "title": "Coforge ने IT ऑपरेशन्स के लिए Azure AI एजेंट्स लॉन्च किए",
+   "summary_hi": "Coforge ने अपने EvolveOps.AI प्लेटफॉर्म को और बेहतर बनाया है। कंपनी ने Microsoft Azure की मदद से इसमें नए AI एजेंट्स जोड़े हैं, जो IT ऑपरेशन्स को ऑटोपायलट मोड पर चलाने में मदद करेंगे। यह प्लेटफॉर्म कंपनी के Nuuron सूट का हिस्सा है और Azure की कई सर्विसेज का इस्तेमाल करता है। ये नए एजेंट्स साइट रिलायबिलिटी, क्लाउड मैनेजमेंट, इंफ्रास्ट्रक्चर और FinOps जैसे कई जरूरी कामों को संभालने में मदद करेंगे। इससे IT कंपनियों का काम काफी आसान हो जाएगा।",
+   "title_en": "Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot",
+   "summary_en": "Coforge has expanded its EvolveOps.AI platform with new agentic capabilities built on Microsoft Azure for enterprise IT operations. The IT services company said that the platform uses 28 AI agents that integrate with more than 120 tools. EvolveOps.AI is part of Coforge's Nuuron suite and runs on Azure services, including GPU-enabled virtual machines, Azure Monitor, and Microsoft Cost Management. The expanded capabilities cover site reliability engineering, service management, end-user computing, infrastructure, cloud, and FinOps.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-adds-azure-based-ai-agents-to-its-it-operations-platform",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769242911182-72c743ba-89b8-4427-973d-f7ce6ca58105-g0wd64.webp",
+   "published": "2026-12-21T08:47:15Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "04615955a0a3",
+   "title": "दुबई इस्लामिक बैंक का AI के लिए माइक्रोसॉफ्ट और HCLTech के साथ समझौता",
+   "summary_hi": "दुबई इस्लामिक बैंक ने बैंकिंग ऑपरेशंस में AI का इस्तेमाल करने के लिए माइक्रोसॉफ्ट और HCLTech के साथ हाथ मिलाया है। इस पार्टनरशिप में बैंक बिजनेस की जरूरतों को पहचानेगा और सॉल्यूशन डिजाइन करेगा। माइक्रोसॉफ्ट अपना टेक्नोलॉजी प्लेटफॉर्म देगा, जबकि HCLTech एक खास AI लैब के जरिए नए प्रयोग और टेस्टिंग का काम संभालेगी। इन तीनों कंपनियों का मुख्य फोकस एजेंटिक AI पर है, ताकि बैंकिंग सर्विसेज को और बेहतर और स्मार्ट बनाया जा सके।",
+   "title_en": "DIB Taps Microsoft and HCLTech for Agentic AI Push",
+   "summary_en": "Dubai Islamic Bank (DIB) has partnered with Microsoft and HCLTech to explore artificial intelligence (AI) applications across its banking operations, with a focus on agentic AI. The collaboration divides responsibilities between the three organisations. DIB will identify business use cases and lead solution design, Microsoft will provide the technology platform, and HCLTech will contribute through an AI innovation lab focused on experimentation, prototyping, and validation.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/dib-taps-microsoft-and-hcltech-for-agentic-ai-push",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1781851284373-q1ztlr.webp",
+   "published": "2026-12-21T08:16:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a6cf2bffd5f8",
    "title": "डेलॉइट इंडिया ने लॉन्च किया नया AI डेटा सेंटर डिजिटल ट्विन",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
    "published": "2026-12-18T19:14:55Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a377a07b8ee6",
-   "title": "गूगल ने लॉन्च किया नया AI मॉडल जेमिनी हीलियम",
-   "summary_hi": "गूगल ने अपना नया AI मॉडल जेमिनी हीलियम लॉन्च कर दिया है। यह मॉडल काफी तेज है और इसे खास तौर पर कोडिंग, रोजमर्रा के काम और AI एजेंट्स के लिए बनाया गया है। कंपनी का कहना है कि यह मॉडल कम खर्च में बेहतर परफॉरमेंस देता है। यह मॉडल जटिल कामों को आसानी से पूरा करने में सक्षम है। कुल मिलाकर, यह नया अपडेट उन लोगों के लिए बहुत उपयोगी है जो अपने डेली वर्क में AI का इस्तेमाल करते हैं।",
-   "title_en": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-   "summary_en": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-   "published": "2026-12-18T18:34:29Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "964c096dc983",
-   "title": "डॉल्फिन की तरह बात करने वाले ड्रोन अब समुद्र में करेंगे निगरानी",
-   "summary_hi": "जर्मनी की कंपनियां यूरोएटलस और इवोलॉजिक्स ने मिलकर एक खास अंडरवॉटर ड्रोन बनाया है। यह ड्रोन डॉल्फिन की तरह आवाज निकालकर आपस में बात कर सकता है, जिससे दुश्मन को इनकी बातचीत का पता नहीं चलेगा। ये ड्रोन समुद्र के अंदर छिपी हुई सबमरीन और माइन्स का पता लगाने में मदद करेंगे। यूरोप के पास समुद्र में बिछी केबल्स की सुरक्षा के लिए इन ड्रोन का इस्तेमाल किया जाएगा। यह तकनीक समुद्र में निगरानी को और भी ज्यादा सुरक्षित और गुप्त बना देगी।",
-   "title_en": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "summary_en": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics .",
-   "category": "कंपनियां",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
-   "published": "2026-12-18T17:59:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
