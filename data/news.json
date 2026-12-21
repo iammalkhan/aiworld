@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-21T11:59:13Z",
+ "updated": "2026-12-21T13:04:46Z",
  "sample": false,
  "items": [
+  {
+   "id": "12ce2ce351f0",
+   "title": "अमेरिका में डेटा सेंटर्स के खिलाफ वोटिंग के बाद क्या होगा?",
+   "summary_hi": "अमेरिका में हाल ही में हुए चुनाव के बाद बिग टेक कंपनियां इस बात को मानने से इनकार कर रही हैं कि लोगों ने AI डेटा सेंटर्स को रोकने के लिए वोट दिया है। टेक इंडस्ट्री ग्रुप 'चैंबर ऑफ प्रोग्रेस' के सीईओ एडम कोवासेविच का कहना है कि वोटर्स की प्राथमिकता में डेटा सेंटर्स का विरोध बहुत नीचे था। कंपनी का मानना है कि इन नतीजों से यह साबित नहीं होता कि जनता AI या डेटा सेंटर्स पर पाबंदी चाहती है।",
+   "title_en": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "summary_en": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities. “The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said.",
+   "category": "सेफ्टी",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+   "published": "2026-12-21T12:00:51Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "dd51d944db44",
+   "title": "आर्टिफिशियल फिल्म ने AI बनाने वालों पर साधा निशाना",
+   "summary_hi": "आर्टिफिशियल नाम की एक नई फिल्म ने AI बनाने वाली कंपनियों और उनके मालिकों की कड़ी आलोचना की है। इस फिल्म में OpenAI के CEO सैम ऑल्टमैन और अन्य बड़े लोगों को दिखाया गया है। फिल्म में उनके अजीब व्यवहार और पार्टियों का मजाक उड़ाया गया है। साथ ही, यह फिल्म चेतावनी देती है कि कैसे ये लोग बिना सोचे-समझे AI मॉडल बना रहे हैं, जो भविष्य के लिए काफी खतरनाक साबित हो सकता है।",
+   "title_en": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+   "summary_en": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+   "category": "सब",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+   "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
+   "published": "2026-12-21T12:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "eb03aecf00a6",
    "title": "क्या चिप बनाने वाली कंपनियों का यह उछाल लंबे समय तक टिकेगा?",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797510648585-mqqmdc.jpg",
    "published": "2026-12-19T05:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e069a49e574c",
-   "title": "Anthropic ने लॉन्च की Rattle, AI कोड चेक करने वाली नई प्रोग्रामिंग भाषा",
-   "summary_hi": "Anthropic कंपनी ने Rattle नाम की एक नई प्रोग्रामिंग भाषा पेश की है। इसे GitHub पर रिसर्च प्रिव्यू के तौर पर जारी किया गया है। इसका मुख्य काम यह चेक करना है कि सॉफ्टवेयर सही तरीके से काम कर रहा है या नहीं। जैसे-जैसे AI मॉडल कोडिंग का काम ज्यादा कर रहे हैं, वैसे-वैसे यह भाषा सॉफ्टवेयर की क्वालिटी और सटीकता को बेहतर बनाने में मदद करेगी। कंपनी का कहना है कि इससे भरोसेमंद और हाई-परफॉर्मेंस प्रोग्राम बनाना आसान होगा।",
-   "title_en": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
-   "summary_en": "Anthropic has released Rattle, a new programming language that uses formal verification to establish whether software behaves as intended. The company has published the project as a research preview on GitHub, positioning it as a way to improve software correctness as large language models (LLMs) take on more coding tasks. “We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase,” Anthropic said in the project’s GitHub repository.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787916785299-2ai6du.webp",
-   "published": "2026-12-19T05:26:48Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1c00416641b4",
-   "title": "साल 2026 में भारतीय AI स्टार्टअप्स की फंडिंग का पूरा हाल",
-   "summary_hi": "साल 2026 भारतीय AI स्टार्टअप्स के लिए काफी बड़ा रहा है। इस दौरान देश की AI और डीप-टेक कंपनियों को काफी इन्वेस्टमेंट मिला है। हालांकि, यह पैसा सभी स्टार्टअप्स में बराबर नहीं बंटा है। रिपोर्ट के मुताबिक, साल भर में कुल 90 फंडिंग राउंड हुए हैं। इस डेटा में सिर्फ वही राउंड शामिल किए गए हैं जो पूरी तरह क्लोज और अनाउंस हो चुके हैं। इसमें सरकारी ग्रांट और बड़े इंफ्रास्ट्रक्चर डील्स को अलग रखा गया है।",
-   "title_en": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
-   "summary_en": "Indian AI startups had a big year in 2026, but the money did not spread evenly. Across the year, AIM's newsroom reported 90 venture rounds into Indian AI and deep-tech startups. Together they came to about $1.87 billion. That figure covers rounds that closed and were announced. It leaves out reports of talks, government grants and the giant infrastructure deals, which we list separately below because they would swamp everything else.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767090318938-5acb2b7c-d93e-4414-a6bf-271c4ed50be2-29y45.webp",
-   "published": "2026-12-19T04:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
