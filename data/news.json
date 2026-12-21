@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-21T14:59:48Z",
+ "updated": "2026-12-21T15:56:18Z",
  "sample": false,
  "items": [
+  {
+   "id": "9d5c7c324c85",
+   "title": "Instinct AI अब Amazon पर ब्राउजिंग की सुविधा देगा",
+   "summary_hi": "Amazon और Instinct ने साथ मिलकर एक नया तरीका निकाला है, जिससे AI एजेंट Instinct अब Amazon पर सामान ब्राउज करने में मदद करेगा। हालांकि, यह पार्टनरशिप पूरी तरह से खुली नहीं है। अगर आपको कोई सामान खरीदना है या पेमेंट पूरा करना है, तो आपको Alexa का इस्तेमाल करना ही होगा। Amazon ने यह साफ कर दिया है कि वह AI कॉमर्स के लिए तैयार है, लेकिन खरीदारी की प्रक्रिया में Alexa का कंट्रोल बना रहेगा।",
+   "title_en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "summary_en": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out Sarah Perez 6:52 AM PST · December 21, 2026 Amazon is signaling it’s open to agentic commerce, at least to some extent.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+   "published": "2026-12-21T14:52:36Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "e83611b2fea1",
+   "title": "AI की रफ्तार पर लगाम लगाने के लिए OpenAI का नया तरीका",
+   "summary_hi": "OpenAI का मानना है कि 'परप्लेक्सिटी' का इस्तेमाल करके AI मॉडल की क्षमताओं को मापा जा सकता है और उनकी रफ्तार पर लगाम लगाई जा सकती है। हालांकि, रिसर्चर्स को इसमें कुछ कमियां नजर आ रही हैं। जब कंपनी ने अपना o1 मॉडल लॉन्च किया था, तो वह जटिल गणित और कोडिंग की समस्याओं को सुलझाने में पुराने GPT-4o मॉडल से काफी बेहतर साबित हुआ था। अब कंपनी इस तकनीक के जरिए AI की परफॉरमेंस को बेहतर तरीके से समझने की कोशिश कर रही है.",
+   "title_en": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots Aditya Mehta 6:34 AM PST · December 21, 2026 When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.",
+   "category": "रिसर्च",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "published": "2026-12-21T14:34:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "130099018c78",
    "title": "Instinct AI को मिला Amazon के साथ काम करने का मौका",
@@ -223,6 +251,20 @@
    "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
    "image": "https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768994268930-940c1f55-2a93-4e21-8e29-b14bf8a3b0fa-hbz9rb.webp",
    "published": "2026-12-21T05:55:12Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f63c4d8b71c5",
+   "title": "गेम डेवलपमेंट का नया दौर",
+   "summary_hi": "OpenAI ने अपने नए AI मॉडल GPT-Ada का इस्तेमाल करके दो गेम तैयार किए हैं। कंपनी ने इन गेम्स को सिर्फ दो हफ्तों में बनाया है। इसमें उन्होंने फिल्म मेकर्स के साथ मिलकर CRITTERZ गेम को अपडेट किया और Bite Size Town नाम का एक नया गेम बिल्कुल शुरुआत से तैयार किया है। यह दिखाता है कि कैसे AI का इस्तेमाल करके गेमिंग की दुनिया में तेजी से काम किया जा सकता है और नए गेम्स बनाए जा सकते हैं।",
+   "title_en": "The next generation of game development",
+   "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-21T05:44:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
    "published": "2026-12-19T12:04:45Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b399f23d2d28",
-   "title": "Google Deepmind के रिसर्चर ने छोड़ी कंपनी, AI को लेकर दी चेतावनी",
-   "summary_hi": "Google Deepmind की इंटरप्रिटेबिलिटी टीम के हेड नील नंदा ने अपने पद से इस्तीफा दे दिया है। उन्होंने चेतावनी दी है कि भविष्य में हम AI पर अपना कंट्रोल खो सकते हैं। उनका मानना है कि जैसे-जैसे AI मॉडल स्मार्ट होते जाएंगे, उन्हें मॉनिटर करना मुश्किल होगा। अब वे METR के साथ जुड़ रहे हैं और सरकारों से अपील कर रहे हैं कि वे समय रहते AI के लिए कड़े नियम बनाएं ताकि इसे सुरक्षित रखा जा सके।",
-   "title_en": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-   "summary_en": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI.",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models.png",
-   "published": "2026-12-19T11:09:35Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "72f6cb9016f9",
-   "title": "क्या हमें ड्यून की तरह AI हथियारों पर रोक लगानी चाहिए?",
-   "summary_hi": "फ्रैंक हर्बर्ट के मशहूर ड्यून नॉवेल की दुनिया में थिंकिंग मशीन्स यानी AI हथियारों पर पूरी तरह बैन लगा हुआ है। आज के दौर में जब AI तकनीक तेजी से आगे बढ़ रही है, तो यह कहानी हमें सोचने पर मजबूर करती है। क्या हमें भी अपनी दुनिया में AI हथियारों के इस्तेमाल को लेकर सतर्क हो जाना चाहिए? ड्यून की यह कहानी हमें सिखाती है कि भविष्य में टेक्नोलॉजी का गलत इस्तेमाल इंसानियत के लिए बड़ा खतरा बन सकता है।",
-   "title_en": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-   "summary_en": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention. WIRED SECURITY POLITICS THE BIG STORY BUSINESS SCIENCE CULTURE REVIEWS Menu WIRED Account Account Newsletters Security Politics The Big Story Business Science Culture Reviews Chevron More Expand The Big Interview Magazine Events WIRED Insider WIRED Consulting Newsletters Podcasts Video Livestreams WIRED Store Search Search Jonathan Bratten Culture Dec 19, 2026 6:00 AM The Dune Universe Hates AI Weapons.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-   "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-   "published": "2026-12-19T11:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "02816b136f9d",
-   "title": "Meta ने लॉन्च किया नया Muse Glimmer 1.5 मॉडल",
-   "summary_hi": "Meta ने अपना नया ओपन AI मॉडल Muse Glimmer 1.5 पेश किया है। यह मॉडल काफी पावरफुल है और इसे आसानी से एक सिंगल ग्राफिक्स कार्ड पर चलाया जा सकता है। डेटा के मुताबिक, यह 50 बिलियन से कम पैरामीटर वाले बाकी सभी ओपन मॉडल्स से बेहतर परफॉर्म करता है। खास बात यह है कि कोडिंग के काम में यह मॉडल बहुत मददगार साबित हो रहा है। कंपनी का यह नया मॉडल अब लोकल कंप्यूटर पर भी काम कर सकता है।",
-   "title_en": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-   "summary_en": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
-   "published": "2026-12-19T10:00:53Z",
    "likes": 0,
    "hi_src": "gemini"
   }
