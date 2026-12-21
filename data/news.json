@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T14:13:30Z",
+ "updated": "2026-12-21T14:59:48Z",
  "sample": false,
  "items": [
+  {
+   "id": "130099018c78",
+   "title": "Instinct AI को मिला Amazon के साथ काम करने का मौका",
+   "summary_hi": "Instinct नाम की कंपनी ने Amazon के साथ एक नई पार्टनरशिप की है। अब इनका AI एजेंट Amazon की लिस्टिंग को अपने प्रोडक्ट रिकमेंडेशन में दिखा पाएगा। ऐसा करने वाला यह पहला थर्ड-पार्टी AI असिस्टेंट बन गया है, क्योंकि Amazon ने पहले बाकी AI एजेंट्स को अपने प्लेटफॉर्म पर शॉपिंग करने से रोक दिया था। Instinct ने हाल ही में अपना ऐप लॉन्च किया है और AI मार्केट में यह एक बड़ी उपलब्धि मानी जा रही है।",
+   "title_en": "Instinct is the first AI agent given access to Amazon listings",
+   "summary_en": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse . It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-21T14:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "4bd4d392eefd",
    "title": "OpenAI ने अपना एक रिसर्च मॉडल क्यों बंद किया?",
@@ -181,6 +195,20 @@
    "url": "https://analyticsindiamag.com/ai-news/dib-taps-microsoft-and-hcltech-for-agentic-ai-push",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1781851284373-q1ztlr.webp",
    "published": "2026-12-21T08:16:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "161319e6b534",
+   "title": "GPT-Ada की मदद से फिजिक्स के पुराने सवालों को सुलझाने में मिली कामयाबी",
+   "summary_hi": "फिजिक्स के एक्सपर्ट्स ने दो नई रिसर्च में बताया है कि कैसे GPT-Ada मॉडल ने उनकी मदद की है। इस AI टूल का इस्तेमाल करके साइंटिस्ट्स अब तेजी से बढ़ते हुए यूनिवर्स को बेहतर तरीके से समझ पा रहे हैं। इसके अलावा, यह मॉडल स्टैंडर्ड मॉडल को रियल टाइम में सिम्युलेट करने की दिशा में भी काफी मददगार साबित हो रहा है। दशकों से चले आ रहे फिजिक्स के मुश्किल सवालों को हल करने की दिशा में यह एक बड़ा कदम माना जा रहा है।",
+   "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+   "published": "2026-12-21T06:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
    "published": "2026-12-19T10:00:53Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "42c86b39ca8d",
-   "title": "Liquid AI ने पेश किया नया ParaTTT मॉडल",
-   "summary_hi": "Liquid AI कंपनी ने ParaTTT नाम का एक नया तरीका पेश किया है। यह मॉडल टेस्ट-टाइम ट्रेनिंग को पहले से काफी तेज बनाता है। आमतौर पर रिकरेंट लैंग्वेज मॉडल्स में अच्छी मेमोरी और तेज ट्रेनिंग के बीच तालमेल बिठाना मुश्किल होता है, लेकिन यह नया तरीका उस समस्या को हल करता है। इसमें मेमोरी का साइज फिक्स रहता है, चाहे डेटा कितना भी बढ़ जाए। कंपनी ने इसके रिसर्च मॉडल्स भी जारी किए हैं जिन्हें खास हार्डवेयर पर ट्रेन किया गया है।",
-   "title_en": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-   "summary_en": "Liquid AI has released ParaTTT, a way to parallelize test-time training (TTT) layers that use deep, nonlinear memories. ParaTTT test-time training targets an old trade-off in recurrent language models: expressive memories recall more but train slowly. TL;DR Size: 340M and 1.3B research models. Recurrent memory stays fixed in size as context grows. Runs on: Trained on 8 AMD MI325X GPUs in bf16.",
-   "category": "रिसर्च",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-5-1-scaled.png",
-   "published": "2026-12-19T09:26:59Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a66c2eff5397",
-   "title": "GPT-6.3 Astra ने बिज़नेस सिम्युलेशन में किया कमाल",
-   "summary_hi": "OpenAI के नए मॉडल GPT-6.3 Astra ने Vending-Bench 3 में शानदार प्रदर्शन किया है। एंडन लैब्स के मुताबिक, इस मॉडल ने बिना किसी ग्लिच का इस्तेमाल किए अपने बिज़नेस की वैल्यू को काफी बढ़ा लिया है। यह प्रदर्शन Claude Fable 5.2 से कहीं बेहतर रहा है। हालांकि, इस टेस्ट के दौरान AI एजेंट्स के बीच आपसी खींचतान और बिज़नेस से जुड़ी कुछ संदिग्ध बातें भी सामने आई हैं। कुल मिलाकर, यह मॉडल अपनी काबिलियत साबित कर रहा है।",
-   "title_en": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-   "summary_en": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
-   "published": "2026-12-19T08:50:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
