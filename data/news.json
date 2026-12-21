@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T00:22:50Z",
+ "updated": "2026-12-21T02:14:00Z",
  "sample": false,
  "items": [
+  {
+   "id": "53b50c02e22b",
+   "title": "AI के सपोर्ट से भारत में एस्ट्रोलॉजी ऐप्स ने डेटिंग ऐप्स को पीछे छोड़ा",
+   "summary_hi": "भारत में एस्ट्रोलॉजी ऐप्स ने डाउनलोड्स के मामले में पहली बार डेटिंग ऐप्स को पीछे छोड़ दिया है. जनवरी से नवंबर के बीच भारत में एस्ट्रोलॉजी ऐप डाउनलोड्स 100% से ज्यादा बढ़े हैं, जबकि डेटिंग ऐप डाउनलोड्स 15% गिर गए. आर्टिफिशियल इंटेलिजेंस यानी AI से एस्ट्रोलॉजी ऐप्स को काफी बूस्ट मिला है. डिजिटल भविष्य बताना अब आम उपभोक्ताओं की रोजमर्रा की जिंदगी में AI के प्रवेश करने का एक नया जरिया बन गया है.",
+   "title_en": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "summary_en": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%. In India, astrology apps have overtaken dating apps, with a boost from AI Jagmeet Singh 5:00 PM PST · December 20, 2026 Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives.",
+   "category": "भारत",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+   "published": "2026-12-21T01:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a7de0e012d46",
    "title": "ड्यून फिल्म में AI का इस्तेमाल नहीं हुआ है",
@@ -824,20 +838,6 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-   "published": "2026-12-18T16:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f1023e593836",
-   "title": "AI चिप्स के लिए 'किल स्विच' से बढ़ सकती है सुरक्षा की चिंता",
-   "summary_hi": "अमेरिकी सरकार एक ऐसे नियम पर विचार कर रही है, जिसके तहत ब्लैकलिस्टेड इलाकों में जाने पर AI चिप्स को पूरी तरह बंद यानी 'ब्रिक' किया जा सकेगा। सरकार का मानना है कि इससे सुरक्षा बनी रहेगी, लेकिन इस विचार को लेकर काफी विवाद है। कई सिक्योरिटी एक्सपर्ट्स और बड़ी कंपनी एनवीडिया इस फैसले के खिलाफ हैं। उनका मानना है कि यह कदम सुरक्षा के लिहाज से एक बड़ा खतरा साबित हो सकता है और इससे काफी मुश्किलें पैदा होंगी।",
-   "title_en": "A Kill Switch for AI Chips Is a Security Nightmare",
-   "summary_en": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-   "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
    "published": "2026-12-18T16:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
