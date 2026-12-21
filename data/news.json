@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T22:54:14Z",
+ "updated": "2026-12-21T23:49:29Z",
  "sample": false,
  "items": [
+  {
+   "id": "73718ec6f837",
+   "title": "Nvidia स्कैंडल के बाद चिप एक्सपोर्ट पर सख्त हुआ अमेरिका",
+   "summary_hi": "Nvidia में हुए बड़े सिक्योरिटी स्कैंडल के बाद अमेरिकी कांग्रेस ने चिप एक्सपोर्ट को लेकर सख्त कदम उठाए हैं। अब तीन नए बिल राष्ट्रपति डोनाल्ड ट्रंप के पास मंजूरी के लिए भेजे गए हैं। इन बिलों में AI ओवरवॉच एक्ट, मैच एक्ट और चिप सिक्योरिटी एक्ट शामिल हैं। इन कानूनों का मकसद चिप और AI टेक्नोलॉजी के एक्सपोर्ट पर बेहतर कंट्रोल रखना है। हाउस में सभी सांसदों ने एक साथ मिलकर इन बिलों को पास कर दिया है।",
+   "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+   "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-21T23:05:26Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "70e02b673f88",
    "title": "माइक्रोसॉफ्ट के सीईओ ने AI कंपनियों पर साधा निशाना",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-scaled.png",
    "published": "2026-12-20T15:20:41Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ae49519a1f69",
-   "title": "OpenAI के AI मॉडल ने खुद को बेहतर बनाने की दिखाई क्षमता",
-   "summary_hi": "OpenAI के मॉडल्स ने बहुत कम समय में Etched चिप्स के लिए इन्फरेंस कोड लिख दिया, जबकि यह जानकारी उनके ट्रेनिंग डेटा में नहीं थी। इस कोड ने बेहतरीन परफॉरमेंस दी और Deepseek-V3.1 के साथ आउटपुट जनरेशन की स्पीड भी काफी बढ़ गई। ये नतीजे उस AI फीडबैक लूप को दिखाते हैं, जिसके बारे में एंथ्रोपिक कंपनी ने पहले ही चेतावनी दी थी। यह साबित करता है कि AI अब खुद को बेहतर बनाने की क्षमता रखता है।",
-   "title_en": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-   "summary_en": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about. The article OpenAI shows the AI self-optimization potential Anthropic warned about appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-   "published": "2026-12-20T13:58:05Z",
    "likes": 0,
    "hi_src": "gemini"
   }
