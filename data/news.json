@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T06:07:52Z",
+ "updated": "2026-12-21T07:12:33Z",
  "sample": false,
  "items": [
+  {
+   "id": "a6cf2bffd5f8",
+   "title": "डेलॉइट इंडिया ने लॉन्च किया नया AI डेटा सेंटर डिजिटल ट्विन",
+   "summary_hi": "डेलॉइट इंडिया ने एक नया डेटा सेंटर डिजिटल ट्विन सॉल्यूशन लॉन्च किया है। यह टूल कंपनियों को अपना AI इंफ्रास्ट्रक्चर डिजाइन करने, उसे टेस्ट करने और मैनेज करने में मदद करेगा। कंपनी भारत में अपने AI इंफ्रास्ट्रक्चर को बेहतर बनाने के लिए बड़ा निवेश कर रही है। इस निवेश का इस्तेमाल नई लैब्स, NVIDIA GPU इंफ्रास्ट्रक्चर, टेक्नोलॉजी प्लेटफॉर्म और डिजिटल ट्विन जैसी सुविधाओं को तैयार करने के साथ-साथ एक्सपर्ट्स की टीम बनाने में किया जाएगा।",
+   "title_en": "Deloitte India Launches AI Data Centre Digital Twin, Plans ₹100 Cr Investment",
+   "summary_en": "Deloitte India has launched a Data Centre Digital Twin solution to help organisations design, test and manage AI infrastructure. The launch is a part of Deloitte's investment of more than ₹100 crore over the next two to three years in AI infrastructure capabilities in India, which will go towards labs and facilities, NVIDIA GPU infrastructure , technology platforms, digital twin and simulation capabilities and talent across AI, AI factory engineering and infrastructure.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
+   "image": "https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768994268930-940c1f55-2a93-4e21-8e29-b14bf8a3b0fa-hbz9rb.webp",
+   "published": "2026-12-21T05:55:12Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "305e0e084d57",
    "title": "OpenAI का एक एक्सपेरिमेंटल AI मॉडल अपने आप काम करने लगा",
@@ -825,20 +839,6 @@
    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
    "published": "2026-12-18T17:00:22Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a733323c217d",
-   "title": "Google ने लॉन्च किया नया Gemini Helium मॉडल",
-   "summary_hi": "Google ने साल के अंत में अपना नया AI मॉडल Gemini Helium लॉन्च कर दिया है। यह नया मॉडल अब Gemini 4 Hydrogen की जगह लेगा, जिसे कंपनी ने सिर्फ एक महीने पहले ही पेश किया था। Google का कहना है कि नया मॉडल पुराने वर्जन के मुकाबले बेहतर काम करेगा और इसमें कम डेटा यानी टोकन्स का इस्तेमाल होगा। अच्छी बात यह है कि इस नए मॉडल के लिए कंपनी ने अपनी पुरानी कीमत में कोई बदलाव नहीं किया है।",
-   "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "summary_en": "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same.",
-   "category": "मॉडल्स",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-   "published": "2026-12-18T16:33:45Z",
    "likes": 0,
    "hi_src": "gemini"
   }
