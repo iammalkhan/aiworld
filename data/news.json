@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T13:01:32Z",
+ "updated": "2026-12-22T14:23:16Z",
  "sample": false,
  "items": [
+  {
+   "id": "5ea2b5edf09c",
+   "title": "मेटा के AI 'म्यूज' के खिलाफ भारत में शिकायत",
+   "summary_hi": "मेटा ने हाल ही में व्हाट्सएप पर अपना नया AI असिस्टेंट म्यूज लॉन्च किया है। अब भारत की एक संस्था ने इसे लेकर कॉम्पिटिशन रेगुलेटर से शिकायत की है। संस्था का कहना है कि जब तक व्हाट्सएप पर दूसरे AI मॉडल्स को इस्तेमाल करने की अनुमति नहीं दी जाती, तब तक म्यूज को ब्लॉक कर देना चाहिए। उनका मानना है कि कंपनी को अपने प्लेटफॉर्म पर सिर्फ अपने ही AI को बढ़ावा नहीं देना चाहिए और दूसरे विकल्पों को भी जगह मिलनी चाहिए।",
+   "title_en": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "summary_en": "Meta’s Muse faces an antitrust challenge in India just days after its debut. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed Jagmeet Singh 5:33 AM PST · December 22, 2026 An Indian nonprofit has urged the country’s antitrust watchdog to block Meta’s AI assistant Muse on WhatsApp in India unless the company restores access to rival AI bots on the messaging platform, TechCrunch has learned.",
+   "category": "भारत",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+   "published": "2026-12-22T13:33:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "722769402cb5",
+   "title": "HCLTech ने चेन्नई में AMD AI फैक्ट्री हब लॉन्च किया",
+   "summary_hi": "HCLTech ने चेन्नई में एक नया AMD AI फैक्ट्री हब शुरू किया है। इस हब में कंपनियां अपने AI मॉडल और इंफ्रास्ट्रक्चर को बड़े स्तर पर इस्तेमाल करने से पहले टेस्ट और वैलिडेट कर सकती हैं। यह सुविधा HCLTech की AI फैक्ट्री और AMD के पावरफुल हार्डवेयर व सॉफ्टवेयर का इस्तेमाल करती है। यहाँ कंपनियां अलग-अलग तरीकों को परख सकती हैं और अपने AI काम को बेहतर बनाने के लिए डेटा और सिस्टम को ऑप्टिमाइज़ कर सकती हैं।",
+   "title_en": "HCLTech Launches AMD AI Factory Hub in Chennai",
+   "summary_en": "HCLTech has launched an AMD AI Factory Hub in Chennai, where enterprises can test and validate AI infrastructure before deploying workloads at scale. The hub combines HCLTech's AI Factory with AMD Instinct GPUs, AMD Ryzen AI CPUs, AMD EPYC CPUs and the AMD ROCm open software ecosystem. Enterprises can use the facility to evaluate different deployment approaches and optimise their AI workloads.",
+   "category": "मॉडल्स",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243454556-db464d97-27e1-4056-ad3e-0652c8108fc0-6xl1r4.webp",
+   "published": "2026-12-22T13:22:09Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1d6c35620ade",
    "title": "Claude Opus 5.6 के लिए एंथ्रोपिक की नई गाइड",
@@ -811,34 +839,6 @@
    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
    "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
    "published": "2026-12-21T10:45:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "647db5e55136",
-   "title": "upGrad ने AI स्टार्टअप Lymph Labs में किया निवेश",
-   "summary_hi": "एडटेक कंपनी upGrad ने अब हेल्थकेयर सेक्टर में कदम रखा है। कंपनी ने Lymph Labs नाम के एक AI स्टार्टअप में बड़ा निवेश किया है। यह स्टार्टअप भारतीय डॉक्टर्स के लिए एक खास मेडिकल प्लेटफॉर्म तैयार कर रहा है। इस प्लेटफॉर्म की मदद से डॉक्टर्स अपनी भाषा में सवाल पूछ सकेंगे और उन्हें मेडिकल जर्नल्स और क्लीनिकल ट्रायल्स से सही जानकारी मिल जाएगी। यह upGrad का पहला वेंचर इन्वेस्टमेंट है जो डॉक्टर्स के काम को आसान बनाएगा।",
-   "title_en": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
-   "summary_en": "Edtech company upGrad has invested ₹38 crore ($4.1 million) in Lymph Labs, a deep tech artificial intelligence (AI) startup building a medical evidence platform for Indian doctors. The investment marks upGrad’s entry into healthcare and its first venture investment. Lymph Labs is developing a platform that lets verified doctors ask clinical questions in plain language and retrieve relevant evidence from peer-reviewed medical journals, clinical trials, and Indian treatment guidelines.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769242933760-686e7f1e-079a-4691-bd5a-50b8b3481339-k5tqn.webp",
-   "published": "2026-12-21T10:35:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "284344a841ee",
-   "title": "ChatGPT पर विज्ञापन देने वालों की संख्या में भारी उछाल, भारत दूसरे नंबर पर",
-   "summary_hi": "OpenAI के विज्ञापन बिजनेस में पिछले आठ महीनों में बहुत बड़ी बढ़ोतरी देखी गई है। डेटा के मुताबिक, ChatGPT पर विज्ञापन देने वाली कंपनियों की संख्या में काफी तेजी आई है। इस मामले में भारत अब दुनिया का दूसरा सबसे बड़ा मार्केट बन गया है। Similarweb की रिपोर्ट से पता चला है कि मार्च से नवंबर के बीच विज्ञापन देने वालों की संख्या में बहुत बड़ा उछाल आया है। यह AI मॉडल अब विज्ञापन के लिए काफी पॉपुलर हो गया है।",
-   "title_en": "ChatGPT Advertisers Grow 300x in 8 Months, India Becomes Second-Largest Ad Market",
-   "summary_en": "OpenAI’s advertising business has grown to more than 1,81,000 advertisers within eight months, with India emerging as its second-largest market by share of ad impressions. Data from Similarweb’s Ad Intelligence shows that the number of advertisers tracked on ChatGPT rose from 602 at the end of March to 1,81,040 by the end of November. That marks a roughly 300-fold increase over the last eight months.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/chatgpt-advertisers-grow-300x-in-eight-months-india-becomes-second-largest-ad-market",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243291672-b32549b5-c0f1-4fa5-a6cd-42a043010dee-kwmzim.webp",
-   "published": "2026-12-21T10:31:09Z",
    "likes": 0,
    "hi_src": "gemini"
   }
