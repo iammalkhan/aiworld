@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T20:03:17Z",
+ "updated": "2026-12-22T20:57:23Z",
  "sample": false,
  "items": [
+  {
+   "id": "17308d4c212a",
+   "title": "OpenAI और Anthropic के दावों पर सवाल",
+   "summary_hi": "OpenAI और Anthropic जैसी कंपनियों का कहना है कि उन्होंने दुनिया की बड़ी गणितीय समस्याओं को हल कर लिया है। लेकिन, ये कंपनियां गणित के बुनियादी नियम का पालन नहीं कर रही हैं, जिसके तहत अपने काम का सबूत देना जरूरी होता है। हैरानी की बात यह है कि इन बड़ी खोजों की घोषणा भी ठीक से नहीं की गई। कंपनी ने अपनी वेबसाइट पर एक साधारण अपडेट के जरिए यह जानकारी दी, जिससे एक्सपर्ट्स अब उनके दावों पर सवाल उठा रहे हैं.",
+   "title_en": "Mathematicians challenge OpenAI to show its receipts",
+   "summary_en": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening).",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-22T19:43:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f082f5bf6735",
    "title": "यूरोपीय बैंकों पर बढ़ रहे साइबर हमले",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769137709693-4bd6f7fb-8eca-482f-92fe-df721281e185-ug45l29.webp",
    "published": "2026-12-21T17:00:26Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "24f7cebdd11c",
-   "title": "Earendil ने लॉन्च किया नया AI ऑपरेटिंग सिस्टम Pi Roam",
-   "summary_hi": "कोडिंग टूल Pi बनाने वाली कंपनी Earendil ने अपना नया ओपन-सोर्स एजेंटिक ऑपरेटिंग सिस्टम Pi Roam लॉन्च कर दिया है। कंपनी ने इसके लिए भारी फंडिंग भी जुटाई है। यह नया प्लेटफॉर्म यूजर्स को AI एजेंट्स बनाने, उन्हें आपस में शेयर करने और चलाने की सुविधा देता है। Pi Roam के जरिए अब कई लोग मिलकर एक साथ काम कर पाएंगे। यह कदम AI की दुनिया में काम करने के तरीके को और आसान बनाने के लिए उठाया गया है।",
-   "title_en": "Earendil releases Pi Roam, an open-source agentic operating system",
-   "summary_en": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system. Earendil releases Pi Roam, an open-source agentic operating system Tim Fernholz 9:00 AM PST · December 21, 2026 The start-up behind Pi, a popular open-source AI model harness, is releasing Pi Roam , a novel platform that allows multiple users to build, share and run AI agents.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-   "published": "2026-12-21T17:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
