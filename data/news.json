@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T11:53:40Z",
+ "updated": "2026-12-22T13:01:32Z",
  "sample": false,
  "items": [
+  {
+   "id": "1d6c35620ade",
+   "title": "Claude Opus 5.6 के लिए एंथ्रोपिक की नई गाइड",
+   "summary_hi": "एंथ्रोपिक ने अपने AI मॉडल Claude Opus 5.6 के लिए एक नई गाइड जारी की है। यह मॉडल पिछले वर्जन के मुकाबले ज्यादा टेस्ट करता है, जिससे छोटे कामों में समय बर्बाद हो सकता है। कंपनी ने बताया है कि CLAUDE.md फाइल और टाइम टारगेट्स का इस्तेमाल करके इस समस्या को कंट्रोल किया जा सकता है। वहीं, बड़ी टीमों के लिए एंथ्रोपिक का महंगा मॉडल Claude Fable 5.2 अभी भी सबसे बेहतर विकल्प माना जा रहा है।",
+   "title_en": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+   "summary_en": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+   "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
+   "published": "2026-12-22T11:47:55Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "5242fee496a8",
    "title": "भारत के ट्रेड एग्रीमेंट और AI का सच",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/chatgpt-advertisers-grow-300x-in-eight-months-india-becomes-second-largest-ad-market",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243291672-b32549b5-c0f1-4fa5-a6cd-42a043010dee-kwmzim.webp",
    "published": "2026-12-21T10:31:09Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "eda7a0d8d268",
-   "title": "NVIDIA के AI चिप्स की तस्करी कैसे हो रही है",
-   "summary_hi": "NVIDIA के पावरफुल AI चिप्स चोरी-छिपे चीन तक पहुंच रहे हैं। इसके लिए बिचौलियों और नए रास्तों का इस्तेमाल किया जा रहा है। ताइवान में फॉक्सकॉन की एक कंपनी से चिप्स चोरी होने की खबर आई है। इसके अलावा सिंगापुर, हांगकांग और साउथ कोरिया के जरिए भी इन चिप्स को भेजने की कोशिशें हो रही हैं। कंपनियां अमेरिका के एक्सपोर्ट रूल्स को बायपास करने के लिए अलग-अलग तरीकों का सहारा ले रही हैं। यह मामला काफी गंभीर बना हुआ है।",
-   "title_en": "Tracing the NVIDIA GPU Smuggling Trail",
-   "summary_en": "NVIDIA’s advanced AI chips are finding their way into China through an expanding network of intermediaries , stolen shipments, and alternative trade routes. Recent reports from Taiwan, Singapore, Hong Kong, and South Korea have exposed fresh attempts to bypass US export controls. The developments include the reported theft of nearly 100 NVIDIA chips from a Foxconn subsidiary in Taiwan, alleged diversion of AI servers through Singapore, and new routes through South Korea and Europe.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/deep-tech/tracing-the-nvidia-gpu-smuggling-trail",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797848644408-tyf8xb.jpg",
-   "published": "2026-12-21T10:27:48Z",
    "likes": 0,
    "hi_src": "gemini"
   }
