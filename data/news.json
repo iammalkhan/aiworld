@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T17:08:21Z",
+ "updated": "2026-12-22T17:58:37Z",
  "sample": false,
  "items": [
+  {
+   "id": "e910a601dff8",
+   "title": "अमेरिकी कांग्रेस का नया फैसला, चीन के साथ ट्रेड डील पर संकट",
+   "summary_hi": "अमेरिकी कांग्रेस ने AI चिप्स के एक्सपोर्ट पर नए कड़े नियम पास कर दिए हैं। इस फैसले से डोनाल्ड ट्रंप और चीन के राष्ट्रपति शी जिनपिंग के बीच चल रही ट्रेड डील मुश्किल में पड़ सकती है। पिछले साल से ट्रंप और शी जिनपिंग के बीच चार बार मुलाकात हुई थी और ट्रंप ने इसे एक अच्छी दोस्ती बताया था। अब कांग्रेस के इस नए कदम से दोनों देशों के बीच बने ट्रेड समझौते पर बड़ा असर पड़ सकता है।",
+   "title_en": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "summary_en": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China. Since last year, Trump and China's president Xi Jinping have met four times, with Trump claiming a friendship had developed as the truce endured.",
+   "category": "सब",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+   "published": "2026-12-22T17:20:26Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "8100670d07e3",
+   "title": "Cognition का AI कोडिंग एजेंट Devin अब iPhone और iPad पर उपलब्ध है",
+   "summary_hi": "Cognition कंपनी ने अपने AI कोडिंग एजेंट Devin को अब iPhone और iPad के लिए लॉन्च कर दिया है। इस अपडेट के बाद डेवलपर्स को कोडिंग के काम के लिए कंप्यूटर के सामने बैठने की जरूरत नहीं पड़ेगी। अब वे अपने फोन या टैबलेट का इस्तेमाल करके ही कोडिंग टास्क पूरे कर सकते हैं, पुल रिक्वेस्ट को रिव्यू कर सकते हैं और कोड को मर्ज भी कर सकते हैं। यह नया बदलाव डेवलपर्स के काम को काफी आसान बना देगा।",
+   "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "summary_en": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers. Cognition brings its AI coding agent Devin to iPhone and iPad Sarah Perez 8:41 AM PST · December 22, 2026 Cognition, the applied AI lab now valued at $78 billion , is bringing its AI coding assistant Devin to the iPhone and iPad.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+   "published": "2026-12-22T16:41:50Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "d06ce4079344",
    "title": "मेटा का नया विजन: आपके AI एजेंट दोस्तों के AI एजेंट से जुड़ेंगे",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
    "published": "2026-12-21T14:34:10Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "130099018c78",
-   "title": "Instinct AI को मिला Amazon के साथ काम करने का मौका",
-   "summary_hi": "Instinct नाम की कंपनी ने Amazon के साथ एक नई पार्टनरशिप की है। अब इनका AI एजेंट Amazon की लिस्टिंग को अपने प्रोडक्ट रिकमेंडेशन में दिखा पाएगा। ऐसा करने वाला यह पहला थर्ड-पार्टी AI असिस्टेंट बन गया है, क्योंकि Amazon ने पहले बाकी AI एजेंट्स को अपने प्लेटफॉर्म पर शॉपिंग करने से रोक दिया था। Instinct ने हाल ही में अपना ऐप लॉन्च किया है और AI मार्केट में यह एक बड़ी उपलब्धि मानी जा रही है।",
-   "title_en": "Instinct is the first AI agent given access to Amazon listings",
-   "summary_en": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse . It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-21T14:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6c6bf9729b70",
-   "title": "OpenAI ने लॉन्च किया नया प्रोग्राम Voyager",
-   "summary_hi": "OpenAI ने Voyager नाम का एक नया प्रोग्राम पेश किया है। यह प्रोग्राम कंपनियों और रिसर्चर्स को AI की नई और एडवांस क्षमताओं तक पहुंच देगा। इसकी मदद से वे उन पुरानी समस्याओं को हल कर पाएंगे जिन्हें सुलझाना पहले नामुमकिन माना जाता था। यह नई तकनीक रिसर्च के क्षेत्र में बड़े बदलाव लाने और बेहतरीन रिजल्ट्स हासिल करने में मदद करेगी। कुल मिलाकर, यह AI मॉडल नई संभावनाओं के दरवाजे खोलने का काम करेगा।",
-   "title_en": "Introducing OpenAI Voyager",
-   "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "category": "रिसर्च",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/voyager",
-   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-   "published": "2026-12-21T14:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
