@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T15:23:32Z",
+ "updated": "2026-12-22T16:08:23Z",
  "sample": false,
  "items": [
+  {
+   "id": "bb5b5535dff8",
+   "title": "क्या हम एक नई क्रिप्टो वॉर के बीच में हैं?",
+   "summary_hi": "बड़ी AI कंपनियों ने हाल ही में क्रिप्टो एनालिसिस पर कुछ नई पाबंदियां लगाई हैं। इससे अमेरिका की क्रिप्टोग्राफी कम्युनिटी काफी नाराज है। बहुत से लोगों का मानना है कि यह एन्क्रिप्शन के कंट्रोल को लेकर चल रही पुरानी लड़ाई का ही एक नया हिस्सा है। अब सवाल यह उठ रहा है कि क्या हम वाकई एक नई क्रिप्टो वॉर के बीच में फंस गए हैं। यह मामला टेक्नोलॉजी की दुनिया में काफी चर्चा का विषय बना हुआ है।",
+   "title_en": "Are we in the middle of the next crypto war?",
+   "summary_en": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption. Are we in the middle of the next crypto war?",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+   "published": "2026-12-22T15:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "c4ac2e967f3d",
+   "title": "Anthropic ने अपने AI मॉडल Claude के लिए डेटा फिल्टर किया",
+   "summary_hi": "Anthropic कंपनी ने अपने AI मॉडल Claude के ट्रेनिंग डेटा में कुछ बदलाव किए हैं। कंपनी का कहना है कि वे ऐसा डेटा हटा रहे हैं जो Claude को कंपनी के खिलाफ कर सकता है। इसमें कंपनी की नीतियों की आलोचना वाले डेटा शामिल हैं। रिसर्चर सैमुअल मार्क्स के अनुसार, यह फिल्टर सिर्फ AI द्वारा बनाई गई हेरफेर की कोशिशों को रोकने के लिए है, न कि इंसानों द्वारा की गई आलोचना को। इसका मकसद भविष्य के AI मॉडल को सुरक्षित रखना है।",
+   "title_en": "Anthropic filters out select training data that could turn Claude against the company",
+   "summary_en": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "published": "2026-12-22T14:47:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f89d9728a9df",
    "title": "Amazon का प्रोडक्ट कैटलॉग अब AI असिस्टेंट Instinct पर उपलब्ध है",
@@ -363,6 +391,20 @@
    "url": "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797910749582-nbofi.jpg",
    "published": "2026-12-22T03:43:31Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "28d968d7b7b0",
+   "title": "ओपनएआई अब कनाडा में खोलेगा अपना नया ऑफिस",
+   "summary_hi": "ओपनएआई कंपनी अब कनाडा के टोरंटो शहर में अपना नया ऑफिस खोलने जा रही है। कंपनी वहां के लोकल लोगों को नौकरी पर रखेगी। कनाडा की कई कंपनियां अपने काम को आसान बनाने के लिए एआई का इस्तेमाल कर रही हैं। वहां की कंपनियां इन्वेंट्री मैनेज करने और जरूरी फाइनेंशियल डॉक्यूमेंट्स को चेक करने के लिए एआई मॉडल की मदद ले रही हैं। यह कदम कंपनी के विस्तार और एआई के बढ़ते इस्तेमाल को दिखाता है।",
+   "title_en": "Opening an OpenAI Office in Canada",
+   "summary_en": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "category": "रिसर्च",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-22T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/chip_flowers.png",
    "published": "2026-12-21T13:25:04Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "12ce2ce351f0",
-   "title": "अमेरिका में डेटा सेंटर्स के खिलाफ वोटिंग के बाद क्या होगा?",
-   "summary_hi": "अमेरिका में हाल ही में हुए चुनाव के बाद बिग टेक कंपनियां इस बात को मानने से इनकार कर रही हैं कि लोगों ने AI डेटा सेंटर्स को रोकने के लिए वोट दिया है। टेक इंडस्ट्री ग्रुप 'चैंबर ऑफ प्रोग्रेस' के सीईओ एडम कोवासेविच का कहना है कि वोटर्स की प्राथमिकता में डेटा सेंटर्स का विरोध बहुत नीचे था। कंपनी का मानना है कि इन नतीजों से यह साबित नहीं होता कि जनता AI या डेटा सेंटर्स पर पाबंदी चाहती है।",
-   "title_en": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "summary_en": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities. “The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said.",
-   "category": "सेफ्टी",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-   "published": "2026-12-21T12:00:51Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dd51d944db44",
-   "title": "आर्टिफिशियल फिल्म ने AI बनाने वालों पर साधा निशाना",
-   "summary_hi": "आर्टिफिशियल नाम की एक नई फिल्म ने AI बनाने वाली कंपनियों और उनके मालिकों की कड़ी आलोचना की है। इस फिल्म में OpenAI के CEO सैम ऑल्टमैन और अन्य बड़े लोगों को दिखाया गया है। फिल्म में उनके अजीब व्यवहार और पार्टियों का मजाक उड़ाया गया है। साथ ही, यह फिल्म चेतावनी देती है कि कैसे ये लोग बिना सोचे-समझे AI मॉडल बना रहे हैं, जो भविष्य के लिए काफी खतरनाक साबित हो सकता है।",
-   "title_en": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "summary_en": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-   "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
-   "published": "2026-12-21T12:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "eb03aecf00a6",
-   "title": "क्या चिप बनाने वाली कंपनियों का यह उछाल लंबे समय तक टिकेगा?",
-   "summary_hi": "आजकल हर बड़ी टेक्नोलॉजी इंडस्ट्री के लिए सेमीकंडक्टर बहुत जरूरी हो गए हैं। चाहे मोबाइल हो, कार हो या क्लाउड कंप्यूटिंग, सब इसी पर निर्भर हैं। अब AI की वजह से इस इंडस्ट्री में बड़ा बदलाव आ रहा है। AI मॉडल और डेटा सेंटर्स बढ़ने से चिप्स की डिमांड काफी बढ़ गई है। इसका असर कंपनियों की कमाई पर भी दिख रहा है। चिप बनाने वाली कंपनियों का रेवेन्यू और मुनाफा काफी तेजी से ऊपर जा रहा है।",
-   "title_en": "Are Chipmakers Building for a Boom That May Not Last?",
-   "summary_en": "Semiconductors have become critical to almost every major technology industry, from consumer electronics and automobiles to telecommunications and cloud computing. But AI is changing where the industry’s growth is coming from. The rapid expansion of AI models and data centres is driving demand across the semiconductor supply chain, from processors and memory to advanced packaging and manufacturing. This shift is now reflected in company earnings, with chipmakers reporting sharp increases in revenue and margins.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797238665300-pve17.jpg",
-   "published": "2026-12-21T11:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
