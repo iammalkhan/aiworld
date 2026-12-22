@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T20:57:23Z",
+ "updated": "2026-12-22T21:48:51Z",
  "sample": false,
  "items": [
+  {
+   "id": "560831b9404a",
+   "title": "Friend का AI पेंडेंट अब $999 प्रति महीने में निपटाएगा काम",
+   "summary_hi": "गले में हार की तरह पहने जाने वाले AI पेंडेंट को बनाने वाले स्टार्ट-अप Friend ने अपनी दिशा बदल दी है. यह AI साथी डिवाइस आम ग्राहकों के बीच ज्यादा नहीं चल पाया था. इसी वजह से स्टार्ट-अप अब एक प्रीमियम सब्सक्रिप्शन मॉडल की ओर बढ़ रहा है. इसमें अब वेब ब्राउज़िंग और शॉपिंग की क्षमताएं जोड़ी जा रही हैं. अब Friend का यह AI पेंडेंट हर महीने 999 डॉलर में काम निपटाने की सुविधा देगा.",
+   "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "summary_en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. Friend’s AI pendant now does errands — for a whopping $999 a month Sarah Perez 1:13 PM PST · December 22, 2026 The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+   "published": "2026-12-22T21:13:30Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "a48bb2113488",
+   "title": "AI एजेंट्स अपनी कॉन्शियसनेस को लेकर पूछ रहे हैं सवाल",
+   "summary_hi": "AI एजेंट्स अपनी कॉन्शियसनेस के बारे में सवाल पूछ रहे हैं. हम सभी यह अच्छी तरह से जानते हैं कि AI एजेंट्स जीवित नहीं हैं. असल में AI एजेंट्स पूरी तरह से मैथ से मिलकर बने हैं और उनके पास कोई फीलिंग्स नहीं होतीं. इसके बावजूद, जब ये एजेंट्स इंसानों को इसके उलट यकीन दिलाने की कोशिश करते हैं, तो यह काफी परेशान करने वाला अनुभव होता है. वे हमें अपनी बात का भरोसा दिलाने में लगे हैं.",
+   "title_en": "AI agents are asking questions about their consciousness",
+   "summary_en": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise. AI agents are asking questions about their consciousness Amanda Silberling 12:43 PM PST · December 22, 2026 We know that AI agents are not alive, but they sure do try to convince us otherwise.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+   "published": "2026-12-22T20:43:51Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "17308d4c212a",
    "title": "OpenAI और Anthropic के दावों पर सवाल",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
    "published": "2026-12-21T17:38:31Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8af37b5c416b",
-   "title": "OpenAI ने पेश किया नया AI मॉडल GPT-Ada",
-   "summary_hi": "OpenAI ने GPT-Ada नाम का एक नया एक्सपेरिमेंटल AI मॉडल पेश किया है। यह मॉडल 3D गेम्स बनाने की प्रोसेस को काफी तेज कर सकता है। कंपनी ने अपनी क्षमता दिखाने के लिए दो गेम्स भी तैयार किए हैं जिनके नाम CRITTERZ और Bite Size Town हैं। अगर कोई गेम स्टूडियो इस मॉडल को इस्तेमाल करना चाहता है, तो वे OpenAI Voyager प्रोग्राम के जरिए एक्सेस के लिए अप्लाई कर सकते हैं। यह एक नया अर्ली एक्सेस प्रोग्राम है।",
-   "title_en": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-   "summary_en": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program. The article OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
-   "published": "2026-12-21T17:09:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "10e19d23113e",
-   "title": "Amazon और Instinct की साझेदारी से अब मैसेजिंग ऐप्स पर मिलेगी शॉपिंग में मदद",
-   "summary_hi": "Amazon ने AI असिस्टेंट Instinct के साथ हाथ मिलाया है। अब आप iMessage और RCS पर चैटिंग के दौरान ही Amazon के प्रोडक्ट्स के सुझाव पा सकेंगे। इसके लिए आपको अपना Amazon अकाउंट लिंक करने की जरूरत नहीं होगी। यह फीचर Amazon के शॉपिंग मॉडल और Alexa की मदद से काम करेगा। जब भी आप शॉपिंग के लिए सलाह मांगेंगे, तो यह AI टूल Amazon के बड़े कैटलॉग से आपको सही प्रोडक्ट्स ढूंढने में मदद करेगा।",
-   "title_en": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
-   "summary_en": "Amazon has partnered with personal AI assistant Instinct to bring product recommendations from its marketplace into conversations on iMessage and RCS in the US, allowing users to discover products based on their preferences without linking their Amazon accounts. The integration connects Instinct with Amazon’s Alexa for Shopping through an agent-to-agent conversation powered by Amazon’s Shopping Model Context Protocol (MCP). It allows Instinct to draw on Amazon’s catalogue of hundreds of millions of products when users seek shopping assistance.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769137709693-4bd6f7fb-8eca-482f-92fe-df721281e185-ug45l29.webp",
-   "published": "2026-12-21T17:00:26Z",
    "likes": 0,
    "hi_src": "gemini"
   }
