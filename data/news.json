@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T03:36:50Z",
+ "updated": "2026-12-22T04:33:47Z",
  "sample": false,
  "items": [
+  {
+   "id": "4e192bec55df",
+   "title": "भारतीय सेना के लिए आया नया AI मॉडल प्रथम",
+   "summary_hi": "मिलिट्री के लिए AI बनाना काफी मुश्किल काम है क्योंकि इसमें डेटा की सुरक्षा और अलग कंप्यूटिंग सिस्टम का ध्यान रखना पड़ता है। न्यूरैलिक्स AI नाम की कंपनी ने भारतीय सेना के लिए प्रथम नाम का एक खास LLM तैयार किया है। इसे सेना के ही जरूरी दस्तावेजों पर ट्रेन किया गया है और इसे सेना के अपने सुरक्षित सिस्टम में लगाया गया है। इस स्टार्टअप की शुरुआत विक्रम जयराम और रोहित गंगवाल ने मिलकर की है।",
+   "title_en": "Meet PRATHAM, the Indian Army’s Homegrown 10-Billion-Parameter LLM",
+   "summary_en": "Developing AI for the military comes with a distinct set of challenges, from protecting sensitive data to operating within isolated computing environments. Neuralix AI has taken on this challenge for the Indian Army . The AI startup has developed PRATHAM, a 10-billion-parameter LLM trained from scratch on military documents and deployed within the Army’s isolated computing infrastructure. Founded in 2023, Neuralix AI is led by CEO Vikram Jayaram and Co-founder Rohit Gangwal.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797910749582-nbofi.jpg",
+   "published": "2026-12-22T03:43:31Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "73718ec6f837",
    "title": "Nvidia स्कैंडल के बाद चिप एक्सपोर्ट पर सख्त हुआ अमेरिका",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
    "published": "2026-12-20T16:03:37Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a512cb8a42b9",
-   "title": "बड़ी टेक कंपनियां AI टेस्टिंग को रोकने के लिए नए नियम बना रही हैं",
-   "summary_hi": "स्टैनफोर्ड के रिसर्चर्स ने पाया है कि टेक कंपनियां अपने टर्म्स ऑफ सर्विस और एग्रीमेंट्स का इस्तेमाल करके इंडिपेंडेंट AI टेस्टिंग को रोक रही हैं। बड़ी सॉफ्टवेयर कंपनियां अपने डेटा और मॉडल की जांच करने से मना कर रही हैं। इन पाबंदियों की वजह से बाहर के रिसर्चर्स के लिए यह पता लगाना मुश्किल हो गया है कि AI सिस्टम कितने सुरक्षित और बेहतर हैं। कंपनियां अपनी शर्तों के जरिए इस टेस्टिंग प्रोसेस को लगातार कठिन बनाती जा रही हैं।",
-   "title_en": "Tech companies are using terms of service to block independent AI tests",
-   "summary_en": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems.",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
-   "published": "2026-12-20T15:54:23Z",
    "likes": 0,
    "hi_src": "gemini"
   }
