@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T07:57:30Z",
+ "updated": "2026-12-23T09:01:37Z",
  "sample": false,
  "items": [
+  {
+   "id": "45e4ac17ef55",
+   "title": "SAP फ्रेंच स्टार्टअप Pigment को खरीदेगी, 2018 के बाद होगी सबसे बड़ी डील",
+   "summary_hi": "जर्मन सॉफ्टवेयर कंपनी SAP फ्रेंच स्टार्टअप Pigment को खरीदने के लिए एक्सक्लूसिव बातचीत कर रही है. 2018 के बाद से यह SAP की सबसे बड़ी डील हो सकती है, जिसकी वैल्यू करीब 3.2 बिलियन डॉलर है. SAP बिजनेस प्लानिंग और डिसीजन-मेकिंग में AI का इस्तेमाल बढ़ाना चाहती है. दोनों कंपनियों ने 22 दिसंबर को ऐलान किया, लेकिन फाइनेंशियल शर्तें नहीं बताईं. वर्क्स काउंसिल और रेग्युलेटरी अप्रूवल के बाद यह 2027 की पहली छमाही तक पूरी होगी.",
+   "title_en": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
+   "summary_en": "SAP has entered exclusive discussions to acquire French enterprise software startup Pigment in a deal reportedly valued at around $3.2 billion, as the German software company steps up its push to bring artificial intelligence into business planning and decision-making. The companies announced the discussions on December 22 but did not disclose the financial terms. The transaction is subject to consultation with Pigment's works council and regulatory approvals, with completion expected in the first half of 2027.",
+   "category": "सेफ्टी",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1789453749403-pioz6.webp",
+   "published": "2026-12-23T08:04:13Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "bcee4e2ddf56",
    "title": "एस्टोनिया की पीएम का रूस पर कड़ा रुख",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
    "published": "2026-12-21T19:28:37Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "5d589a2e6ed1",
-   "title": "बायोलॉजिस्ट्स के लिए AI का नया कदम",
-   "summary_hi": "AI कंपनी एंथ्रोपिक ने हाल ही में वैज्ञानिक रिसर्च से जुड़े कई नए दावे पेश किए हैं। कंपनी ने शार्क के जींस से लेकर ऑटोइम्यून बीमारियों तक पर ढाई सौ से ज्यादा साइंटिफिक अनुमान जारी किए हैं। ये सभी अभी तक साबित नहीं हुए हैं, लेकिन इन्हें लेकर बायोलॉजिस्ट्स काफी चर्चा कर रहे हैं। एक्सपर्ट्स का मानना है कि आने वाले समय में AI का इस्तेमाल साइंस और रिसर्च के क्षेत्र में बड़े बदलाव ला सकता है।",
-   "title_en": "Why biologists sense an AI reckoning ahead",
-   "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
-   "category": "मॉडल्स",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
-   "published": "2026-12-21T19:26:41Z",
    "likes": 0,
    "hi_src": "gemini"
   }
