@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T14:16:46Z",
+ "updated": "2026-12-23T15:13:28Z",
  "sample": false,
  "items": [
+  {
+   "id": "52e902b33b11",
+   "title": "Friend AI पेंडेंट की कीमत अब बहुत ज्यादा है",
+   "summary_hi": "Friend नाम की कंपनी ने अपना AI पेंडेंट लॉन्च किया है, जो दोस्ती का अहसास देने का दावा करता है। इस कंपनी ने न्यूयॉर्क सबवे में अपने विज्ञापन लगाने के लिए काफी चर्चा बटोरी थी। अब यह कंपनी अपने इस AI डिवाइस के लिए बहुत महंगी सब्सक्रिप्शन फीस ले रही है। बाजार में मौजूद दूसरे AI मॉडल्स के मुकाबले यह डिवाइस काफी महंगा साबित हो रहा है। कंपनी का यह नया कदम लोगों के बीच चर्चा का विषय बना हुआ है।",
+   "title_en": "Friend’s AI pendant is now $999 per month",
+   "summary_en": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
+   "category": "कंपनियां",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-23T14:03:21Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "6ec7e19a8311",
    "title": "मेटा के स्मार्ट ग्लासेस की प्राइवेसी को लेकर नया दावा",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/triton-investment-advisors-closes-second-vc-fund-at-275-crore-exceeds-target-1",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769000719871-9a24c8fd-a3c0-445c-801f-582eff459d41-ovgra.webp",
    "published": "2026-12-22T06:45:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "16a22efd96dd",
-   "title": "Anthropic ने लॉन्च किए नए Claude मॉडल",
-   "summary_hi": "Anthropic कंपनी ने अपने नए AI मॉडल Claude Opus 5.6 और Claude Sonnet 5.6 को लॉन्च कर दिया है। इन मॉडल्स में कुछ खास सेफ्टी फीचर्स जोड़े गए हैं ताकि रिस्की रिसर्च को रोका जा सके। ये नए मॉडल AWS, Google Cloud और Microsoft Foundry जैसे प्लेटफॉर्म्स पर उपलब्ध हैं। कंपनी का कहना है कि Opus 5.6 को कोडिंग और विजुअल रीजनिंग जैसे मुश्किल कामों के लिए बेहतर बनाया गया है। इनकी कीमत पुराने मॉडल्स के बराबर ही रखी गई है।",
-   "title_en": "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions",
-   "summary_en": "Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6, introducing safeguards to restrict certain high-risk AI research activities. The two models are available across Anthropic’s platforms, including Amazon Web Services (AWS), Google Cloud, and Microsoft Foundry. They are also accessible through the Claude Platform, with Opus 5.6 and Sonnet 5.6 priced at the same rates as their predecessors. Anthropic said Opus 5.6 is more capable of handling complex tasks involving coding, visual reasoning and spatial awareness.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-releases-opus-56-and-sonnet-56-tightens-ai-research-restrictions",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1773732777230-7vzfd.webp",
-   "published": "2026-12-22T06:20:44Z",
    "likes": 0,
    "hi_src": "gemini"
   }
