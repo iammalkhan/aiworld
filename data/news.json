@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T12:56:31Z",
+ "updated": "2026-12-23T14:16:46Z",
  "sample": false,
  "items": [
+  {
+   "id": "6ec7e19a8311",
+   "title": "मेटा के स्मार्ट ग्लासेस की प्राइवेसी को लेकर नया दावा",
+   "summary_hi": "मेटा के एक स्पोक्सपर्सन ने दावा किया है कि कंपनी के स्मार्ट ग्लासेस में सालों से एक खास प्राइवेसी फीचर मौजूद है। इस फीचर का काम स्मार्ट ग्लासेस से डेटा कंपनी के सर्वर्स पर जाने से पहले ही लोगों के चेहरों और आसपास की आवाजों को ऑटोमैटिकली छुपाना है। कंपनी का कहना है कि इससे उनके पास पहुंचने वाले पर्सनल डेटा की मात्रा काफी कम हो जाती है। यह जानकारी प्राइवेसी को लेकर चिंता जताने वाले लोगों के लिए दी गई है।",
+   "title_en": "Meta is glasslighting me on smart glasses privacy",
+   "summary_en": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect.",
+   "category": "सेफ्टी",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-23T12:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "36a7dc4a7a38",
    "title": "शंघाई में छोटे बिजनेस को AI इस्तेमाल के लिए मिलेगी सब्सिडी",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/anthropic-releases-opus-56-and-sonnet-56-tightens-ai-research-restrictions",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1773732777230-7vzfd.webp",
    "published": "2026-12-22T06:20:44Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3430cee53dc2",
-   "title": "मेटा ने लॉन्च किया म्यूज नेटवर्क, अब AI एजेंट्स आपस में करेंगे बात",
-   "summary_hi": "मेटा ने म्यूज नेटवर्क नाम का एक नया फीचर पेश किया है। इसकी मदद से यूजर्स के AI एजेंट्स अब आपस में बातचीत कर पाएंगे। यह फीचर दोस्तों, परिवार और ऑफिस के साथियों के बीच काम को मैनेज करने और प्लानिंग करने में मदद करेगा। म्यूज नेटवर्क की मदद से AI एजेंट्स आपस में डेटा शेयर कर सकेंगे और एक साथ मिलकर काम पूरा करेंगे। अच्छी बात यह है कि इस दौरान यूजर की पसंद और पर्सनल जानकारी पूरी तरह सुरक्षित रहेगी।",
-   "title_en": "Meta Launches Muse Network to Let AI Agents Talk to Each Other",
-   "summary_en": "Meta has introduced Muse Network , a feature that allows users' Muse AI agents to communicate with one another to coordinate plans, manage projects and handle follow-ups. The feature reduces the back-and-forth involved in coordinating tasks among friends, family members and colleagues. Muse Network allows individual Muses to exchange information and work towards shared goals while retaining each user's preferences and personal context.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243010830-b8d6fa8e-9dbe-4384-bc8a-9ebe4efe84f1-82mf5u.webp",
-   "published": "2026-12-22T04:59:51Z",
    "likes": 0,
    "hi_src": "gemini"
   }
