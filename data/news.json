@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T11:05:35Z",
+ "updated": "2026-12-23T11:58:10Z",
  "sample": false,
  "items": [
+  {
+   "id": "6c0ddd2485f4",
+   "title": "अब 99 डॉलर वाले फोन में खुद बनाएं अपने ऐप्स",
+   "summary_hi": "मार्केट में एक नया वायलेट फोन आया है जो आपको अपना खुद का सॉफ्टवेयर बनाने की आजादी देता है। यह फोन वायलेट ओएस पर चलता है और इसे आईओएस, एंड्रॉइड या लिनक्स का एक नया विकल्प माना जा रहा है। इमोर्टल प्रोटोकॉल कंपनी का यह फोन खास तौर पर उन लोगों के लिए है जो एआई का इस्तेमाल करके अपने फोन के ऐप्स को खुद कोड करना चाहते हैं। यह एक ओपन-सोर्स सिस्टम है जो काफी अलग अनुभव देता है।",
+   "title_en": "This $99 phone has a vibe-codable OS",
+   "summary_en": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-23T10:39:56Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2a9d4c7468c6",
    "title": "स्केलर ने विप्रो का बेंगलुरु कैंपस लीज पर लिया",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
    "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
    "published": "2026-12-21T21:55:48Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "937f66906ced",
-   "title": "Strava के महंगे सब्सक्रिप्शन से परेशान होकर यूजर्स ने निकाला नया रास्ता",
-   "summary_hi": "Strava का पॉपुलर 'Year in Sport' फीचर अब सिर्फ पेड सब्सक्राइबर्स के लिए उपलब्ध है, जिससे कई यूजर्स काफी परेशान हैं। इस समस्या को हल करने के लिए मुंबई के ओम लाहौर ने 'Yearbib' नाम का एक नया टूल बनाया है। यह टूल Strava से एक्सपोर्ट किए गए डेटा का इस्तेमाल करके सोशल मीडिया पर शेयर करने लायक कार्ड्स तैयार करता है। अब यूजर्स बिना पैसे खर्च किए अपने साल भर के स्पोर्ट्स का डेटा आसानी से देख और शेयर कर सकते हैं।",
-   "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "summary_en": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. Om Lahore from Mumbai, India, created “ Yearbib ,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media.",
-   "category": "भारत",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-   "published": "2026-12-21T21:44:38Z",
    "likes": 0,
    "hi_src": "gemini"
   }
