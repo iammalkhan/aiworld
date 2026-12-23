@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T21:48:02Z",
+ "updated": "2026-12-23T22:51:46Z",
  "sample": false,
  "items": [
+  {
+   "id": "afb5de3acfc7",
+   "title": "AI के लिए नई सरकारी एजेंसी बनाने की मांग",
+   "summary_hi": "OpenAI के CEO सैम ऑल्टमैन ने अमेरिकी सरकार से AI के लिए एक नई फेडरल एजेंसी बनाने की मांग की है। उनका कहना है कि AI मॉडल अब कई मामलों में इंसानों से भी ज्यादा स्मार्ट हो गए हैं। ऑल्टमैन के मुताबिक, यह समय AI के लिए बहुत जरूरी है और इसकी सेफ्टी पर सरकार को ध्यान देना चाहिए। उनका मानना है कि ऐसी एजेंसी लोगों को AI के नुकसान से बचाएगी और इस टेक्नोलॉजी का सही फायदा सुनिश्चित करेगी।",
+   "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "summary_en": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X. OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X .",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+   "published": "2026-12-23T22:19:38Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "887eb3050ac9",
    "title": "Anthropic की AI एजेंट्स वाली नई दुनिया",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
    "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
    "published": "2026-12-22T11:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "590eb3c5a940",
-   "title": "भारत में AI सेक्टर के लिए बढ़ती फंडिंग",
-   "summary_hi": "भारत के AI सेक्टर को लेकर एक बड़ा सवाल हमेशा बना रहता है कि क्या यहाँ टैलेंट, कंप्यूटिंग पावर और इंजीनियरिंग के लिए पर्याप्त पैसा मौजूद है। क्या यह निवेश ग्लोबल लेवल पर मुकाबला करने के लिए काफी है, यह अभी भी साफ नहीं है। हालांकि, अच्छी बात यह है कि इस सेक्टर में लगातार पैसा आ रहा है। कंपनियां और इन्वेस्टर्स अब AI में काफी दिलचस्पी दिखा रहे हैं, जिससे इस फील्ड को आगे बढ़ने में मदद मिल रही है।",
-   "title_en": "India's Biggest AI Fundraises of 2026",
-   "summary_en": "One question has long surrounded India’s AI ambitions: does the ecosystem have enough capital to build the talent, compute capacity, and engineering capabilities needed to compete globally? Whether the money flowing into the sector is sufficient to bridge these gaps remains an open question. What is encouraging, however, is the growing amount of capital being channelled into the sector.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/indias-biggest-ai-fundraises-of-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797935349944-h6mua.jpg",
-   "published": "2026-12-22T10:44:04Z",
    "likes": 0,
    "hi_src": "gemini"
   }
