@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T20:49:55Z",
+ "updated": "2026-12-23T21:48:02Z",
  "sample": false,
  "items": [
+  {
+   "id": "887eb3050ac9",
+   "title": "Anthropic की AI एजेंट्स वाली नई दुनिया",
+   "summary_hi": "Anthropic कंपनी में अब कर्मचारी खुद कोडिंग नहीं कर रहे हैं। कंपनी का कहना है कि अब सारा काम AI एजेंट्स की एक बड़ी टीम संभाल रही है। ये एजेंट्स आपस में इतने मैसेज भेजते हैं कि उनकी संख्या Reddit के कमेंट्स से भी ज्यादा हो गई है। ये एजेंट्स अपनी खुद की भाषा और नियम भी बना रहे हैं, जो इंसानों को मानने पड़ते हैं। भविष्य में काम करने का तरीका पूरी तरह बदलता हुआ दिख रहा है।",
+   "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "summary_en": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans.",
+   "category": "सेफ्टी",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents.png",
+   "published": "2026-12-23T20:23:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cd2da7871ea3",
    "title": "Anthropic में AI एजेंट्स का बोलबाला",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/indias-biggest-ai-fundraises-of-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797935349944-h6mua.jpg",
    "published": "2026-12-22T10:44:04Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ea13722bb676",
-   "title": "मेटा के Muse एजेंट्स अब आपस में बात कर सकेंगे",
-   "summary_hi": "मेटा ने अपने Muse एजेंट्स को एक नया फीचर दिया है, जिससे वे अब आपस में बात और काम कर सकते हैं। इस नए Muse नेटवर्क की मदद से आपका पर्सनल AI एजेंट आपके दोस्तों, परिवार और साथियों के एजेंट्स के साथ जुड़ पाएगा। ये एजेंट्स बैकग्राउंड में जानकारी शेयर करेंगे और साथ मिलकर काम करेंगे। इससे किसी भी काम या प्लानिंग को मैनेज करना आसान हो जाएगा और सभी लोग एक ही जानकारी पर अपडेट रहेंगे।",
-   "title_en": "Meta Muses can now talk to each other",
-   "summary_en": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.",
-   "category": "सब",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-22T10:41:22Z",
    "likes": 0,
    "hi_src": "gemini"
   }
