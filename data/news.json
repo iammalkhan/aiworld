@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T03:31:06Z",
+ "updated": "2026-12-23T04:34:50Z",
  "sample": false,
  "items": [
+  {
+   "id": "2d65450ad105",
+   "title": "AI-नेटिव GCC का इंजीनियरिंग पर असर",
+   "summary_hi": "आजकल इंजीनियरिंग कंपनियां अपने ग्लोबल कैपेबिलिटी सेंटर्स यानी GCC में AI सेंटर ऑफ एक्सीलेंस बनाने पर काफी जोर दे रही हैं। कंपनियों का कहना है कि अभी इसकी मांग बहुत ज्यादा है। हालांकि, असली चुनौती यह परखना है कि क्या AI-नेटिव तरीके से बना सॉफ्टवेयर लंबे समय तक टिकेगा। कंपनियां यह भी देख रही हैं कि कहीं AI के इस्तेमाल से कोड तो जल्दी बन रहा है, लेकिन बाद में उसे मेंटेन करने का बोझ तो नहीं बढ़ रहा है।",
+   "title_en": "AI-Native GCCs Just Changed the Economics of Engineering",
+   "summary_en": "Greenlighting an AI centre of excellence (CoE) is the easy part of a global capability centre (GCC) roadmap, and engineering firms say those hubs account for much of their current demand. Judging whether an \"AI-native\" pitch produces durable software—rather than faster code paired with hidden maintenance debt—is proving much harder.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/gcc/ai-native-gccs-just-changed-the-economics-of-engineering",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768892588853-7189ccab-4d84-4738-8096-4628c32fe6ee-kztfw.webp",
+   "published": "2026-12-23T03:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "eb32952de916",
    "title": "गोवा में हुई GCC समिट में क्या हुआ",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
    "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
    "published": "2026-12-21T18:13:37Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "0709c648c56e",
-   "title": "OpenAI अपने नए पावरफुल AI मॉडल GPT-Ada के लिए पार्टनर्स ढूंढ रही है",
-   "summary_hi": "OpenAI ने 'Voyager' नाम का एक नया प्रोग्राम शुरू किया है। इस प्रोग्राम के जरिए कंपनी अपने नए और पावरफुल AI मॉडल GPT-Ada को टेस्ट करना चाहती है। GPT-Ada अभी तक रिलीज नहीं हुआ है और इसे कंपनी के सबसे ताकतवर मॉडल्स में से एक माना जा रहा है। OpenAI इस मॉडल को बेहतर बनाने के लिए बाहरी पार्टनर्स के साथ मिलकर काम करना चाहती है ताकि इसे सही तरीके से टेस्ट किया जा सके।",
-   "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "summary_en": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. OpenAI wants partners for GPT-Ada, a powerful unreleased AI model Tim Fernholz 10:05 AM PST · December 21, 2026 On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model that appears to be among the most powerful LLMs yet developed.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-   "published": "2026-12-21T18:05:35Z",
    "likes": 0,
    "hi_src": "gemini"
   }
