@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T23:48:50Z",
+ "updated": "2026-12-23T00:48:53Z",
  "sample": false,
  "items": [
+  {
+   "id": "e47b23cd6b8a",
+   "title": "2026 में भारतीय कंपनियों ने AI का इस्तेमाल कैसे किया",
+   "summary_hi": "साल 2026 में कई भारतीय कंपनियों ने यह साफ किया कि उनके काम में AI का कितना बड़ा योगदान रहा है। इस रिपोर्ट में उन प्रोजेक्ट्स को शामिल किया गया है जहाँ AI ने असल में कॉल हैंडल करने, ऑर्डर मैनेज करने और ग्राहकों को सर्विस देने जैसे काम किए हैं। हमने सिर्फ उन्हीं डेटा को चुना है जिनके ठोस नतीजे सामने आए हैं। इसमें उन दावों को हटा दिया गया है जो सिर्फ कंपनियों की तरफ से बिना किसी सबूत के किए गए थे।",
+   "title_en": "What Indian Enterprises Actually Put Into Production in 2026",
+   "summary_en": "Every year has its share of AI pilots. 2026 was the first year many Indian companies could say how much work AI was actually doing for them. AIM went back through a year of its reporting and picked out deployments with a number attached: calls handled, orders routed, users served, or results changed. We left out announcements with no results and flagged figures that came from a vendor rather than the company.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768567950286-150462b8-a5df-420e-84fd-5a373e1fc82d-urinls.webp",
+   "published": "2026-12-22T23:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "21babb00ff7f",
    "title": "Grammarly ने AI फीचर को लेकर हुआ कानूनी विवाद सुलझाया",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
    "published": "2026-12-21T17:44:41Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8f47520dc9a1",
-   "title": "Proton ने लॉन्च किया अपना नया प्राइवेसी-फोकस्ड ट्रांसलेशन सर्विस",
-   "summary_hi": "प्राइवेसी के लिए मशहूर कंपनी Proton ने अपना नया ऑनलाइन ट्रांसलेटर लॉन्च किया है। यह सर्विस Google Translate को टक्कर देगी। इस AI-पावर्ड टूल की खासियत यह है कि यह यूजर्स का डेटा सेव नहीं करता है। कंपनी का कहना है कि वे यूजर के कंटेंट का इस्तेमाल अपने AI मॉडल को ट्रेन करने के लिए भी नहीं करेंगे। यह सर्विस टेक्स्ट, इमेज और डॉक्यूमेंट्स को कई भाषाओं में ट्रांसलेट कर सकती है। यह पूरी तरह से सुरक्षित और प्राइवेट है।",
-   "title_en": "Proton takes on Google Translate with a privacy-focused translation service",
-   "summary_en": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models. Proton takes on Google Translate with a privacy-focused translation service Sarah Perez 9:42 AM PST · December 21, 2026 Proton , the Swiss company that builds privacy-focused online services and is controlled by a non-profit foundation, released its latest software product on Monday: a private online translator called Proton Translate .",
-   "category": "सेफ्टी",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-   "published": "2026-12-21T17:42:29Z",
    "likes": 0,
    "hi_src": "gemini"
   }
