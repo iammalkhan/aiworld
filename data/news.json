@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T02:18:10Z",
+ "updated": "2026-12-23T03:31:06Z",
  "sample": false,
  "items": [
+  {
+   "id": "eb32952de916",
+   "title": "गोवा में हुई GCC समिट में क्या हुआ",
+   "summary_hi": "गोवा के अलीला दीवा में तीन दिनों तक मशीनकॉन GCC समिट का आयोजन किया गया। इसमें भारत में काम करने वाली ग्लोबल कैपेबिलिटी सेंटर्स की लीडरशिप शामिल हुई। इस इवेंट में कुल 27 सेशन रखे गए थे, जिनमें से 19 सेशन में खास तौर पर सवालों और चर्चाओं पर फोकस किया गया। इस समिट में शामिल हुए सभी लीडर्स ने अपने अनुभव साझा किए और इंडस्ट्री से जुड़े कई जरूरी सवालों पर खुलकर बातचीत की।",
+   "title_en": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa",
+   "summary_en": "Ninety-nine GCC leaders spent June 19 to 21, 2026 at Alila Diwa Goa for the MachineCon GCC Summit, AIM's residential meeting for the people who run global capability centres in India. The published agenda had 27 slots across three days. Take out check-in, meals, the evenings and the awards, and 19 of them were sessions with a question on the table.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-gccsummit-stage.webp",
+   "published": "2026-12-23T02:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "01c711ab6c4e",
    "title": "Cypher 2026: AI इवेंट की खास झलकियां",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
    "published": "2026-12-21T18:05:35Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6b87f8dbd3e6",
-   "title": "AI चैटबॉट कंपनियां टेस्टिंग रोकने के लिए लगा रही हैं पाबंदियां",
-   "summary_hi": "एक नई स्टडी में सामने आया है कि AI चैटबॉट बनाने वाली कंपनियां स्वतंत्र टेस्टिंग को रोकने के लिए कानूनी और तकनीकी रुकावटें डाल रही हैं। इन कंपनियों ने अपनी सुरक्षा जांच को मुश्किल बना दिया है। स्टडी के मुताबिक, कई कंज्यूमर ऐप्स डेवलपर API के मुकाबले कम सुरक्षित हैं। अब मांग उठ रही है कि इंडिपेंडेंट टेस्टर्स को कानूनी सुरक्षा दी जाए, क्योंकि बच्चे और अन्य लोग बड़ी संख्या में इन AI चैटबॉट्स का इस्तेमाल कर रहे हैं।",
-   "title_en": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
-   "summary_en": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as more children and other vulnerable people turn to chatbots. The article AI chatbot companies are blocking independent tests for mental health risks, study finds appeared first on The Decoder .",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
-   "published": "2026-12-21T17:47:33Z",
    "likes": 0,
    "hi_src": "gemini"
   }
