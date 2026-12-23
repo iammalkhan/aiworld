@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-23T15:13:28Z",
+ "updated": "2026-12-23T16:03:48Z",
  "sample": false,
  "items": [
+  {
+   "id": "5998c93a595b",
+   "title": "Claude AI अब गणित के सवालों को हल करने से मना कर रहा है",
+   "summary_hi": "कंपनी एंथ्रोपिक ने अपने नए AI मॉडल क्लाउड ओपस और क्लाउड सॉनेट लॉन्च किए हैं। कंपनी का कहना है कि ये मॉडल बहुत ज्यादा स्मार्ट और सक्षम हैं। इसी वजह से कंपनी ने इन पर कुछ पाबंदियां लगा दी हैं। अब क्लाउड नए AI मॉडल को ट्रेन करने में मदद नहीं करेगा। इसके अलावा, बायोलॉजी और गणित जैसे जोखिम भरे विषयों में भी कंपनी ने सुरक्षा के लिए सख्त नियम लागू कर दिए हैं, जिससे ये मॉडल अब सीमित काम करेंगे।",
+   "title_en": "Claude is refusing to do a ton of math now",
+   "summary_en": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-23T15:13:22Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "72ca9e46c8cf",
+   "title": "AI कोडिंग एजेंट अब अपना काम खुद बदल सकेंगे",
+   "summary_hi": "माइक्रोसॉफ्ट के रिसर्चर्स ने एक नया AI कोडिंग एजेंट बनाया है। इस एजेंट की खासियत यह है कि यह काम के बीच में खुद को रोककर अपने सॉफ्टवेयर कोड को फिर से लिख सकता है। टेस्टिंग के दौरान देखा गया कि यह एजेंट काफी तेजी से और कम खर्च में कोडिंग कर सकता है। हालांकि, अभी इस मॉडल में सुरक्षा से जुड़ी कुछ कमियां हैं, जिसकी वजह से इसे अभी बड़े स्तर पर इस्तेमाल नहीं किया जा सकता है।",
+   "title_en": "Coding agents can pause their own work to rewrite the software that runs them",
+   "summary_en": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+   "published": "2026-12-23T15:06:09Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "52e902b33b11",
    "title": "Friend AI पेंडेंट की कीमत अब बहुत ज्यादा है",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/mlds-2026-most-watched-talks-what-developers-came-for",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-mlds-talks.webp",
    "published": "2026-12-22T07:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8ee4b3d17f4b",
-   "title": "HCLTech ने स्वीडिश कंपनी के साथ अपनी पार्टनरशिप को बढ़ाया",
-   "summary_hi": "HCLTech ने एक स्वीडिश व्हीकल कंपनी के साथ अपनी पार्टनरशिप को और बढ़ा दिया है। इस डील के तहत कंपनी अब उनके इंजीनियरिंग, प्रोडक्शन और कॉर्पोरेट सिस्टम्स के लिए काम करेगी। HCLTech अपने AI Force प्लेटफॉर्म का इस्तेमाल करके इन सिस्टम्स को बेहतर बनाएगी। इसमें AI और ऑटोमेशन का इस्तेमाल होगा ताकि काम अपने आप ठीक हो सके और सिस्टम्स की परफॉरमेंस बढ़े। यह पार्टनरशिप कई सालों तक चलेगी और कंपनी के काम करने के तरीके को पूरी तरह बदल देगी।",
-   "title_en": "HCLTech Expands Swedish Vehicle Maker Deal With AI-Led SRE Work",
-   "summary_en": "HCLTech has expanded its partnership with an unnamed Swedish commercial vehicle manufacturer, adding Application Managed Services and a multi-year Site Reliability Engineering (SRE) transformation programme. The engagement will cover the customer's engineering, production, commercial and corporate applications. HCLTech said it would introduce predictive and self-healing operations across these systems. The company will deploy its AI Force platform, which integrates SRE, artificial intelligence for IT operations, agentic AI, intelligent automation and application lifecycle transformation.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/hcltech-expands-swedish-vehicle-maker-deal-with-ai-led-sre-work",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243454556-db464d97-27e1-4056-ad3e-0652c8108fc0-6xl1r4.webp",
-   "published": "2026-12-22T07:07:52Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "513bdd2a0303",
-   "title": "ट्राइटन इन्वेस्टमेंट एडवाइजर्स ने अपना दूसरा फंड क्लोज किया",
-   "summary_hi": "मुंबई की वेंचर कैपिटल कंपनी ट्राइटन इन्वेस्टमेंट एडवाइजर्स ने अपने दूसरे फंड के लिए निवेश जुटा लिया है। कंपनी ने अपने तय लक्ष्य से ज्यादा फंड इकट्ठा किया है। यह फंड उन कंपनियों में निवेश करेगा जो पहले से रेवेन्यू कमा रही हैं। ट्राइटन का फोकस मुख्य रूप से एंटरप्राइज सॉफ्टवेयर, एसएमबी टेक्नोलॉजी, एजेंटिक एआई और डीपटेक जैसी कंपनियों पर रहेगा। कंपनी प्री-सीरीज ए और सीरीज ए स्टेज वाली बिजनेस-टू-बिजनेस टेक्नोलॉजी कंपनियों को सपोर्ट करेगी।",
-   "title_en": "Triton Investment Advisors Closes Second VC Fund at ₹275 Crore, Exceeds Target",
-   "summary_en": "Triton Investment Advisors LLP, a Mumbai-based venture capital firm focused on business-to-business (B2B) technology companies, announced the final close of its second fund, Triton Fund II, at ₹275 crore. The fund exceeded its initial target of ₹240 crore and will back post-revenue businesses at the Pre-Series A and Series A stages, the firm said. According to the firm, the fund will focus on Enterprise Software-as-a-Service (SaaS), small and medium business (SMB) technology, Agentic AI, DeepTech and technology-enabled services.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/triton-investment-advisors-closes-second-vc-fund-at-275-crore-exceeds-target-1",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769000719871-9a24c8fd-a3c0-445c-801f-582eff459d41-ovgra.webp",
-   "published": "2026-12-22T06:45:13Z",
    "likes": 0,
    "hi_src": "gemini"
   }
