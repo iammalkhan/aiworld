@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T00:48:53Z",
+ "updated": "2026-12-23T02:18:10Z",
  "sample": false,
  "items": [
+  {
+   "id": "01c711ab6c4e",
+   "title": "Cypher 2026: AI इवेंट की खास झलकियां",
+   "summary_hi": "Cypher इवेंट ने 2026 में अपने दस साल पूरे कर लिए हैं। व्हाइटफील्ड के KTPO में आयोजित इस तीन दिवसीय कॉन्फ्रेंस में AI को लेकर कई बड़े सेशन हुए। यहाँ एक्सपर्ट्स ने पैनल डिस्कशन, डिबेट और वर्कशॉप के जरिए लेटेस्ट टेक्नोलॉजी पर चर्चा की। इवेंट में दो अवॉर्ड सेरेमनी भी रखी गई थीं। आखिरी दिन एक चेस फाइनल के साथ इस प्रोग्राम का समापन हुआ। तस्वीरों के जरिए इस पूरे इवेंट की शानदार झलकियां दिखाई गई हैं।",
+   "title_en": "Cypher 2026 in Pictures, From the Main Stage to the Chessboard",
+   "summary_en": "Cypher turned ten in 2026. The mural at the entrance to KTPO in Whitefield said so in large letters: \"a decade of AI\". Over three days, from October 7 to 9, the conference AIM, which has run since 2015, filled three halls with keynotes, panels, debates, workshops, two award ceremonies and, on the final afternoon, a chess final. This is the edition in pictures, and in the numbers its own schedule can support.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/cypher-2026-in-pictures",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-cypher-pictures.webp",
+   "published": "2026-12-23T00:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "e47b23cd6b8a",
    "title": "2026 में भारतीय कंपनियों ने AI का इस्तेमाल कैसे किया",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
    "published": "2026-12-21T17:47:33Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2e248cceb95c",
-   "title": "न्यूयॉर्क में AI डेवलपर्स के लिए डेटा बताना अनिवार्य",
-   "summary_hi": "न्यूयॉर्क की गवर्नर कैथी होचुल ने AI से जुड़े दो नए कानून पास किए हैं। अब AI डेवलपर्स को यह बताना होगा कि उन्होंने अपने मॉडल को ट्रेन करने के लिए कौन सा डेटा इस्तेमाल किया है। इसके अलावा, AI से बनी चीजों में मेटाडेटा जोड़ना भी जरूरी होगा ताकि उनकी पहचान हो सके। हालांकि, अभी यह साफ नहीं है कि सिर्फ एक समरी देने से क्रिएटर्स को यह साबित करने में मदद मिलेगी या नहीं कि उनका काम इस्तेमाल हुआ है।",
-   "title_en": "New York requires AI developers to disclose what data they train their models on",
-   "summary_en": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder .",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
-   "published": "2026-12-21T17:44:41Z",
    "likes": 0,
    "hi_src": "gemini"
   }
