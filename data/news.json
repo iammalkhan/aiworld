@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-24T11:55:22Z",
+ "updated": "2026-12-24T12:56:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "ec3aab4dd015",
+   "title": "क्या स्पेस में बनेंगे डेटा सेंटर?",
+   "summary_hi": "आजकल हर कोई डेटा सेंटर के पास रहने से परेशान है। लोग अपने घरों के पास इन्हें नहीं चाहते, लेकिन सबको ज्यादा कंप्यूट पावर की जरूरत भी है। इस समस्या का एक अनोखा समाधान सामने आया है। अब कंपनियां डेटा सेंटर्स को अंतरिक्ष में भेजने पर विचार कर रही हैं। अगर डेटा सेंटर ऑर्बिट में होंगे, तो किसी को भी उनसे परेशानी नहीं होगी। यह आइडिया उन जगहों के लिए है जहां कोई नहीं रहता है।",
+   "title_en": "The night sky is not your server farm",
+   "summary_en": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-24T12:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "3b815b00820d",
+   "title": "Google ने साइबर सुरक्षा के लिए नया AI मॉडल Gemini Helium लॉन्च किया",
+   "summary_hi": "Google ने साइबर सुरक्षा को बेहतर बनाने के लिए अपना नया AI मॉडल Gemini Helium पेश किया है। यह मॉडल एक साथ कई सब-एजेंट्स को मैनेज कर सकता है। कंपनी का कहना है कि यह मॉडल कम खर्च में सुरक्षा खामियों को ठीक करने में काफी कारगर है। फिलहाल, इस AI मॉडल का एक्सेस केवल फेयरविंड प्रोग्राम के जरिए ही सीमित लोगों को दिया गया है। यह नया टूल साइबर हमलों से निपटने के लिए काफी मददगार साबित हो सकता है।",
+   "title_en": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "summary_en": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+   "published": "2026-12-24T11:46:27Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cbec020d0617",
    "title": "भारत सरकार ने 23 डीप टेक प्रोजेक्ट्स को दी मंजूरी",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768567950286-150462b8-a5df-420e-84fd-5a373e1fc82d-urinls.webp",
    "published": "2026-12-22T23:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "21babb00ff7f",
-   "title": "Grammarly ने AI फीचर को लेकर हुआ कानूनी विवाद सुलझाया",
-   "summary_hi": "Grammarly की पैरेंट कंपनी Superhuman ने एक कानूनी विवाद को सुलझाने के लिए पैसे देने पर सहमति जताई है। यह मामला कंपनी के 'Expert Review' नाम के AI फीचर से जुड़ा था। आरोप था कि कंपनी ने बिना अनुमति के पत्रकारों और एक्सपर्ट्स के नाम का इस्तेमाल किया था। जर्नलिस्ट जूलिया एंगविन ने इसे लेकर केस किया था। उनका कहना था कि कंपनी ने प्राइवेसी और पब्लिसिटी के नियमों का उल्लंघन किया है।",
-   "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "summary_en": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-22T22:54:35Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "560831b9404a",
-   "title": "Friend का AI पेंडेंट अब $999 प्रति महीने में निपटाएगा काम",
-   "summary_hi": "गले में हार की तरह पहने जाने वाले AI पेंडेंट को बनाने वाले स्टार्ट-अप Friend ने अपनी दिशा बदल दी है. यह AI साथी डिवाइस आम ग्राहकों के बीच ज्यादा नहीं चल पाया था. इसी वजह से स्टार्ट-अप अब एक प्रीमियम सब्सक्रिप्शन मॉडल की ओर बढ़ रहा है. इसमें अब वेब ब्राउज़िंग और शॉपिंग की क्षमताएं जोड़ी जा रही हैं. अब Friend का यह AI पेंडेंट हर महीने 999 डॉलर में काम निपटाने की सुविधा देगा.",
-   "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "summary_en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. Friend’s AI pendant now does errands — for a whopping $999 a month Sarah Perez 1:13 PM PST · December 22, 2026 The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
-   "published": "2026-12-22T21:13:30Z",
    "likes": 0,
    "hi_src": "gemini"
   }
