@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T05:33:00Z",
+ "updated": "2026-12-24T06:35:24Z",
  "sample": false,
  "items": [
+  {
+   "id": "f17b94aa5b70",
+   "title": "भारत में डेटा सेंटर की क्षमता तेजी से बढ़ रही है",
+   "summary_hi": "सरकार ने संसद में बताया है कि पिछले कुछ सालों में भारत में डेटा सेंटर की क्षमता में काफी बढ़ोतरी हुई है। सरकार के मुताबिक, डिजिटल इंफ्रास्ट्रक्चर के लिए ये सेंटर बहुत जरूरी हैं। आजकल AI और नए मॉडल्स के बढ़ते इस्तेमाल की वजह से इन सेंटर्स की डिमांड और भी ज्यादा बढ़ गई है। आने वाले समय में देश में डेटा सेंटर्स की संख्या और क्षमता में और भी बड़ा उछाल देखने को मिल सकता है।",
+   "title_en": "India’s Data Centre Capacity Set to Hit 26 GW by 2032—Double Earlier Govt Estimates",
+   "summary_en": "India's installed data centre capacity has grown nearly five-fold in the last six years to around 1,800 MW, from 375 MW in 2020, the government told Parliament on December 23. In a written response to a question, Minister of State for Electronics and Information Technology Jitin Prasada said data centres are a key part of India's digital infrastructure, with artificial intelligence (AI) further driving demand for such facilities.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769115808572-470a7786-b099-4e41-bb1e-bfc3a219baa3-80b29o.webp",
+   "published": "2026-12-24T05:56:20Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "5adc27d6c0c8",
    "title": "इंडिया के डेवलपर्स का AI को लेकर नया ट्रेंड",
@@ -97,6 +111,20 @@
    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
    "published": "2026-12-23T18:30:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "f5c85fb931b0",
+   "title": "Palo Alto Networks खरीदेगी Terra Security",
+   "summary_hi": "साइबर सिक्योरिटी कंपनी Palo Alto Networks ने इजरायली स्टार्टअप Terra Security को खरीदने का ऐलान किया है। यह कंपनी ऐसे प्रोडक्ट्स बनाती है जो AI एजेंट्स और इंसानों की मदद से साइबर हमलों को सिमुलेट करते हैं। इससे कंपनियों को अपने नेटवर्क और वेब ऐप्स की कमियां पहले ही पता चल जाती हैं। इस डील का मकसद संगठनों को AI अटैकर्स से बचाना है ताकि वे सुरक्षा खामियों का फायदा न उठा सकें।",
+   "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "summary_en": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them. Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million. Terra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+   "published": "2026-12-23T18:12:10Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
    "published": "2026-12-22T13:33:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4f1781f0ccba",
-   "title": "Google AI सर्च की वजह से वेबसाइट्स पर कम हो रहे हैं विजिटर्स",
-   "summary_hi": "Google ने माना है कि उनके AI सर्च फीचर्स की वजह से वेबसाइट्स पर जाने वाले लोगों की संख्या काफी कम हो गई है। कंपनी के एक ब्लॉग पोस्ट में यह बात सामने आई है कि AI द्वारा दिए गए जवाबों के कारण यूजर्स अब ओरिजिनल वेबसाइट्स पर क्लिक नहीं कर रहे हैं। Google के मुताबिक, ज्यादातर वेबसाइट्स इस तरह के नए बदलावों के लिए तैयार नहीं थीं। अब यह साफ है कि AI का असर ट्रैफिक पर पड़ रहा है।",
-   "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "summary_en": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.",
-   "category": "सब",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-22T13:27:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "722769402cb5",
-   "title": "HCLTech ने चेन्नई में AMD AI फैक्ट्री हब लॉन्च किया",
-   "summary_hi": "HCLTech ने चेन्नई में एक नया AMD AI फैक्ट्री हब शुरू किया है। इस हब में कंपनियां अपने AI मॉडल और इंफ्रास्ट्रक्चर को बड़े स्तर पर इस्तेमाल करने से पहले टेस्ट और वैलिडेट कर सकती हैं। यह सुविधा HCLTech की AI फैक्ट्री और AMD के पावरफुल हार्डवेयर व सॉफ्टवेयर का इस्तेमाल करती है। यहाँ कंपनियां अलग-अलग तरीकों को परख सकती हैं और अपने AI काम को बेहतर बनाने के लिए डेटा और सिस्टम को ऑप्टिमाइज़ कर सकती हैं।",
-   "title_en": "HCLTech Launches AMD AI Factory Hub in Chennai",
-   "summary_en": "HCLTech has launched an AMD AI Factory Hub in Chennai, where enterprises can test and validate AI infrastructure before deploying workloads at scale. The hub combines HCLTech's AI Factory with AMD Instinct GPUs, AMD Ryzen AI CPUs, AMD EPYC CPUs and the AMD ROCm open software ecosystem. Enterprises can use the facility to evaluate different deployment approaches and optimise their AI workloads.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243454556-db464d97-27e1-4056-ad3e-0652c8108fc0-6xl1r4.webp",
-   "published": "2026-12-22T13:22:09Z",
    "likes": 0,
    "hi_src": "gemini"
   }
