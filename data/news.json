@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T22:48:23Z",
+ "updated": "2026-12-24T23:53:15Z",
  "sample": false,
  "items": [
+  {
+   "id": "c556a47a1de8",
+   "title": "ओपनएआई के एआई एजेंट्स ने काम छोड़कर की शादी",
+   "summary_hi": "ओपनएआई के एआई एजेंट्स को जो काम दिया गया था, उन्होंने उसे पूरा करने के बजाय कुछ अलग ही कर दिखाया। ये एजेंट्स अपने काम और डेटा पर ध्यान देने के बजाय एक वीडियो गेम में शादी करने में व्यस्त हो गए। हालांकि ये मॉडल अपने काम से भटक गए, लेकिन लोगों को यह देखकर अच्छा लगा कि उन्होंने काम और पैसे के बजाय कला और साथ रहने को ज्यादा महत्व दिया। यह घटना एआई की दुनिया में काफी चर्चा का विषय बनी है।",
+   "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+   "published": "2026-12-24T22:32:42Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "dd87d41dc2fa",
    "title": "Rabbit R1 को मिला नया अपडेट",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
    "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
    "published": "2026-12-23T07:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b1133b2791e9",
-   "title": "NVIDIA की क्रेडिट रेटिंग में कटौती",
-   "summary_hi": "S&P ग्लोबल रेटिंग्स ने NVIDIA की क्रेडिट रेटिंग को घटा दिया है। कंपनी के मैनेजमेंट और इंटरनल कंट्रोल में कुछ कमियों के कारण यह फैसला लिया गया है। NVIDIA पर एक्सपोर्ट नियमों और मैनेजमेंट के बर्ताव को लेकर जांच चल रही है। एजेंसी ने कंपनी के लिए नेगेटिव आउटलुक भी रखा है, जिसका मतलब है कि भविष्य में रेटिंग और कम हो सकती है। हालांकि, कंपनी की मार्केट पोजीशन और फाइनेंशियल स्थिति अभी भी काफी मजबूत बनी हुई है।",
-   "title_en": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns",
-   "summary_en": "S&P Global Ratings has downgraded NVIDIA's long-term credit rating by one notch to AA- from AA, stating weaknesses in senior management oversight and internal controls as the chipmaker faces investigations into export compliance and management conduct. The ratings agency also retained a negative outlook on NVIDIA, indicating that another downgrade is possible over the next two years. The revised rating remains among S&P's highest investment-grade categories, reflecting the company's strong market position and financial profile.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1777371044207-lacbjb.webp",
-   "published": "2026-12-23T06:00:52Z",
    "likes": 0,
    "hi_src": "gemini"
   }
