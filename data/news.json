@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T16:56:46Z",
+ "updated": "2026-12-24T17:55:29Z",
  "sample": false,
  "items": [
+  {
+   "id": "ec1b6c52b4aa",
+   "title": "क्लाउडफ्लेयर के प्रोजेक्ट गैलीलियो ने रोके करोड़ों साइबर हमले",
+   "summary_hi": "क्लाउडफ्लेयर ने अपने प्रोजेक्ट गैलीलियो के जरिए दुनिया भर में कई देशों में इंटरनेट पर होने वाले खतरनाक हमलों को रोका है। कंपनी की नई रिपोर्ट में बताया गया है कि वे इंटरनेट सिक्योरिटी को मजबूत करने और सिविल सोसाइटी को सपोर्ट करने पर काम कर रहे हैं। साथ ही, कंपनी एआई टूल्स की पहुंच बढ़ाने और पोस्ट-क्वांटम क्रिप्टोग्राफी की दिशा में तेजी से काम कर रही है। क्लाउडफ्लेयर ने इस तकनीक को अपनाने का अपना लक्ष्य भी पहले से जल्दी पूरा करने का फैसला किया है।",
+   "title_en": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
+   "summary_en": "Cloudflare blocked more than 38.5 billion malicious requests targeting public interest internet properties across 131 countries through its Project Galileo initiative in 2026. The company's sixth annual Impact Report, published on December 23, outlines its efforts to strengthen internet security, support civil society organisations, and expand access to AI development tools. It also details Cloudflare's plans to accelerate its transition to post-quantum cryptography, bringing forward its target for becoming fully post-quantum from 2029 to 2027.",
+   "category": "कंपनियां",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/cloudflare-blocks-385-bn-malicious-requests-across-131-countries-this-year",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769083445730-96261559-1e58-4010-8521-723196e080e6-wenvbj.webp",
+   "published": "2026-12-24T16:43:52Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "221d5fba85d4",
    "title": "इस साल टेक इंडस्ट्री ने क्यों किया परेशान",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ai-news-updates/in-just-10-days-anthropic-built-cowork-enitrely-written-by-claude-code-1769241817187-Claude-1300x731-1.we.webp",
    "published": "2026-12-23T05:44:07Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2d65450ad105",
-   "title": "AI-नेटिव GCC का इंजीनियरिंग पर असर",
-   "summary_hi": "आजकल इंजीनियरिंग कंपनियां अपने ग्लोबल कैपेबिलिटी सेंटर्स यानी GCC में AI सेंटर ऑफ एक्सीलेंस बनाने पर काफी जोर दे रही हैं। कंपनियों का कहना है कि अभी इसकी मांग बहुत ज्यादा है। हालांकि, असली चुनौती यह परखना है कि क्या AI-नेटिव तरीके से बना सॉफ्टवेयर लंबे समय तक टिकेगा। कंपनियां यह भी देख रही हैं कि कहीं AI के इस्तेमाल से कोड तो जल्दी बन रहा है, लेकिन बाद में उसे मेंटेन करने का बोझ तो नहीं बढ़ रहा है।",
-   "title_en": "AI-Native GCCs Just Changed the Economics of Engineering",
-   "summary_en": "Greenlighting an AI centre of excellence (CoE) is the easy part of a global capability centre (GCC) roadmap, and engineering firms say those hubs account for much of their current demand. Judging whether an \"AI-native\" pitch produces durable software—rather than faster code paired with hidden maintenance debt—is proving much harder.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/gcc/ai-native-gccs-just-changed-the-economics-of-engineering",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768892588853-7189ccab-4d84-4738-8096-4628c32fe6ee-kztfw.webp",
-   "published": "2026-12-23T03:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
