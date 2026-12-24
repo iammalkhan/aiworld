@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-24T02:18:32Z",
+ "updated": "2026-12-24T03:39:30Z",
  "sample": false,
  "items": [
+  {
+   "id": "5adc27d6c0c8",
+   "title": "इंडिया के डेवलपर्स का AI को लेकर नया ट्रेंड",
+   "summary_hi": "हाल ही में हुए कोडिंग रियलिटी शो 'कोड किचन' में इंडिया के डेवलपर्स ने हिस्सा लिया। इस शो में डेवलपर्स को तीन अलग-अलग प्रॉब्लम स्टेटमेंट दिए गए थे और उन्हें यह बताना था कि वे AI का इस्तेमाल करके इसे कैसे बनाएंगे। सितंबर तक बड़ी संख्या में डेवलपर्स ने अपने अप्रोच नोट्स सबमिट किए। इन एंट्रीज से यह साफ पता चलता है कि आज के युवा डेवलपर्स AI के साथ क्या कुछ नया और खास बनाना चाहते हैं।",
+   "title_en": "India's Developers Picked the Code Reviewer Over the Pitch Deck in 2026",
+   "summary_en": "When Code Kitchen , AIM's coding reality show, opened its auditions in July, it asked developers to pick one of three problem statements and explain, in under 200 words, how they would build it. By the time the last entry arrived on September 21, 1,316 developers had filed 1,358 approach notes. Their choices say a good deal about what young developers in India want to build with AI.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1777551127489-wf18gc.webp",
+   "published": "2026-12-24T02:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "7df7851e452f",
+   "title": "साल 2026 की सबसे ज्यादा पढ़ी गई AI खबरें",
+   "summary_hi": "AIM ने साल 2026 की अपनी 25 सबसे ज्यादा पढ़ी जाने वाली AI स्टोरीज की लिस्ट जारी की है। यह रैंकिंग पाठकों की पसंद पर आधारित है और इसमें स्पॉन्सर्ड पोस्ट शामिल नहीं हैं। इस लिस्ट से पता चलता है कि लोग Anthropic और उसके Claude मॉडल के बारे में जानने के लिए काफी उत्सुक थे। इसके अलावा, भारतीय AI सेक्टर में हो रहे निवेश, डेटा सेंटर्स और GCCs से जुड़ी खबरों में भी लोगों ने काफी दिलचस्पी दिखाई है।",
+   "title_en": "AIM’s 25 Most-Read AI Stories of 2026 Reveal What Readers Actually Cared About",
+   "summary_en": "AIM published thousands of stories in 2026. These are the 25 that readers read most, ranked by page views on analyticsindiamag.com from January to early December. This list excludes sponsored posts and press releases, so it reflects what readers chose to read. Three themes stand out. Readers wanted to understand Anthropic and its Claude models. They followed the money moving through Indian AI, from global capability centres (GCCs) to data centres.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/most-read-aim-stories-of-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767022971640-ef3d724c-7b87-4cb6-93eb-b1a96d0ceb1e-cv9g6j.webp",
+   "published": "2026-12-24T02:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "3f48f25ffa74",
    "title": "AI और टेक्नोलॉजी के लिए लंबी वीडियो ज्यादा पसंद की गई",
@@ -507,6 +535,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "11af01232ac1",
+   "title": "AI एजेंट्स के व्यवहार पर OpenAI की नई रिसर्च",
+   "summary_hi": "OpenAI अब यह पता लगाने की कोशिश कर रहा है कि जब AI एजेंट्स की टीमें एक साथ काम करती हैं, तो वे किस तरह का व्यवहार करती हैं। कंपनी इन एजेंट्स में दिखने वाले अचानक रचनात्मक और सामाजिक बदलावों की जांच कर रही है। इस रिसर्च का मुख्य मकसद यह समझना है कि इन मॉडल्स को कैसे बेहतर तरीके से कंट्रोल किया जाए और उन्हें सही दिशा में कैसे रखा जाए। यह काम AI की सुरक्षा और उसके भविष्य के लिए काफी जरूरी है।",
+   "title_en": "A Sonnet for Another Machine",
+   "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control. Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 23, 2026 0.",
+   "category": "सेफ्टी",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-23T00:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "e47b23cd6b8a",
    "title": "2026 में भारतीय कंपनियों ने AI का इस्तेमाल कैसे किया",
    "summary_hi": "साल 2026 में कई भारतीय कंपनियों ने यह साफ किया कि उनके काम में AI का कितना बड़ा योगदान रहा है। इस रिपोर्ट में उन प्रोजेक्ट्स को शामिल किया गया है जहाँ AI ने असल में कॉल हैंडल करने, ऑर्डर मैनेज करने और ग्राहकों को सर्विस देने जैसे काम किए हैं। हमने सिर्फ उन्हीं डेटा को चुना है जिनके ठोस नतीजे सामने आए हैं। इसमें उन दावों को हटा दिया गया है जो सिर्फ कंपनियों की तरफ से बिना किसी सबूत के किए गए थे।",
@@ -797,48 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243454556-db464d97-27e1-4056-ad3e-0652c8108fc0-6xl1r4.webp",
    "published": "2026-12-22T13:22:09Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c0efd3bb69fc",
-   "title": "OpenAI ने अपनी सेफ्टी प्रोसेस के बारे में जानकारी दी",
-   "summary_hi": "OpenAI ने बताया है कि वे अपने AI मॉडल को सुरक्षित रखने के लिए सेफ्टी केसेस का इस्तेमाल करते हैं। कंपनी यह तय करने के लिए इनका उपयोग करती है कि कब ट्रेनिंग शुरू करनी है और कब उसे रोकना है। उनकी टीम यह देखती है कि AI मॉडल सही तरीके से काम कर रहे हैं या नहीं। इसके अलावा, वे डेटा को कंट्रोल करने और हर गतिविधि पर नज़र रखने के तरीकों के बारे में भी जानकारी दे रहे हैं।",
-   "title_en": "An update on OpenAI’s approach to safety cases",
-   "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "category": "सेफ्टी",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-22T12:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1d6c35620ade",
-   "title": "Claude Opus 5.6 के लिए एंथ्रोपिक की नई गाइड",
-   "summary_hi": "एंथ्रोपिक ने अपने AI मॉडल Claude Opus 5.6 के लिए एक नई गाइड जारी की है। यह मॉडल पिछले वर्जन के मुकाबले ज्यादा टेस्ट करता है, जिससे छोटे कामों में समय बर्बाद हो सकता है। कंपनी ने बताया है कि CLAUDE.md फाइल और टाइम टारगेट्स का इस्तेमाल करके इस समस्या को कंट्रोल किया जा सकता है। वहीं, बड़ी टीमों के लिए एंथ्रोपिक का महंगा मॉडल Claude Fable 5.2 अभी भी सबसे बेहतर विकल्प माना जा रहा है।",
-   "title_en": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-   "summary_en": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-   "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
-   "published": "2026-12-22T11:47:55Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "5242fee496a8",
-   "title": "भारत के ट्रेड एग्रीमेंट और AI का सच",
-   "summary_hi": "भारत ने अमेरिका और यूरोप के साथ जो नए ट्रेड एग्रीमेंट किए हैं, उनसे ग्लोबल कैपेबिलिटी सेंटर्स यानी GCC में काफी उम्मीदें बढ़ गई थीं। लेकिन एक्सपर्ट्स का मानना है कि इन डील्स से इंजीनियरिंग और AI प्रोजेक्ट्स में आने वाली असली रुकावटें दूर नहीं हुई हैं। लॉ फर्म फॉक्स एंड मंडल के देबंजन मंडल के मुताबिक, इन एग्रीमेंट्स से डेटा से जुड़ी बड़ी समस्या का कोई समाधान नहीं निकला है, जो अभी भी कंपनियों के लिए एक बड़ी चुनौती बनी हुई है।",
-   "title_en": "India's Trade Deals Sorted. GCC Relief? Not So Much",
-   "summary_en": "India's back-to-back trade pacts with the United States and the European Union sparked immediate optimism across global capability centres (GCCs). Yet neither free trade agreement (FTA) fixes the operational bottleneck that actually slows down engineering and AI mandates here. “The data problem has not been solved by either deal,” Debanjan Mandal, Managing Partner at law firm Fox & Mandal, tells AIM .",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/gcc/indias-trade-deals-sorted-gcc-relief-not-so-much",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797934277251-8ls8n.jpg",
-   "published": "2026-12-22T11:25:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
