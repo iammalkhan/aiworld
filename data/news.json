@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T01:04:07Z",
+ "updated": "2026-12-24T02:18:32Z",
  "sample": false,
  "items": [
+  {
+   "id": "3f48f25ffa74",
+   "title": "AI और टेक्नोलॉजी के लिए लंबी वीडियो ज्यादा पसंद की गई",
+   "summary_hi": "YouTube पर वीडियो बनाने वाली टीम के सामने हमेशा यह सवाल होता है कि शॉर्ट्स बनाएं या लंबी वीडियो। साल 2026 में AIM नेटवर्क ने अपने डेटा के जरिए इसका जवाब ढूंढ लिया है। भारत में AI और टेक्नोलॉजी फॉलो करने वाले दर्शकों ने शॉर्ट्स के मुकाबले चार मिनट के एक्सप्लेनर वीडियो को ज्यादा पसंद किया है। जनवरी से दिसंबर के बीच चैनल ने हजारों वीडियो पब्लिश किए, जिससे यह साफ हो गया कि दर्शक जानकारी वाली लंबी वीडियो देखना चाहते हैं।",
+   "title_en": "Tech Audiences Chose 4-Minute Explainers Over Shorts in 2026",
+   "summary_en": "Every media team that publishes on YouTube faces the same question. Should the next hour of editing go into a 45-second Short, a five-minute explainer or a 40-minute conversation? In 2026, AIM Network, AIM's YouTube channel, published enough of each to provide a data-led answer for one audience: people who follow AI and technology in India. Between January 1 and December 7, the channel published 2,893 videos.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/short-vs-long-video-what-tech-audiences-watched-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-aimvideo-short-vs-long.jpg",
+   "published": "2026-12-24T00:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "afb5de3acfc7",
    "title": "AI के लिए नई सरकारी एजेंसी बनाने की मांग",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/gcc/indias-trade-deals-sorted-gcc-relief-not-so-much",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797934277251-8ls8n.jpg",
    "published": "2026-12-22T11:25:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1276c88183ba",
-   "title": "हॉलीवुड को दर्शकों की पसंद समझनी होगी",
-   "summary_hi": "साल 2026 की बड़ी फिल्में जैसे द ओडिसी, बैकरूम्स और ड्यून पार्ट थ्री बॉक्स ऑफिस पर काफी सफल रही हैं। इन फिल्मों की खास बात यह है कि ये सोशल मीडिया पर दिखने वाले AI कंटेंट से बिल्कुल अलग हैं। दर्शकों को AI से बना कंटेंट पसंद नहीं आ रहा है। फिल्म मेकर्स को अब यह बात समझ लेनी चाहिए कि लोग असल और बेहतरीन फिल्में देखना चाहते हैं। हॉलीवुड को अब दर्शकों की पसंद और उनकी राय पर ध्यान देना होगा।",
-   "title_en": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "summary_en": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
-   "published": "2026-12-22T11:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
