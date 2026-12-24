@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T12:56:03Z",
+ "updated": "2026-12-24T14:12:08Z",
  "sample": false,
  "items": [
+  {
+   "id": "ef080b5efb91",
+   "title": "Meta के कर्मचारियों को पता था कि AI के जवाब पब्लिशर्स का ट्रैफिक कम कर सकते हैं.",
+   "summary_hi": "Entrepreneur मैगजीन और Meta के कॉपीराइट केस की एक फाइलिंग सामने आई है. जेसन किंट द्वारा एनालाइज की गई अनरेडैक्टेड फाइलिंग में Meta के कर्मचारियों का जिक्र है. वे चर्चा कर रहे थे कि उनके AI मॉडल्स उन वेबसाइट्स के लिए रिस्क हैं जिनसे वे ट्रेन हो रहे हैं. AI के जवाबों से पब्लिशर्स का ट्रैफिक कम हो सकता है. एक कर्मचारी ने माना कि वे बिना फायदा शेयर किए उनके कंटेंट का फायदा उठा रहे हैं.",
+   "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "summary_en": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint.",
+   "category": "सेफ्टी",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-24T13:08:03Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ec3aab4dd015",
    "title": "क्या स्पेस में बनेंगे डेटा सेंटर?",
@@ -825,20 +839,6 @@
    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
    "published": "2026-12-23T00:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e47b23cd6b8a",
-   "title": "2026 में भारतीय कंपनियों ने AI का इस्तेमाल कैसे किया",
-   "summary_hi": "साल 2026 में कई भारतीय कंपनियों ने यह साफ किया कि उनके काम में AI का कितना बड़ा योगदान रहा है। इस रिपोर्ट में उन प्रोजेक्ट्स को शामिल किया गया है जहाँ AI ने असल में कॉल हैंडल करने, ऑर्डर मैनेज करने और ग्राहकों को सर्विस देने जैसे काम किए हैं। हमने सिर्फ उन्हीं डेटा को चुना है जिनके ठोस नतीजे सामने आए हैं। इसमें उन दावों को हटा दिया गया है जो सिर्फ कंपनियों की तरफ से बिना किसी सबूत के किए गए थे।",
-   "title_en": "What Indian Enterprises Actually Put Into Production in 2026",
-   "summary_en": "Every year has its share of AI pilots. 2026 was the first year many Indian companies could say how much work AI was actually doing for them. AIM went back through a year of its reporting and picked out deployments with a number attached: calls handled, orders routed, users served, or results changed. We left out announcements with no results and flagged figures that came from a vendor rather than the company.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768567950286-150462b8-a5df-420e-84fd-5a373e1fc82d-urinls.webp",
-   "published": "2026-12-22T23:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
