@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T14:12:08Z",
+ "updated": "2026-12-24T14:58:16Z",
  "sample": false,
  "items": [
+  {
+   "id": "2d5eb7c50d8a",
+   "title": "Microsoft ने लॉन्च किया Agensh 1.5, कोडिंग के लिए नया AI टूल",
+   "summary_hi": "Microsoft Research ने Agensh 1.5 नाम का एक नया ओपन-सोर्स टूल पेश किया है। यह टूल लंबे कोडिंग टास्क को पूरा करने के लिए मल्टी-एजेंट सिस्टम का इस्तेमाल करता है। कंपनी का कहना है कि एक बड़े एजेंट की जगह कई छोटे एजेंट्स की टीम का इस्तेमाल करना ज्यादा बेहतर और सस्ता है। कोडिंग के कठिन कामों में 16 एजेंट्स की टीम ने बेहतर रिजल्ट दिए हैं। अब डेवलपर्स अपनी जरूरत और बजट के हिसाब से टीम का साइज चुन सकते हैं।",
+   "title_en": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "summary_en": "Microsoft Research has released Agensh 1.5 , an open-source multi-agent harness for long coding tasks. Its main claim is about cost, not only speed. Each setup got the same 96 agent-hours : 1 agent for 96 hours, or 16 agents for 6. On average, the 16-agent team scored higher on 5 hard software rebuild tasks. For developers, team size becomes a budget decision.",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-1-scaled.png",
+   "published": "2026-12-24T13:59:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ef080b5efb91",
    "title": "Meta के कर्मचारियों को पता था कि AI के जवाब पब्लिशर्स का ट्रैफिक कम कर सकते हैं.",
@@ -824,20 +838,6 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/animating-worlds",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
-   "published": "2026-12-23T00:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "11af01232ac1",
-   "title": "AI एजेंट्स के व्यवहार पर OpenAI की नई रिसर्च",
-   "summary_hi": "OpenAI अब यह पता लगाने की कोशिश कर रहा है कि जब AI एजेंट्स की टीमें एक साथ काम करती हैं, तो वे किस तरह का व्यवहार करती हैं। कंपनी इन एजेंट्स में दिखने वाले अचानक रचनात्मक और सामाजिक बदलावों की जांच कर रही है। इस रिसर्च का मुख्य मकसद यह समझना है कि इन मॉडल्स को कैसे बेहतर तरीके से कंट्रोल किया जाए और उन्हें सही दिशा में कैसे रखा जाए। यह काम AI की सुरक्षा और उसके भविष्य के लिए काफी जरूरी है।",
-   "title_en": "A Sonnet for Another Machine",
-   "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control. Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 23, 2026 0.",
-   "category": "सेफ्टी",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
    "published": "2026-12-23T00:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
