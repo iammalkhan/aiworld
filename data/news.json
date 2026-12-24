@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-24T09:01:12Z",
+ "updated": "2026-12-24T10:02:25Z",
  "sample": false,
  "items": [
+  {
+   "id": "65c1de32fbd1",
+   "title": "भारत में AI डेटा सेंटर का बूम: 2026 में मिली नई रफ्तार",
+   "summary_hi": "साल 2025 में भारत में डेटा सेंटर निवेश के बड़े प्लान्स बने थे, वहीं 2026 में इन्हें मजबूती मिली. ग्लोबल हाइपरस्केलर्स ने अपना क्लाउड और AI फुटप्रिंट बढ़ाया और भारतीय ऑपरेटरों की तरफ रुख किया. Tracxn के मुताबिक, इससे 1.6 बिलियन डॉलर का नया कैपिटल और पार्टनरशिप्स मिलीं. इलेक्ट्रॉनिक्स और आईटी मंत्रालय के अनुसार, डेटा सेंटर्स की इंस्टॉल्ड कैपेसिटी अब 1.8 GW है, जो साल 2020 के मुकाबले लगभग पांच गुना ज्यादा है.",
+   "title_en": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026",
+   "summary_en": "If 2025 was about big-ticket data centre investments in India, 2026 was when some of those plans found firm footing. As global hyperscalers expanded their cloud and AI footprint, they turned to Indian operators, which attracted $1.6 billion in fresh capital and partnerships, per Tracxn. The installed capacity of data centres currently stands at 1.8 GW, according to the Ministry of Electronics and IT, nearly five times the capacity recorded in 2020.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798103870567-l70aw9.jpg",
+   "published": "2026-12-24T09:18:48Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "57130c04831a",
+   "title": "ChatGPT और Codex अब टेक्स्ट से बना सकते हैं ऑडियो",
+   "summary_hi": "ChatGPT और Codex अब वीडियो, गेम और एनिमेशन के लिए स्टीरियो ऑडियो ट्रैक बना सकते हैं। इसमें आप साउंड इफेक्ट्स, बैकग्राउंड म्यूजिक और सिंथेटिक आवाजें जोड़ सकते हैं। यूजर प्रॉम्प्ट के जरिए ही आवाज की वॉल्यूम और टाइमिंग को कंट्रोल कर पाएंगे। हालांकि, कंपनी ने अभी भी गानों, सिंगिंग और किसी की आवाज की क्लोनिंग करने की सुविधा नहीं दी है। यह नया फीचर क्रिएटर्स के लिए काफी काम का साबित हो सकता है।",
+   "title_en": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "summary_en": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article ChatGPT and Codex now turn text prompts into layered stereo audio tracks appeared first on The Decoder .",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+   "published": "2026-12-24T08:50:06Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "8a297406ec65",
    "title": "सैम ऑल्टमैन का AI कंपनियों को रेगुलेट करने का सुझाव",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
    "published": "2026-12-22T16:41:50Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d06ce4079344",
-   "title": "मेटा का नया विजन: आपके AI एजेंट दोस्तों के AI एजेंट से जुड़ेंगे",
-   "summary_hi": "सोशल नेटवर्किंग के फ्यूचर को लेकर मेटा का एक नया विजन आया है. इसमें आपका AI एजेंट आपके दोस्तों और फैमिली के AI एजेंट के साथ कनेक्शन बनाएगा. इंटरनेट पर अब बॉट्स इंसानों से भी ज्यादा बिजी रहने लगे हैं. यही वजह है कि मेटा ने खास बॉट्स के लिए एक नया सोशल नेटवर्क बना दिया है. इसका आईडिया है कि आपका म्यूज मेरे म्यूज से बात करे और कैलेंडर पर कुछ तय हो जाए.",
-   "title_en": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "summary_en": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family. Have your Muse talk to my Muse, and we’ll get something on the calendar Sarah Perez 7:45 AM PST · December 22, 2026 Bots are now busier online than humans, so what did Meta do? It built a social network for them.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "published": "2026-12-22T15:45:15Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bb5b5535dff8",
-   "title": "क्या हम एक नई क्रिप्टो वॉर के बीच में हैं?",
-   "summary_hi": "बड़ी AI कंपनियों ने हाल ही में क्रिप्टो एनालिसिस पर कुछ नई पाबंदियां लगाई हैं। इससे अमेरिका की क्रिप्टोग्राफी कम्युनिटी काफी नाराज है। बहुत से लोगों का मानना है कि यह एन्क्रिप्शन के कंट्रोल को लेकर चल रही पुरानी लड़ाई का ही एक नया हिस्सा है। अब सवाल यह उठ रहा है कि क्या हम वाकई एक नई क्रिप्टो वॉर के बीच में फंस गए हैं। यह मामला टेक्नोलॉजी की दुनिया में काफी चर्चा का विषय बना हुआ है।",
-   "title_en": "Are we in the middle of the next crypto war?",
-   "summary_en": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption. Are we in the middle of the next crypto war?",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-   "published": "2026-12-22T15:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
