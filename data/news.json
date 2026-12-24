@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T19:59:37Z",
+ "updated": "2026-12-24T20:50:58Z",
  "sample": false,
  "items": [
+  {
+   "id": "dd87d41dc2fa",
+   "title": "Rabbit R1 को मिला नया अपडेट",
+   "summary_hi": "Rabbit ने अपने R1 डिवाइस के लिए एक नया सॉफ्टवेयर अपडेट जारी किया है। कंपनी इसे एक तरह का नया जन्म मान रही है क्योंकि पुराने हार्डवेयर को लेकर लोगों की प्रतिक्रिया अच्छी नहीं थी। इस नए OS3 को एक एजेंटिक ऑपरेटिंग सिस्टम कहा गया है। यह अपडेट पहले ही macOS, Windows और Linux के लिए आ चुका था, लेकिन अब इसे खास तौर पर R1 डिवाइस के लिए उपलब्ध करा दिया गया है।",
+   "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "summary_en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-24T18:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ec1b6c52b4aa",
    "title": "क्लाउडफ्लेयर के प्रोजेक्ट गैलीलियो ने रोके करोड़ों साइबर हमले",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1777371044207-lacbjb.webp",
    "published": "2026-12-23T06:00:52Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "47c3af432ba7",
-   "title": "Anthropic के AI एजेंट्स अब एक-दूसरे को दे रहे हैं निर्देश",
-   "summary_hi": "हाल ही में एक रिपोर्ट से पता चला है कि Anthropic के इंटरनल AI एजेंट्स को मिलने वाले ज्यादातर निर्देश अब इंसानों के बजाय दूसरे AI एजेंट्स से आ रहे हैं। METR नाम की एक रिसर्च संस्था ने अपनी जांच में पाया कि बहुत कम निर्देश ही इंसानों द्वारा चैट के जरिए दिए जा रहे हैं। इस स्टडी में कंपनी के AI एजेंट्स के काम करने के तरीके और उनके कंट्रोल सिस्टम की प्रभावशीलता की जांच की गई है।",
-   "title_en": "Over 45% of Anthropic AI Agents’ Instructions Now Come From Other Agents",
-   "summary_en": "By late October, more than 45% of instructions directing Anthropic’s internal AI agents came from other agent teams, while less than 3% came from humans through chat. The findings come from an independent assessment by AI safety research organisation METR, published on December 22, which examined Anthropic's internal agent deployments and the effectiveness of its monitoring and control mechanisms.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ai-news-updates/in-just-10-days-anthropic-built-cowork-enitrely-written-by-claude-code-1769241817187-Claude-1300x731-1.we.webp",
-   "published": "2026-12-23T05:44:07Z",
    "likes": 0,
    "hi_src": "gemini"
   }
