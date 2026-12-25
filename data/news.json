@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T05:48:34Z",
+ "updated": "2026-12-25T06:35:55Z",
  "sample": false,
  "items": [
+  {
+   "id": "7731e1de1442",
+   "title": "AI की दुनिया में लीडरशिप को लेकर बड़े बदलाव",
+   "summary_hi": "पिछले कुछ सालों से AI की दुनिया में टैलेंट और लीडरशिप को लेकर काफी हलचल मची हुई है। साल 2026 इस मामले में काफी चर्चा में रहा है। इस साल NVIDIA कंपनी में बड़े बदलाव देखने को मिले। AI बूम का चेहरा माने जाने वाले जेन्सेन हुआंग ने अचानक अपनी कंपनी से इस्तीफा दे दिया था। हालांकि, हैरान करने वाली बात यह रही कि वे केवल 11 दिनों के बाद ही वापस अपनी कंपनी में लौट आए।",
+   "title_en": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+   "summary_en": "Talent wars, leadership shake-ups and shock exits have run through the last four years of AI buildout, and 2026 supplied more than its share. It will be long remembered as the year NVIDIA was shaken to the top, and the year Jensen Huang, the face of the AI boom, resigned from the company he co-founded and returned to it 11 days later.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798114318130-vqys88.jpg",
+   "published": "2026-12-25T05:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "e07b0e782783",
    "title": "एंटरप्राइज AI में डेटा की क्वालिटी बनी सबसे बड़ी चुनौती",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798013704098-qf1j8a.jpg",
    "published": "2026-12-23T08:56:38Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bac7b107473b",
-   "title": "AI टेक करियर के रूल्स बदल रहा है: क्या आपके स्किल्स अपडेटेड हैं?",
-   "summary_hi": "बेंगलुरु के 36 साल के टेक प्रोफेशनल रोहित मेनन ने IT इंडस्ट्री में 13 साल बिताए हैं. उन्होंने सॉफ्टवेयर डेवलपर के तौर पर शुरुआत की थी और आज एक मिड-साइज़ टेक्नोलॉजी सर्विसेज कंपनी में इंजीनियर्स की छोटी टीम को लीड करते हैं, जो एंटरप्राइज एप्लीकेशंस बनाती है. वे अपने काम में बहुत अच्छे हैं. वे सिस्टम्स समझते हैं, कॉम्प्लेक्स टेक्निकल प्रॉब्लम्स सॉल्व करते हैं, क्लाइंट की उम्मीदों को मैनेज करते हैं और टीम का ट्रस्ट जीता है.",
-   "title_en": "AI is Changing the Rules of Tech Careers. Are Your Skills Keeping Up?",
-   "summary_en": "Rohit Menon, a 36-year-old technology professional in Bengaluru, spent 13 years in the IT industry. He started as a software developer and today leads a small team of engineers at a mid-sized technology services company building enterprise applications. He's good at what he does. He understands systems, solves complex technical problems, manages client expectations, and has earned his team's trust.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-highlights/ai-is-changing-the-rules-of-tech-careers-are-your-skills-keeping-up",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798016056937-ffd7q7.webp",
-   "published": "2026-12-23T08:56:34Z",
    "likes": 0,
    "hi_src": "gemini"
   }
