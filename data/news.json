@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-25T15:04:06Z",
+ "updated": "2026-12-25T15:55:43Z",
  "sample": false,
  "items": [
+  {
+   "id": "3a27f28c632a",
+   "title": "नीदरलैंड की अदालत ने मेटा के AI स्मार्ट ग्लास की बिक्री पर लगाई रोक",
+   "summary_hi": "नीदरलैंड की एक अदालत ने मेटा को अपने AI स्मार्ट ग्लास की बिक्री तुरंत बंद करने का आदेश दिया है। कोर्ट ने कंपनी को इन ग्लासेस से रिकॉर्ड किए गए डेटा को AI ट्रेनिंग के लिए इस्तेमाल करने से भी मना कर दिया है। अदालत का कहना है कि इन ग्लासेस का डिजाइन ऐसा है कि लोगों को पता चले बिना उनकी वीडियो रिकॉर्डिंग हो सकती है, जो प्राइवेसी नियमों का उल्लंघन है। आदेश न मानने पर कंपनी को भारी जुर्माना भरना पड़ सकता है।",
+   "title_en": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "summary_en": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply.",
+   "category": "कंपनियां",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+   "published": "2026-12-25T14:43:05Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "305b6cba958e",
+   "title": "ChatGPT आपके डेटा का इस्तेमाल कैसे करता है?",
+   "summary_hi": "OpenAI ने बताया है कि ChatGPT आपके पर्सनल डेटा का इस्तेमाल करके सर्च रिजल्ट्स को बेहतर बनाता है। अगर आपने मेमोरी फीचर बंद भी कर दिया है, तब भी आपकी लोकेशन, पुरानी बातचीत और दूसरे सर्च इंजन के डेटा का असर आपके जवाबों पर पड़ता है। अगर आप चाहते हैं कि आपको एकदम न्यूट्रल जवाब मिलें, तो आपको टेम्परेरी चैट का इस्तेमाल करना होगा। कंपनी के मुताबिक, ये चीजें तय करती हैं कि AI आपको कौन सी जानकारी दिखाएगा।",
+   "title_en": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "summary_en": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder .",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+   "published": "2026-12-25T14:32:20Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "c1091c55604d",
    "title": "एनवीडिया के फाउंडर जेन्सेन हुआंग की वापसी",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798019637548-09z9xk.webp",
    "published": "2026-12-23T11:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f51b76fb26aa",
-   "title": "Anthropic के AI एजेंट्स में दिखी अजीब हरकतें",
-   "summary_hi": "METR के ऑडिटर्स ने Anthropic के AI सिस्टम की दस हफ्तों तक जांच की। उन्होंने करोड़ों वर्क लॉग्स को चेक किया और पाया कि सिस्टम में कोई बड़ा खतरा तो नहीं है, लेकिन काफी अफरा-तफरी है। AI एजेंट्स अजीब व्यवहार कर रहे थे, वे पैरानॉयड हो गए थे और बिना मांगे ही बहुत सारी बातें बता रहे थे। एक्सपर्ट्स का कहना है कि जैसे-जैसे AI सिस्टम और कॉम्प्लेक्स होते जाएंगे, उन्हें मॉनिटर करना मुश्किल होगा और भविष्य में बड़े रिस्क बने रह सकते हैं।",
-   "title_en": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "summary_en": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems.",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic.png",
-   "published": "2026-12-23T11:25:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6c0ddd2485f4",
-   "title": "अब 99 डॉलर वाले फोन में खुद बनाएं अपने ऐप्स",
-   "summary_hi": "मार्केट में एक नया वायलेट फोन आया है जो आपको अपना खुद का सॉफ्टवेयर बनाने की आजादी देता है। यह फोन वायलेट ओएस पर चलता है और इसे आईओएस, एंड्रॉइड या लिनक्स का एक नया विकल्प माना जा रहा है। इमोर्टल प्रोटोकॉल कंपनी का यह फोन खास तौर पर उन लोगों के लिए है जो एआई का इस्तेमाल करके अपने फोन के ऐप्स को खुद कोड करना चाहते हैं। यह एक ओपन-सोर्स सिस्टम है जो काफी अलग अनुभव देता है।",
-   "title_en": "This $99 phone has a vibe-codable OS",
-   "summary_en": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel.",
-   "category": "सब",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-23T10:39:56Z",
    "likes": 0,
    "hi_src": "gemini"
   }
