@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T20:00:53Z",
+ "updated": "2026-12-25T20:47:13Z",
  "sample": false,
  "items": [
+  {
+   "id": "8544511bf901",
+   "title": "FlashCUA: कंप्यूटर चलाने के लिए नया ओपन-सोर्स AI टूल",
+   "summary_hi": "कार्नेगी मेलन यूनिवर्सिटी के रिसर्चर्स ने FlashCUA नाम का एक नया ओपन-सोर्स टूलकिट पेश किया है। यह टूल आम AI मॉडल को ऐसे एजेंट्स में बदल देता है जो बिना किसी खास ट्रेनिंग के कंप्यूटर चला सकते हैं। यह OpenAI के Skydive का एक तेज विकल्प है। यह टूल रियल टाइम में काम करता है और इसे चलाने के लिए बहुत कम समय लगता है। यह तकनीक कंप्यूटर पर काम करने के तरीके को और बेहतर और आसान बना देगी।",
+   "title_en": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "summary_en": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+   "published": "2026-12-25T19:35:47Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "c606270bcd8c",
    "title": "Nvidia का नया टूल कोड से बनाएगा 3D सीन",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png",
    "published": "2026-12-23T12:10:16Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "544dbd742c34",
-   "title": "Alpha School का नया AI मॉडल",
-   "summary_hi": "जो लीमेंट ने अपने नए प्रोडक्ट टाइमबैक को अब तक का सबसे बेहतरीन काम बताया है। यह अल्फा स्कूल के लिए बनाया गया है, जो एक ऐसा स्कूल है जो मौजूदा स्कूल सिस्टम को पूरी तरह बदल देने का दावा करता है। यहाँ पढ़ने वाले बच्चों के परिवार काफी अमीर होते हैं क्योंकि यहाँ की फीस बहुत ज्यादा है। कंपनी का कहना है कि यह नया मॉडल पढ़ाई के पुराने तरीके को खत्म कर देगा और पूरी तरह से बदल देगा।",
-   "title_en": "No human in the loop",
-   "summary_en": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-23T12:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
