@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T18:52:03Z",
+ "updated": "2026-12-25T20:00:53Z",
  "sample": false,
  "items": [
+  {
+   "id": "c606270bcd8c",
+   "title": "Nvidia का नया टूल कोड से बनाएगा 3D सीन",
+   "summary_hi": "Nvidia की टीम ने एक नया ओपन-सोर्स AI एजेंट 'nano-code2video' पेश किया है। यह टूल कोड को सीधे Blender में एडिट करने लायक 3D सीन्स में बदल देता है। कंपनी ने एक रैली रेसिंग का डेमो भी दिखाया है जिसमें टायर फिजिक्स का इस्तेमाल हुआ है। फिलहाल इस प्रोसेस में काफी समय और पैसा खर्च होता है, लेकिन कंपनी अब 'nano-skill' नाम के नए फीचर पर काम कर रही है ताकि इस AI का इस्तेमाल सस्ता और आसान हो सके।",
+   "title_en": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "summary_en": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "published": "2026-12-25T18:45:28Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "3a27f28c632a",
    "title": "नीदरलैंड की अदालत ने मेटा के AI स्मार्ट ग्लास की बिक्री पर लगाई रोक",
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-23T12:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dfda706a2dda",
-   "title": "2026 की 10 सबसे बड़ी AI कंप्यूट डील्स",
-   "summary_hi": "AI मॉडल बनाना एक महंगा बिजनेस बनता जा रहा है. 2026 में, टेक्नोलॉजी कंपनियों ने GPUs, क्लाउड इंफ्रास्ट्रक्चर, डेटा सेंटर्स और उन्हें चलाने के लिए जरूरी पावर पर अरबों डॉलर खर्च किए. OpenAI, Anthropic, Meta, Google, Microsoft और Amazon ने इंडस्ट्री के सबसे बड़े कंप्यूटिंग एग्रीमेंट्स साइन किए, जो लॉन्ग-टर्म इंफ्रास्ट्रक्चर स्पेंडिंग के लिए हैं. Anthropic के 2026 IPO प्रोस्पेक्टस के अनुसार, उसकी कंप्यूट और इंफ्रास्ट्रक्चर कमिटमेंट्स की कुल वैल्यू $900.9 बिलियन है.",
-   "title_en": "The 10 Biggest AI Compute Deals of 2026",
-   "summary_en": "Building AI models is becoming an increasingly expensive business. In 2026, technology companies poured billions into GPUs , cloud infrastructure, data centres and the power needed to keep them running. OpenAI, Anthropic, Meta, Google, Microsoft and Amazon signed some of the industry’s largest computing agreements, committing to long-term infrastructure spending. $900.9 billion—that’s the value of Anthropic’s compute and infrastructure commitments, according to its 2026 IPO prospectus.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798019637548-09z9xk.webp",
-   "published": "2026-12-23T11:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
