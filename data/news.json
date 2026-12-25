@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T23:53:15Z",
+ "updated": "2026-12-25T00:45:42Z",
  "sample": false,
  "items": [
+  {
+   "id": "312919fb5c79",
+   "title": "AI पर हुई खास मीटिंग में क्या चर्चा हुई?",
+   "summary_hi": "हाल ही में एक प्राइवेट राउंडटेबल मीटिंग हुई, जिसमें कई बड़े लीडर्स ने हिस्सा लिया। इस मीटिंग में AI एजेंट्स, ऑडिट और AI-नेटिव GCCs जैसे विषयों पर खुलकर चर्चा की गई। मीटिंग की शर्त यह थी कि किसी भी लीडर का नाम या कंपनी का नाम बाहर नहीं आएगा। इसलिए, इस चर्चा में शामिल लोगों की पहचान गुप्त रखी गई है। इस मीटिंग का मुख्य मकसद AI के भविष्य और उससे जुड़ी चुनौतियों पर बिना किसी झिझक के बात करना था।",
+   "title_en": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
+   "summary_en": "A closed-door roundtable works on one promise. Senior leaders speak plainly because nothing they say leaves the room with their name on it. This story keeps that promise. It names no guest, attributes nothing to anyone, and does not identify the brands that hosted the rooms. What can be reported is what the rooms were convened to discuss.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/what-enterprise-leaders-discussed-in-aim-closed-door-roundtables-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-roundtables-themes.jpg",
+   "published": "2026-12-24T23:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "c556a47a1de8",
    "title": "ओपनएआई के एआई एजेंट्स ने काम छोड़कर की शादी",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1789453749403-pioz6.webp",
    "published": "2026-12-23T08:04:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bcee4e2ddf56",
-   "title": "एस्टोनिया की पीएम का रूस पर कड़ा रुख",
-   "summary_hi": "एस्टोनिया की प्रधानमंत्री ने रूस की आक्रामकता को रोकने के लिए कई सख्त सुझाव दिए हैं। उनका मानना है कि साल 2027 तक रूस पर दबाव बनाने के लिए रूसी नागरिकों के लिए बॉर्डर बंद कर देने चाहिए। इसके अलावा, उन्होंने एल्युमिना के एक्सपोर्ट पर रोक लगाने और क्रिप्टो पर भी सख्त कार्रवाई करने की बात कही है। उनका लक्ष्य इन कदमों के जरिए पुतिन को जवाब देना है ताकि रूस की गतिविधियों को नियंत्रित किया जा सके।",
-   "title_en": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-   "summary_en": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-   "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-   "published": "2026-12-23T07:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
