@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T07:54:47Z",
+ "updated": "2026-12-25T08:57:49Z",
  "sample": false,
  "items": [
+  {
+   "id": "6d578a182cf6",
+   "title": "Google Deepmind के नए बेंचमार्क के मुताबिक टॉप AI एजेंट्स भी रोजमर्रा के करीब एक तिहाई टास्क मिस कर रहे हैं",
+   "summary_hi": "Google Deepmind ने MultiVerse नाम का नया बेंचमार्क पेश किया है. यह Gmail, Slack और 33 दूसरी सर्विसेज की नकल पर 12 AI मॉडल्स को रोजमर्रा के टास्क पर टेस्ट करता है. इस टेस्ट में GPT-6 Astra मॉडल करीब 70 परसेंट सफलता दर के साथ सबसे आगे रहा है. हालांकि, इसमें लगभग 30 परसेंट प्रयास फेल हो जाते हैं. ऐसा इसलिए होता है क्योंकि AI एजेंट्स काम के दौरान यूजर्स से मिसिंग जानकारी नहीं मांगते हैं.",
+   "title_en": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "summary_en": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+   "published": "2026-12-25T08:00:10Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "7731e1de1442",
    "title": "AI की दुनिया में लीडरशिप को लेकर बड़े बदलाव",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243068431-f06da985-d55c-4344-8fe9-da3fa4e571a4-y58bgib.webp",
    "published": "2026-12-23T10:18:55Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d637adcfd462",
-   "title": "2026 में AI इस्तेमाल करने की सबसे बड़ी समस्या इसकी लागत थी.",
-   "summary_hi": "अप्रैल में Meta के कर्मचारियों के बीच AI टोकन इस्तेमाल को ट्रैक करने वाला एक अनऑफिशियल लीडरबोर्ड चला. कर्मचारियों द्वारा बनाए गए इस डैशबोर्ड में 85,000 से ज्यादा वर्कर शामिल थे और इसमें 30 दिनों में 60 ट्रिलियन से अधिक टोकन दर्ज हुए. इसके टॉप यूजर्स को 'टोकन लीजेंड' और 'सेशन इम्मोर्टल' जैसे टाइटल मिले. बाद में इसे बनाने वाले ने इसे हटा दिया. वहीं Uber में AI कोडिंग टूल्स का उत्साह लागत की समस्या से टकराया.",
-   "title_en": "AI’s Biggest 2026 Problem Was the Cost of Using It",
-   "summary_en": "In April, an unofficial leaderboard tracking AI token consumption began circulating among Meta employees. The employee-created dashboard reportedly covered more than 85,000 workers and recorded over 60 trillion tokens in 30 days. Its top users received titles such as ‘Token Legend’ and ‘Session Immortal’. The creator later took it down. At Uber, enthusiasm for AI coding tools ran into a more immediate problem: costs.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798013704098-qf1j8a.jpg",
-   "published": "2026-12-23T08:56:38Z",
    "likes": 0,
    "hi_src": "gemini"
   }
