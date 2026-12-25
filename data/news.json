@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T11:02:46Z",
+ "updated": "2026-12-25T11:53:50Z",
  "sample": false,
  "items": [
+  {
+   "id": "50d532ed965d",
+   "title": "साल 2026 में AI के बड़े बदलाव",
+   "summary_hi": "साल 2026 में AI ने सिर्फ टेक्स्ट या फोटो बनाने से आगे बढ़कर बड़े काम किए हैं। अब AI ने गणित और बायोलॉजी जैसे मुश्किल क्षेत्रों में ऐसी खोजें की हैं, जिन्हें सुलझाने में पहले सालों लग जाते थे। पहले AI में गलत जानकारी देने की समस्या थी, लेकिन अब नए मल्टी-एजेंट रीजनिंग और लीन प्रोग्रामिंग भाषा की मदद से हर लॉजिक को चेक किया जा सकता है। इससे AI का इस्तेमाल अब बहुत भरोसेमंद और सटीक हो गया है।",
+   "title_en": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
+   "summary_en": "In 2026, AI moved past generating text, images, and code to tackle problems that took specialists years, decades—even centuries—to solve. It contributed to mathematical discoveries and assisted in biological research. It helped unveil breakthroughs that we mere mortals may take years, even decades, to process. Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that checks every single logical step of a proof, changed everything.",
+   "category": "रिसर्च",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798180226341-nxpbrp.jpg",
+   "published": "2026-12-25T11:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "8ff300d6f933",
    "title": "AI डिटेक्टर्स को चकमा देने के लिए आए नए टेक्स्ट मॉडल",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
    "published": "2026-12-23T10:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8540c06e6781",
-   "title": "Apple ने iPhone और iPad के लिए जारी किया सिक्योरिटी अपडेट",
-   "summary_hi": "Apple ने अपने iPhone और iPad के लिए एक नया सिक्योरिटी अपडेट जारी किया है। कंपनी ने यह कदम तब उठाया जब उन्हें अपने बैकअप सिस्टम में एक कमी का पता चला। इस कमी का फायदा उठाकर कुछ लोग टारगेटेड साइबर हमले कर रहे थे। यह समस्या मोबाइल बैकअप फीचर में थी, जिससे हैकर्स डिवाइस का गलत इस्तेमाल कर सकते थे। अब इस अपडेट के जरिए Apple ने इस खतरे को ठीक कर दिया है ताकि यूजर्स का डेटा सुरक्षित रहे।",
-   "title_en": "Apple Fixes iPhone Security Flaw Exploited in Targeted Cyberattacks",
-   "summary_en": "Apple has released security updates for iPhones and iPads after discovering a vulnerability in its backup system that may have been exploited in highly targeted cyberattacks against specific individuals. The vulnerability, tracked as CVE-2026-145459, affects Apple's MobileBackup component, which handles the creation and restoration of device backups. Processing a maliciously crafted SQLite database could allow attackers to execute arbitrary code on affected devices, potentially enabling them to run unauthorised instructions.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769120278635-1d6aa4be-db7a-4f4a-8da9-8ae3557a71ae-mw93ys.webp",
-   "published": "2026-12-23T10:24:31Z",
    "likes": 0,
    "hi_src": "gemini"
   }
