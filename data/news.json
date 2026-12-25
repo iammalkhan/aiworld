@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-25T00:45:42Z",
+ "updated": "2026-12-25T02:15:26Z",
  "sample": false,
  "items": [
+  {
+   "id": "e07b0e782783",
+   "title": "एंटरप्राइज AI में डेटा की क्वालिटी बनी सबसे बड़ी चुनौती",
+   "summary_hi": "साल 2026 में ज्यादातर चर्चा इस बात पर रही कि कौन सा AI मॉडल बेहतर और सस्ता है। लेकिन बेंगलुरु में हुए डेटा इंजीनियरिंग समिट में इंजीनियरों ने एक अलग ही बात कही। उनका मानना है कि AI प्रोजेक्ट्स के रुकने की असली वजह मॉडल नहीं, बल्कि उसके पीछे का डेटा है। कंपनियों के लिए अब मॉडल से ज्यादा डेटा की क्वालिटी को ठीक करना सबसे बड़ी चुनौती बन गई है। सही डेटा के बिना अच्छे मॉडल भी काम नहीं कर पा रहे हैं।",
+   "title_en": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026",
+   "summary_en": "For much of 2026, the enterprise AI conversation was about models: which one, how large, how cheap. The engineers who keep company data running had a different answer to why AI projects stall. At the Data Engineering Summit (DES) in Bengaluru in May, they kept returning to the same point. The model is rarely the problem. The data underneath it usually is.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-des-quality.webp",
+   "published": "2026-12-25T01:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "bc83d4a7de4a",
+   "title": "MLDS 2026 में AI एजेंट्स पर रही चर्चा",
+   "summary_hi": "MLDS 2026 इवेंट में भारतीय AI टीम्स ने इस बात पर काफी चर्चा की कि उन्हें किस तरह के काम पर फोकस करना चाहिए। पिछले कुछ समय से डेवलपर्स के सामने यह सवाल था कि वे मॉडल को फाइन-ट्यून करें, RAG का इस्तेमाल करें या फिर एजेंट्स बनाएं जो खुद प्लान कर सकें और टूल्स का उपयोग कर सकें। इस साल के इवेंट से यह साफ हो गया है कि भारतीय कंपनियां अब फाइन-ट्यूनिंग के बजाय AI एजेंट्स पर ज्यादा ध्यान दे रही हैं।",
+   "title_en": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG",
+   "summary_en": "For much of 2024 and 2025, Indian AI teams faced a practical choice. Should they fine-tune a model, ground it with retrieval-augmented generation (RAG), or wrap it in an agent that plans and calls tools? The agenda of the Machine Learning Developers Summit (MLDS) 2026 gives a fairly clear answer about which of those Indian teams wanted to talk about this year.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/mlds-2026-agents-vs-rag-vs-fine-tuning-what-indian-teams-presented",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-mlds-topics.webp",
+   "published": "2026-12-25T00:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "312919fb5c79",
    "title": "AI पर हुई खास मीटिंग में क्या चर्चा हुई?",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-highlights/ai-is-changing-the-rules-of-tech-careers-are-your-skills-keeping-up",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798016056937-ffd7q7.webp",
    "published": "2026-12-23T08:56:34Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "23a17f09ac8e",
-   "title": "स्टैनफोर्ड रिसर्चर ने 'may' शब्द से उजागर की AI हाइपोथीसिस की कमी.",
-   "summary_hi": "स्टैनफोर्ड के रिसर्चर तुओमो कीसकीनेन ने बिना लैब एक्सपेरिमेंट किए एंथ्रोपिक के पहले \"क्लॉड कंजक्चर\" की जांच की. इसके लिए उन्होंने लीन 4 का इस्तेमाल किया. इसमें मुख्य बात यह थी कि उन्होंने 'may' शब्द को कैसे डिफाइन किया. एपिस्तेमिक पॉसिबिलिटी के तहत उन्होंने सिर्फ कंप्यूटेशन से इस दावे को वेरीफाई किया. उनके इस व्यंग्यात्मक प्रूफ ने एंथ्रोपिक के मल्टिमिलियन-डॉलर इनिशिएटिव पर सवाल उठाया कि क्या रिसर्चर इन हाइपोथीसिस को गलत साबित कर सकते हैं.",
-   "title_en": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-   "summary_en": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses?",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
-   "published": "2026-12-23T08:35:56Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "45e4ac17ef55",
-   "title": "SAP फ्रेंच स्टार्टअप Pigment को खरीदेगी, 2018 के बाद होगी सबसे बड़ी डील",
-   "summary_hi": "जर्मन सॉफ्टवेयर कंपनी SAP फ्रेंच स्टार्टअप Pigment को खरीदने के लिए एक्सक्लूसिव बातचीत कर रही है. 2018 के बाद से यह SAP की सबसे बड़ी डील हो सकती है, जिसकी वैल्यू करीब 3.2 बिलियन डॉलर है. SAP बिजनेस प्लानिंग और डिसीजन-मेकिंग में AI का इस्तेमाल बढ़ाना चाहती है. दोनों कंपनियों ने 22 दिसंबर को ऐलान किया, लेकिन फाइनेंशियल शर्तें नहीं बताईं. वर्क्स काउंसिल और रेग्युलेटरी अप्रूवल के बाद यह 2027 की पहली छमाही तक पूरी होगी.",
-   "title_en": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
-   "summary_en": "SAP has entered exclusive discussions to acquire French enterprise software startup Pigment in a deal reportedly valued at around $3.2 billion, as the German software company steps up its push to bring artificial intelligence into business planning and decision-making. The companies announced the discussions on December 22 but did not disclose the financial terms. The transaction is subject to consultation with Pigment's works council and regulatory approvals, with completion expected in the first half of 2027.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1789453749403-pioz6.webp",
-   "published": "2026-12-23T08:04:13Z",
    "likes": 0,
    "hi_src": "gemini"
   }
