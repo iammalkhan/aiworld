@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T11:53:50Z",
+ "updated": "2026-12-25T12:54:26Z",
  "sample": false,
  "items": [
+  {
+   "id": "c1091c55604d",
+   "title": "एनवीडिया के फाउंडर जेन्सेन हुआंग की वापसी",
+   "summary_hi": "एनवीडिया के बोर्ड ने जेन्सेन हुआंग को वापस कंपनी की कमान सौंप दी है। हालांकि, कुछ लोगों को यह फैसला सही नहीं लग रहा था और उन्हें यह एक खराब आईडिया लगा। खुद हुआंग भी कंपनी में वापस आने के लिए काफी उत्सुक थे। उन्होंने अपने इस्तीफे पर पछतावा भी जताया था। जब वह पहले दिन ऑफिस पहुंचे, तो कंपनी के सभी कर्मचारियों ने उनका बहुत शानदार स्वागत किया। अब देखना होगा कि उनकी वापसी से कंपनी को क्या फायदा मिलता है।",
+   "title_en": "Jensen Huang and the dark side of the founder myth",
+   "summary_en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-25T12:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "50d532ed965d",
    "title": "साल 2026 में AI के बड़े बदलाव",
@@ -13,6 +27,20 @@
    "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798180226341-nxpbrp.jpg",
    "published": "2026-12-25T11:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "23b3088b2063",
+   "title": "मीटिंग के बाद फाइल एडिट करने में AI अभी भी फेल है",
+   "summary_hi": "अलीबाबा के रिसर्चर्स ने एक स्टडी में चेक किया कि क्या AI एजेंट्स मीटिंग वीडियो देखकर उसमें चर्चा की गई फाइल बदलाव खुद कर सकते हैं। इस टेस्ट में सबसे अच्छे AI मॉडल भी लगभग हर बार फेल हो गए, जबकि इंसानों ने ये काम आसानी से पूरे कर लिए। रिसर्चर्स का कहना है कि ऑफिस के रोजमर्रा के कामों के लिए AI एजेंट्स अभी पूरी तरह भरोसेमंद नहीं हैं और उन्हें बेहतर होने में अभी काफी लंबा समय लगेगा।",
+   "title_en": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "summary_en": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+   "published": "2026-12-25T10:15:53Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-23T10:39:56Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2a9d4c7468c6",
-   "title": "स्केलर ने विप्रो का बेंगलुरु कैंपस लीज पर लिया",
-   "summary_hi": "बेंगलुरु की टेक एजुकेशन कंपनी स्केलर ने विप्रो का २० एकड़ का कैंपस लीज पर लिया है। यह कैंपस इलेक्ट्रॉनिक्स सिटी में स्थित है। दोनों कंपनियों के बीच ३० साल का एग्रीमेंट साइन हुआ है। रिपोर्ट्स के मुताबिक, यह डील काफी बड़ी है और स्केलर इस कैंपस में भारी निवेश करने की योजना बना रही है। इस जगह का इस्तेमाल कंपनी अपने एजुकेशन ऑपरेशंस को बढ़ाने के लिए करेगी। यह डील टेक सेक्टर में काफी चर्चा में है।",
-   "title_en": "Scaler Leases Wipro’s 20-Acre Bengaluru Campus for ₹1,700 Cr: Report",
-   "summary_en": "Scaler, a Bengaluru-based technology education company, has taken a 20-acre campus owned by Wipro in Electronics City on a 30-year lease reportedly valued at ₹1,700 crore. The property is in Electronics City Phase 1, near Shikaripalya Main Road. The lease agreement has been signed by both companies, according to The Hindu . Scaler plans to invest ₹3,000 crore in the campus.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769067490044-a5b86c0c-dbf2-4c48-87b5-cd79b36669d3-n2xnoz.webp",
-   "published": "2026-12-23T10:31:30Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2c8fb06d7db2",
-   "title": "AI और एजुकेशन पर एक नई बहस",
-   "summary_hi": "हाल ही में एक पूर्व स्टूडेंट ने न्यूयॉर्क टाइम्स की एक स्टोरी के लिए AI का इस्तेमाल करके एक टीचर को धोखा दिया। इस घटना के बाद एजुकेशन सेक्टर में AI को लेकर चर्चा तेज हो गई है। अक्सर लोग AI को सिर्फ चीटिंग करने के नजरिए से देखते हैं, लेकिन यह पूरी तरह सही नहीं है। हमें इस बात पर ध्यान देना चाहिए कि AI का इस्तेमाल पढ़ाई के लिए कैसे बेहतर तरीके से किया जा सकता है।",
-   "title_en": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-   "summary_en": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating. WIRED SECURITY POLITICS THE BIG STORY BUSINESS SCIENCE CULTURE REVIEWS Menu WIRED Account Account Newsletters Security Politics The Big Story Business Science Culture Reviews Chevron More Expand The Big Interview Magazine Events WIRED Insider WIRED Consulting Newsletters Podcasts Video Livestreams WIRED Store Search Search Amiee Flynn-Curran Science Dec 23, 2026 5:30 AM A Former Student Tricked Me for a New York Times Story About AI.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-   "published": "2026-12-23T10:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
