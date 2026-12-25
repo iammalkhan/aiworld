@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T08:57:49Z",
+ "updated": "2026-12-25T09:56:36Z",
  "sample": false,
  "items": [
+  {
+   "id": "8ff300d6f933",
+   "title": "AI डिटेक्टर्स को चकमा देने के लिए आए नए टेक्स्ट मॉडल",
+   "summary_hi": "Slashy Labs और EcoGPT ने तीन नए मॉडल के साथ AI राइटिंग की रेस को बढ़ावा दिया है. इनमें से दो मॉडल AI द्वारा जनरेटेड टेक्स्ट को रीराइट करते हैं ताकि वह इंसान का लिखा लगे. तीसरा मॉडल उन्हें पकड़ने की कोशिश करता है. EcoGPT दोनों तरफ से खेल रहा है, लेकिन किसी भी कंपनी के शानदार सक्सेस रेट की अभी तक इंडिपेंडेंटली पुष्टि नहीं की गई है. यह खबर The Decoder पर छपी थी.",
+   "title_en": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "summary_en": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+   "published": "2026-12-25T09:20:41Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "6d578a182cf6",
    "title": "Google Deepmind के नए बेंचमार्क के मुताबिक टॉप AI एजेंट्स भी रोजमर्रा के करीब एक तिहाई टास्क मिस कर रहे हैं",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769120278635-1d6aa4be-db7a-4f4a-8da9-8ae3557a71ae-mw93ys.webp",
    "published": "2026-12-23T10:24:31Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "09952d067eac",
-   "title": "चीन के AI चिप मार्केट में इंटेल की एंट्री",
-   "summary_hi": "चीन की बड़ी टेक कंपनियां जैसे बाइटडांस, अलीबाबा और टेनसेंट ने इंटेल के नए Crescent Island AI चिप्स खरीदने में रुचि दिखाई है। इंटेल इन चिप्स को NVIDIA के RTX PRO 5500 GPU के विकल्प के तौर पर पेश कर रहा है। हालांकि, अभी तक इन कंपनियों ने कोई पक्का ऑर्डर नहीं दिया है, लेकिन इंटेल को इस डील से बड़ी कमाई की उम्मीद है। यह कदम चीन के AI मार्केट में इंटेल की पकड़ मजबूत करने के लिए काफी अहम माना जा रहा है।",
-   "title_en": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
-   "summary_en": "Intel has secured purchase commitments from Chinese technology companies, including ByteDance, Alibaba and Tencent, for more than two million Crescent Island AI chips. The commitments could be worth $16 billion to $22 billion, according to a Reuters report. However, the companies have not placed firm orders yet. The US chipmaker is pitching Crescent Island as an alternative to NVIDIA's RTX PRO 5500 GPUs.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243068431-f06da985-d55c-4344-8fe9-da3fa4e571a4-y58bgib.webp",
-   "published": "2026-12-23T10:18:55Z",
    "likes": 0,
    "hi_src": "gemini"
   }
