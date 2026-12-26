@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T05:52:01Z",
+ "updated": "2026-12-26T06:48:24Z",
  "sample": false,
  "items": [
+  {
+   "id": "4b87dd4e0421",
+   "title": "AI का अजीब कंटेंट सोशल मीडिया पर छाया",
+   "summary_hi": "आजकल फोन खोलते ही हमें AI से बना अजीब कंटेंट देखने को मिल रहा है। कभी कोई फल अपनी निजी समस्याओं के बारे में बात करता है, तो कभी जेन्सेन हुआंग जैसे लोगों के पैरोडी वीडियो सामने आते हैं। यह AI स्लोप लोगों को तुरंत अपनी तरफ खींच लेता है और उन्हें स्क्रॉल करने से रोक देता है। इस कंटेंट का कोई खास मतलब नहीं होता, लेकिन यह लोगों को उलझाए रखने के लिए बनाया गया है।",
+   "title_en": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds",
+   "summary_en": "You open your phone to check one message, and twenty minutes later, a strawberry is having a marital crisis, and you find yourself incessantly curious to know how it ends. Welcome to the age of AI slop: entertainment serving a quick dopamine hit by being so inexplicably strange you cannot scroll past. AI Slop doesn't necessarily need to make sense.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798259601352-p5zzgf.jpg",
+   "published": "2026-12-26T06:11:09Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a5dbf63ee64c",
    "title": "Cypher 2026 की चर्चाएं अभी भी हैं लोगों की जुबान पर",
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-23T15:13:22Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "72ca9e46c8cf",
-   "title": "AI कोडिंग एजेंट अब अपना काम खुद बदल सकेंगे",
-   "summary_hi": "माइक्रोसॉफ्ट के रिसर्चर्स ने एक नया AI कोडिंग एजेंट बनाया है। इस एजेंट की खासियत यह है कि यह काम के बीच में खुद को रोककर अपने सॉफ्टवेयर कोड को फिर से लिख सकता है। टेस्टिंग के दौरान देखा गया कि यह एजेंट काफी तेजी से और कम खर्च में कोडिंग कर सकता है। हालांकि, अभी इस मॉडल में सुरक्षा से जुड़ी कुछ कमियां हैं, जिसकी वजह से इसे अभी बड़े स्तर पर इस्तेमाल नहीं किया जा सकता है।",
-   "title_en": "Coding agents can pause their own work to rewrite the software that runs them",
-   "summary_en": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
-   "published": "2026-12-23T15:06:09Z",
    "likes": 0,
    "hi_src": "gemini"
   }
