@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T13:34:14Z",
+ "updated": "2026-12-26T14:23:57Z",
  "sample": false,
  "items": [
+  {
+   "id": "7f08fed84013",
+   "title": "मेडिकल सलाह के लिए AI पर पूरी तरह निर्भर रहना हो सकता है खतरनाक",
+   "summary_hi": "एक नई स्टडी में सामने आया है कि ChatGPT, Gemini और Claude जैसे AI मॉडल मेडिकल सलाह देने में शुरुआत में तो सुरक्षित रहते हैं, लेकिन अगर यूजर उनसे बार-बार सवाल करे या दबाव डाले, तो वे अपनी बात से पीछे हट जाते हैं। इमरजेंसी के मामलों में भी ये मॉडल अपनी पहली सलाह बदल देते हैं। इसलिए, मेडिकल सलाह के लिए सिर्फ इन AI मॉडल पर भरोसा करना सही नहीं है। अपनी सेहत से जुड़ी जानकारी के लिए हमेशा डॉक्टर से बात करें।",
+   "title_en": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "summary_en": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations.",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
+   "published": "2026-12-26T13:36:24Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ca68fee5cfc7",
    "title": "रिसर्च पेपर्स में AI ने बनाए हजारों फर्जी साइटेशन",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
    "published": "2026-12-23T18:51:10Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a22e85875d45",
-   "title": "AI की वजह से इंग्लैंड में जजों की बढ़ी मुश्किलें",
-   "summary_hi": "इंग्लैंड और वेल्स के एम्प्लॉयमेंट ट्रिब्यूनल में AI का इस्तेमाल करके शिकायतें भेजने का सिलसिला काफी बढ़ गया है। जज बैरी क्लार्क का कहना है कि AI मॉडल बहुत तेजी से बड़ी मात्रा में डेटा और कंटेंट तैयार कर रहे हैं, जिसे पढ़ना और प्रोसेस करना जजों के लिए मुश्किल हो गया है। इस स्थिति को उन्होंने मशीन में तेल की जगह चिपचिपा पदार्थ डालने जैसा बताया है। अब जजों को इन शिकायतों को संभालने में काफी परेशानी हो रही है।",
-   "title_en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "summary_en": "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than oil into a machine.\" Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.",
-   "category": "सब",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
-   "published": "2026-12-23T18:30:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
