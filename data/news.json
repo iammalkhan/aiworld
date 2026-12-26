@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-25T23:42:30Z",
+ "updated": "2026-12-26T00:41:17Z",
  "sample": false,
  "items": [
+  {
+   "id": "76f29a6eb12a",
+   "title": "डेवलपर्स के लिए AIM के खास AI वर्कशॉप्स",
+   "summary_hi": "AIM कंपनी अक्सर ब्रांड्स के लिए छोटे और प्राइवेट इवेंट्स करती है, लेकिन डेवलपर्स के लिए होने वाले इवेंट्स बिल्कुल अलग हैं। ये इवेंट्स सबके लिए खुले होते हैं और इनमें कोडिंग करने वाले लोग शामिल होते हैं। साल 2026 में AIM ने टेक्नोलॉजी ब्रांड्स के लिए कई वर्कशॉप्स आयोजित की थीं। इन इवेंट्स की जानकारी aim.media पर दी गई थी। डेवलपर्स के बीच इन वर्कशॉप्स को लेकर काफी उत्साह देखा गया और बड़ी संख्या में लोगों ने इसमें हिस्सा लिया।",
+   "title_en": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+   "summary_en": "Most of the events AIM runs for brands are small and private. Developer events are the exception. They are open, publicly listed and built to fill a room with people who write code, which makes them the one part of AIM 's custom events business where the numbers can be reported in full. In 2026, AIM ran a series of developer-facing events for technology brands, listed on aim.media .",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-customevents-developers.jpg",
+   "published": "2026-12-25T23:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "a8120882957d",
+   "title": "AI की दुनिया में 'पेस-क्विटिंग' का नया ट्रेंड",
+   "summary_hi": "आजकल AI रिसर्चर्स के बीच 'पेस-क्विटिंग' का चलन काफी बढ़ गया है। इसका मतलब है कि वे AI डेवलपमेंट की तेज रफ्तार से परेशान होकर काम छोड़ रहे हैं। उन्हें डर है कि सेफ्टी के मुकाबले AI का विकास बहुत तेजी से हो रहा है। इस वजह से अब AI के लिए सख्त नियम बनाने की मांग उठ रही है। यह बदलाव आने वाले समय में सुपरइंटेलिजेंस की रेस को पूरी तरह बदल सकता है और नई चुनौतियां खड़ी कर सकता है।",
+   "title_en": "2026 was the year AI pace-quitting became a thing",
+   "summary_en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. 2026 was the year AI pace-quitting became a thing Rebecca Bellan 3:25 PM PST · December 25, 2026 In 2026, a new breed of AI whistleblower emerged.",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+   "published": "2026-12-25T23:25:29Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "8544511bf901",
    "title": "FlashCUA: कंप्यूटर चलाने के लिए नया ओपन-सोर्स AI टूल",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-23T14:03:21Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6ec7e19a8311",
-   "title": "मेटा के स्मार्ट ग्लासेस की प्राइवेसी को लेकर नया दावा",
-   "summary_hi": "मेटा के एक स्पोक्सपर्सन ने दावा किया है कि कंपनी के स्मार्ट ग्लासेस में सालों से एक खास प्राइवेसी फीचर मौजूद है। इस फीचर का काम स्मार्ट ग्लासेस से डेटा कंपनी के सर्वर्स पर जाने से पहले ही लोगों के चेहरों और आसपास की आवाजों को ऑटोमैटिकली छुपाना है। कंपनी का कहना है कि इससे उनके पास पहुंचने वाले पर्सनल डेटा की मात्रा काफी कम हो जाती है। यह जानकारी प्राइवेसी को लेकर चिंता जताने वाले लोगों के लिए दी गई है।",
-   "title_en": "Meta is glasslighting me on smart glasses privacy",
-   "summary_en": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-23T12:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "36a7dc4a7a38",
-   "title": "शंघाई में छोटे बिजनेस को AI इस्तेमाल के लिए मिलेगी सब्सिडी",
-   "summary_hi": "शंघाई सरकार अब छोटे बिजनेस को AI टोकन इस्तेमाल करने के लिए हर महीने सब्सिडी दे रही है। इसके लिए कंपनियों को कोई अलग से एप्लीकेशन नहीं देनी होगी, बल्कि क्लाउड प्लेटफॉर्म के जरिए यह सुविधा अपने आप मिल जाएगी। साथ ही, शहर में AI एजेंट्स की एक लाइब्रेरी भी बनाई जा रही है। सरकार का मकसद है कि सरकारी एजेंसियां भी इन कंपनियों के बनाए हुए AI प्रोडक्ट्स का इस्तेमाल करें ताकि इस टेक्नोलॉजी को बढ़ावा मिल सके।",
-   "title_en": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-   "summary_en": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png",
-   "published": "2026-12-23T12:10:16Z",
    "likes": 0,
    "hi_src": "gemini"
   }
