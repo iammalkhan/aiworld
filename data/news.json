@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T12:18:26Z",
+ "updated": "2026-12-26T13:34:14Z",
  "sample": false,
  "items": [
+  {
+   "id": "ca68fee5cfc7",
+   "title": "रिसर्च पेपर्स में AI ने बनाए हजारों फर्जी साइटेशन",
+   "summary_hi": "हाल ही में एक स्टडी में सामने आया है कि पिछले साल रिसर्च पेपर्स में AI मॉडल ने बहुत सारे फर्जी साइटेशन तैयार किए हैं। हैरानी की बात यह है कि पीयर रिव्यू के दौरान भी इनमें से लगभग आधे पकड़े नहीं जा सके। यह समस्या उन रिसर्च फील्ड्स में ज्यादा देखी गई है जो AI से जुड़े हैं और जहां छोटी टीमें काम करती हैं। एक्सपर्ट्स का कहना है कि रिसर्च की क्वालिटी और भरोसे के लिए यह एक बड़ी चुनौती है।",
+   "title_en": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "summary_en": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
+   "published": "2026-12-26T11:32:50Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "fa26d50002c1",
    "title": "AI की दुनिया में 2026 के बड़े बदलाव",
@@ -825,20 +839,6 @@
    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
    "published": "2026-12-23T18:30:32Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f5c85fb931b0",
-   "title": "Palo Alto Networks खरीदेगी Terra Security",
-   "summary_hi": "साइबर सिक्योरिटी कंपनी Palo Alto Networks ने इजरायली स्टार्टअप Terra Security को खरीदने का ऐलान किया है। यह कंपनी ऐसे प्रोडक्ट्स बनाती है जो AI एजेंट्स और इंसानों की मदद से साइबर हमलों को सिमुलेट करते हैं। इससे कंपनियों को अपने नेटवर्क और वेब ऐप्स की कमियां पहले ही पता चल जाती हैं। इस डील का मकसद संगठनों को AI अटैकर्स से बचाना है ताकि वे सुरक्षा खामियों का फायदा न उठा सकें।",
-   "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "summary_en": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them. Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million. Terra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
-   "published": "2026-12-23T18:12:10Z",
    "likes": 0,
    "hi_src": "gemini"
   }
