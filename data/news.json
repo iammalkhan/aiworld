@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T11:41:41Z",
+ "updated": "2026-12-26T12:18:26Z",
  "sample": false,
  "items": [
+  {
+   "id": "fa26d50002c1",
+   "title": "AI की दुनिया में 2026 के बड़े बदलाव",
+   "summary_hi": "साल 2025 में लोग सिर्फ यह सोचते थे कि कौन सा AI मॉडल इस्तेमाल करना है, लेकिन अब 2026 में सवाल बदल गया है। अब लोग यह देख रहे हैं कि मॉडल के साथ और क्या चीजें जरूरी हैं। GitHub पर अब AI एजेंट्स का इस्तेमाल काफी बढ़ गया है। इसके अलावा, ओपन-वेट मॉडल्स का इस्तेमाल भी काफी ज्यादा हो रहा है। साथ ही, Lean कम्युनिटी ने गणित की एक बड़ी थ्योरी को साबित करने में भी कामयाबी हासिल की है।",
+   "title_en": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+   "summary_en": "In 2025, the big question was which AI model to use. In 2026, the question changed. Which parts do you need around, under and instead of that model? The numbers show the shift. On GitHub, agents now start more than 40% of pull requests , up from 17% in March. On OpenRouter, open-weight models handle 78% of tokens . In November, a proof of the Riemann Hypothesis was certified by the Lean community .",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
+   "published": "2026-12-26T11:16:24Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f3b0f44b8aff",
    "title": "Alibaba का नया AI मॉडल अब किसी की भी आवाज में गा सकता है",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
    "published": "2026-12-23T18:12:10Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "1ba380494426",
-   "title": "2027 में और बढ़ सकती है चिप की कमी",
-   "summary_hi": "अमेरिका द्वारा चीन पर कड़े एक्सपोर्ट कंट्रोल लगाने के बाद अब ट्रेड वॉर का खतरा बढ़ गया है। रिपोर्ट के मुताबिक, अगर चीन भी जवाबी कार्रवाई करते हुए एक्सपोर्ट पर बैन लगाता है, तो अमेरिका को जरूरी रेयर अर्थ और चिप बनाने वाले इक्विपमेंट मिलना बंद हो सकते हैं। इससे पूरी दुनिया में चिप प्रोडक्शन धीमा हो सकता है और चिप की कमी और ज्यादा गंभीर हो सकती है। इस स्थिति से ग्लोबल मार्केट पर बुरा असर पड़ने की आशंका है।",
-   "title_en": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "summary_en": "After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported . If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.",
-   "category": "सेफ्टी",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-   "published": "2026-12-23T17:22:03Z",
    "likes": 0,
    "hi_src": "gemini"
   }
