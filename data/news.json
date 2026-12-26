@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T02:57:33Z",
+ "updated": "2026-12-26T03:51:53Z",
  "sample": false,
  "items": [
+  {
+   "id": "a5dbf63ee64c",
+   "title": "Cypher 2026 की चर्चाएं अभी भी हैं लोगों की जुबान पर",
+   "summary_hi": "बेंगलुरु में हुए Cypher 2026 इवेंट को खत्म हुए दो महीने हो चुके हैं, लेकिन वहां की कुछ बातें अभी भी लोगों को याद हैं। आमतौर पर कॉन्फ्रेंस खत्म होने के बाद लोग बातें भूल जाते हैं, पर इस इवेंट के कुछ खास सेशन अभी भी चर्चा में हैं। इवेंट में कई सेशन हुए थे जिनमें से ज्यादातर को रिकॉर्ड किया गया था। AIM की रिपोर्ट के मुताबिक, वहां कही गई कुछ बातें आज भी काफी महत्वपूर्ण मानी जा रही हैं।",
+   "title_en": "The Cypher 2026 Talks People Still Quote, Two Months On",
+   "summary_en": "Most conference lines are forgotten by the time the badges are recycled. A few survive. Two months after Cypher 2026 closed at KTPO in Bengaluru, a handful of lines from its three stages still deserve a repeat. Every quote below is taken from AIM 's own reporting of the talk, linked alongside it. Of the 114 sessions on the Cypher 2026 schedule , 93 were recorded.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-cypher-quotes.webp",
+   "published": "2026-12-26T01:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "76f29a6eb12a",
    "title": "डेवलपर्स के लिए AIM के खास AI वर्कशॉप्स",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
    "published": "2026-12-23T15:06:09Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "52e902b33b11",
-   "title": "Friend AI पेंडेंट की कीमत अब बहुत ज्यादा है",
-   "summary_hi": "Friend नाम की कंपनी ने अपना AI पेंडेंट लॉन्च किया है, जो दोस्ती का अहसास देने का दावा करता है। इस कंपनी ने न्यूयॉर्क सबवे में अपने विज्ञापन लगाने के लिए काफी चर्चा बटोरी थी। अब यह कंपनी अपने इस AI डिवाइस के लिए बहुत महंगी सब्सक्रिप्शन फीस ले रही है। बाजार में मौजूद दूसरे AI मॉडल्स के मुकाबले यह डिवाइस काफी महंगा साबित हो रहा है। कंपनी का यह नया कदम लोगों के बीच चर्चा का विषय बना हुआ है।",
-   "title_en": "Friend’s AI pendant is now $999 per month",
-   "summary_en": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
-   "category": "कंपनियां",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-23T14:03:21Z",
    "likes": 0,
    "hi_src": "gemini"
   }
