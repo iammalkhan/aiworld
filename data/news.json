@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T10:43:14Z",
+ "updated": "2026-12-26T11:41:41Z",
  "sample": false,
  "items": [
+  {
+   "id": "f3b0f44b8aff",
+   "title": "Alibaba का नया AI मॉडल अब किसी की भी आवाज में गा सकता है",
+   "summary_hi": "Alibaba ने अपना नया AI म्यूजिक मॉडल HappyShrimp 2.0 लॉन्च किया है। यह मॉडल किसी भी सिंगर की आवाज और उनके बोलने के लहजे को आसानी से कॉपी कर सकता है। इसके लिए बस एक रेफरेंस रिकॉर्डिंग की जरूरत होती है। यह AI मॉडल गाने बनाने में सक्षम है। कंपनी का कहना है कि यह टेक्नोलॉजी काफी एडवांस है और अब म्यूजिक बनाना और भी आसान हो गया है। यह नया अपडेट AI की दुनिया में एक बड़ा कदम है।",
+   "title_en": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "summary_en": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder . Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long.",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+   "published": "2026-12-26T10:19:36Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cca13ec83181",
    "title": "अब आपको अपना फोन ज्यादा बार अपडेट करना पड़ेगा",
@@ -825,20 +839,6 @@
    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
    "published": "2026-12-23T17:22:03Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c400439ee7c4",
-   "title": "बॉर्डर पर हुई मौतों से जुड़ा डेटा अब सबके लिए उपलब्ध",
-   "summary_hi": "अमेरिका-मेक्सिको बॉर्डर पर एडवांस सर्विलांस टेक्नोलॉजी के बावजूद हो रही मौतों को लेकर एक बड़ी जांच की गई थी। इस जांच के दौरान काफी डेटा इकट्ठा किया गया था। अब MIT टेक्नोलॉजी रिव्यू इस डेटा को सबके लिए ओपन कर रहा है ताकि दूसरे लोग भी इसका इस्तेमाल कर सकें। कंपनी का मानना है कि यह जानकारी फॉरेंसिक एक्सपर्ट्स और इमिग्रेशन पॉलिसी पर काम करने वाले लोगों के लिए काफी मददगार साबित होगी। इससे रिसर्चर्स को आगे काम करने में मदद मिलेगी।",
-   "title_en": "See the data behind our investigation of deaths at the border",
-   "summary_en": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.",
-   "category": "सेफ्टी",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-   "published": "2026-12-23T17:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
