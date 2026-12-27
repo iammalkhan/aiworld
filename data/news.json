@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T00:43:07Z",
+ "updated": "2026-12-27T02:13:18Z",
  "sample": false,
  "items": [
+  {
+   "id": "74860b9243ee",
+   "title": "इंडियन डेवलपर्स कैसे बना रहे हैं AI ऐप्स",
+   "summary_hi": "कोड किचन ऑडिशन में हिस्सा लेने वाले डेवलपर्स को एक छोटा डिजाइन तैयार करना था। इसमें उन्हें यह बताना था कि उनका ऐप किसके लिए है और वह कैसे काम करेगा। डेवलपर्स को यह भी स्पष्ट करना था कि वे कौन सा AI मॉडल, डेटा प्रोडक्ट और होस्टिंग इस्तेमाल करेंगे। साथ ही, उन्होंने यह भी बताया कि उन्होंने खास डेटा प्रोडक्ट क्यों चुना और वे साइन-इन, प्राइवेसी और स्केल जैसी चीजों को कैसे मैनेज करेंगे।",
+   "title_en": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+   "summary_en": "Every Code Kitchen audition began with a short design. Entrants had under 200 words to say who their app was for, how it worked end to end, which AI model, data product and hosting they would use, why they chose that data product, and how they would handle sign-in, privacy and scale.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1782995811029-l34sxh.webp",
+   "published": "2026-12-27T01:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1088c21ad796",
    "title": "नॉर्थ कोरिया के हैकर्स अब AI का इस्तेमाल कर रहे हैं",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/most-read-aim-stories-of-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767022971640-ef3d724c-7b87-4cb6-93eb-b1a96d0ceb1e-cv9g6j.webp",
    "published": "2026-12-24T02:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3f48f25ffa74",
-   "title": "AI और टेक्नोलॉजी के लिए लंबी वीडियो ज्यादा पसंद की गई",
-   "summary_hi": "YouTube पर वीडियो बनाने वाली टीम के सामने हमेशा यह सवाल होता है कि शॉर्ट्स बनाएं या लंबी वीडियो। साल 2026 में AIM नेटवर्क ने अपने डेटा के जरिए इसका जवाब ढूंढ लिया है। भारत में AI और टेक्नोलॉजी फॉलो करने वाले दर्शकों ने शॉर्ट्स के मुकाबले चार मिनट के एक्सप्लेनर वीडियो को ज्यादा पसंद किया है। जनवरी से दिसंबर के बीच चैनल ने हजारों वीडियो पब्लिश किए, जिससे यह साफ हो गया कि दर्शक जानकारी वाली लंबी वीडियो देखना चाहते हैं।",
-   "title_en": "Tech Audiences Chose 4-Minute Explainers Over Shorts in 2026",
-   "summary_en": "Every media team that publishes on YouTube faces the same question. Should the next hour of editing go into a 45-second Short, a five-minute explainer or a 40-minute conversation? In 2026, AIM Network, AIM's YouTube channel, published enough of each to provide a data-led answer for one audience: people who follow AI and technology in India. Between January 1 and December 7, the channel published 2,893 videos.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-highlights/short-vs-long-video-what-tech-audiences-watched-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-aimvideo-short-vs-long.jpg",
-   "published": "2026-12-24T00:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
