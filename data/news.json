@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T09:47:00Z",
+ "updated": "2026-12-27T10:51:10Z",
  "sample": false,
  "items": [
+  {
+   "id": "2b8a3daa8fee",
+   "title": "Pangram का AI डिटेक्टर कितना भरोसेमंद है?",
+   "summary_hi": "हालिया टेस्टिंग में पता चला है कि Pangram का AI डिटेक्टर पूरी तरह भरोसेमंद नहीं है। एक एडिटर ने पाया कि उनके खुद के लिखे और एडिट किए हुए टेक्स्ट को भी इस टूल ने AI जनरेटेड बता दिया। वहीं दूसरी तरफ, ChatGPT से लिखा गया टेक्स्ट इसे इंसान का लिखा हुआ लगा। जो स्कूल या न्यूज़ कंपनियां AI को पकड़ने के लिए सिर्फ इस टूल पर निर्भर हैं, उन्हें अपने इस तरीके को बदलने की जरूरत है।",
+   "title_en": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "summary_en": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach.",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "published": "2026-12-27T09:50:42Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cf5dea56fd34",
    "title": "2026 के बेस्ट AI कोड रिव्यू टूल्स: Cubic, Copilot, CodeRabbit और अन्य",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-1-1-scaled.png",
    "published": "2026-12-24T06:13:54Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "fc87c0a7b932",
-   "title": "SK Hynix ने AI और चिप फंड के लिए 10 बिलियन डॉलर की घोषणा की",
-   "summary_hi": "साउथ कोरियन चिपमेकर SK Hynix ने 2027 में AI और सेमीकंडक्टर फंड के लिए 10 बिलियन डॉलर यानी 13.4 ट्रिलियन वोन देने का फैसला किया है. कंपनी ने 24 दिसंबर को रेगुलेटरी फाइलिंग में यह प्लान बताया. इससे एक दिन पहले बोर्ड ने इस इन्वेस्टमेंट को मंजूरी दी थी. इसका मकसद कंपनी को लंबे समय के AI मौकों का एक्सपोजर देना है. SK Hynix एक्सटर्नल फंड के जरिए कैश देगा, जिसकी पेमेंट क्वाटरली होगी.",
-   "title_en": "Fresh Off Record Profits, SK Hynix Opens $10 Bn AI and Chip Fund",
-   "summary_en": "South Korean chipmaker SK Hynix will commit $10 billion, or 13.4 trillion won, to an AI and semiconductor fund in 2027. The company disclosed the plan in a regulatory filing on December 24, after its board approved the investment the day before. It aims to give the company exposure to long-term AI opportunities . SK Hynix will contribute cash through an external fund, with quarterly payments after the fund is established.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1794825654846-6xm3sc.webp",
-   "published": "2026-12-24T06:04:38Z",
    "likes": 0,
    "hi_src": "gemini"
   }
