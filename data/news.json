@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T22:15:14Z",
+ "updated": "2026-12-27T23:16:41Z",
  "sample": false,
  "items": [
+  {
+   "id": "9c96e181c491",
+   "title": "ट्रंप की रिपब्लिकन पार्टी को चेतावनी, चिप एक्सपोर्ट बिल से ताइवान पर हमले का खतरा",
+   "summary_hi": "पूर्व राष्ट्रपति डोनाल्ड ट्रंप ने रिपब्लिकन पार्टी के नेताओं को एक संदेश भेजा है। इसमें उन्होंने चिप एक्सपोर्ट कंट्रोल से जुड़े नए बिल को लेकर चेतावनी दी है। ट्रंप का कहना है कि अगर ये नियम लागू होते हैं, तो ताइवान पर हमला होना तय हो सकता है। उन्होंने यह भी कहा कि इस स्थिति की वजह से दुनिया तीसरे विश्व युद्ध की तरफ बढ़ सकती है। ट्रंप की यह चेतावनी इस बिल के भविष्य को लेकर काफी गंभीर मानी जा रही है।",
+   "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "summary_en": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\" A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+   "published": "2026-12-27T22:15:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ad0480fa3fb3",
    "title": "2026 में वॉइस AI तकनीक में आए बड़े बदलाव",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
    "published": "2026-12-24T11:23:16Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ea0435ff4917",
-   "title": "AI कंटेंट के दीवाने हुए लोग",
-   "summary_hi": "आजकल इंटरनेट पर AI से बने मीम्स और वीडियो का क्रेज काफी बढ़ गया है। पहले जो लोग AI को लेकर काफी शक में थे, अब वे भी इस टेक्नोलॉजी के दीवाने हो गए हैं। लोग अब सोशल मीडिया पर इन फेक कंटेंट को खूब पसंद कर रहे हैं। यह बदलाव हमारी पूरी संस्कृति पर बड़ा असर डाल रहा है। अब देखना यह है कि भविष्य में AI का यह बढ़ता प्रभाव हमारे समाज और इंटरनेट की दुनिया को किस दिशा में ले जाएगा।",
-   "title_en": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "summary_en": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-   "published": "2026-12-24T11:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
