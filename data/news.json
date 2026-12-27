@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-27T21:21:59Z",
+ "updated": "2026-12-27T22:15:14Z",
  "sample": false,
  "items": [
+  {
+   "id": "ad0480fa3fb3",
+   "title": "2026 में वॉइस AI तकनीक में आए बड़े बदलाव",
+   "summary_hi": "पहले सॉफ्टवेयर से बात करते समय हमें रुकना पड़ता था, लेकिन 2026 में यह पूरी तरह बदल गया है। अब नए वॉइस मॉडल आपकी बात सुनते हुए ही जवाब दे सकते हैं और काम भी कर सकते हैं। लोग इस नई तकनीक का काफी इस्तेमाल कर रहे हैं। OpenAI के अनुसार, ChatGPT के वॉइस और डिक्टेशन फीचर का उपयोग करने वाले लोगों की संख्या में काफी बढ़ोतरी हुई है। हालांकि, बिजनेस अभी भी इस तकनीक को अपनाने की शुरुआत कर रहे हैं।",
+   "title_en": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+   "summary_en": "For years, talking to software meant waiting your turn. You spoke, it paused, it answered. In 2026, that changed. The best voice models now listen while they talk, and some act while you are still speaking. People noticed. OpenAI says 250 million people use ChatGPT voice or dictation each week, up from 150 million in July. Businesses are earlier in the curve.",
+   "category": "कंपनियां",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
+   "published": "2026-12-27T21:30:22Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "8e170930ce66",
+   "title": "Google ने Gemini AI के लिए नए सेफ्टी फीचर्स पेश किए",
+   "summary_hi": "Google ने अपने लेटेस्ट Gemini AI मॉडल को लेकर एक बड़ा कदम उठाया है। कंपनी का कहना है कि वे ऐसे नए गार्डरेल्स जोड़ रहे हैं, जिससे AI का इस्तेमाल करके ऑनलाइन एन्क्रिप्शन या क्रिप्टोग्राफी को कमजोर न किया जा सके। अक्सर टेक कंपनियां सुरक्षा के लिए अपने AI मॉडल की क्षमताओं पर पाबंदी लगाती हैं। यह फैसला ऑनलाइन सुरक्षा को लेकर बढ़ती चिंताओं को देखते हुए लिया गया है ताकि कोई भी गलत तरीके से डेटा सुरक्षा से खिलवाड़ न कर सके।",
+   "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary_en": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha 11:32 AM PST · December 27, 2026 Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.",
+   "category": "सेफ्टी",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+   "published": "2026-12-27T19:32:22Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ee8c86c5cccd",
    "title": "Google Gemini के लिए नए सुरक्षा फीचर्स लाया है",
@@ -811,34 +839,6 @@
    "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
    "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
    "published": "2026-12-24T11:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f3478768fd79",
-   "title": "सिलिकॉन वैली में एआई को लेकर आध्यात्मिक बहस",
-   "summary_hi": "सिलिकॉन वैली की टेक कंपनियों में काम करने वाले लोग अब एआई के खतरों को लेकर काफी गंभीर हो गए हैं। आजकल वहां पोप के संदेशों को सुनने के लिए खास कार्यक्रम आयोजित किए जा रहे हैं। इन कार्यक्रमों में पोप के उस लेख को पढ़ा जाता है जिसमें एआई से जुड़ी चुनौतियों के बारे में बताया गया है। ऐसा लगता है कि टेक जगत के लोग अब एआई के दौर में कुछ बड़ा और आध्यात्मिक ढूंढने की कोशिश कर रहे हैं।",
-   "title_en": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-   "summary_en": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-   "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-   "published": "2026-12-24T11:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ed1a562f5685",
-   "title": "Coforge ने बैंकों के लिए नया AI टूल लॉन्च किया",
-   "summary_hi": "Coforge ने बैंकिंग और फाइनेंशियल सर्विसेज के लिए Lexicon नाम का एक नया AI प्लेटफॉर्म लॉन्च किया है। यह टूल बैंकों को उनके काम के हिसाब से सही डेटा और जानकारी देने में मदद करेगा। इसमें इंडस्ट्री के नियम, सरकारी गाइडलाइन्स और बैंक का अपना बिजनेस डेटा शामिल है। यह प्लेटफॉर्म एक खास नॉलेज ग्राफ का इस्तेमाल करता है ताकि AI मॉडल बैंकों की जरूरतों को बेहतर तरीके से समझ सकें और सही जानकारी दे सकें।",
-   "title_en": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
-   "summary_en": "Coforge has launched Lexicon, an enterprise knowledge layer for banking and financial services that combines industry standards, regulatory requirements, and institution-specific business knowledge to provide context for AI applications. The platform uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology. It also incorporates applicable regulations and individual institutions' business knowledge.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1793696010041-i69m.webp",
-   "published": "2026-12-24T10:54:48Z",
    "likes": 0,
    "hi_src": "gemini"
   }
