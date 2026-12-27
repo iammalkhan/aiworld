@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T08:00:45Z",
+ "updated": "2026-12-27T08:51:52Z",
  "sample": false,
  "items": [
+  {
+   "id": "cf5dea56fd34",
+   "title": "2026 के बेस्ट AI कोड रिव्यू टूल्स: Cubic, Copilot, CodeRabbit और अन्य",
+   "summary_hi": "सही AI कोड रिव्यू टूल चुनना मुश्किल है, क्योंकि ज्यादातर वेंडर्स वही बेंचमार्क पब्लिश करते हैं जिनमें वे जीतते हैं. इसीलिए वेंडर स्कोर्स को हटाकर 9 टूल्स को 2 सेम इंडिपेंडेंट टेस्ट्स पर रैंक किया गया. इसमें Cubic पहले नंबर पर है, जिसके बाद GitHub Copilot और CodeRabbit आते हैं. Cubic ओवरऑल नंबर 1 है और दोनों टेस्ट्स के टॉप 3 में आने वाला अकेला टूल है. नीचे सभी टूल्स की रैंकिंग, स्ट्रेंथ, प्राइस और लिमिट्स मिलेंगी.",
+   "title_en": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+   "summary_en": "Choosing an AI code review tool is hard because most vendors publish a benchmark that they win. So we set vendor scores aside and ranked 9 tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit. Below you will find the full ranking, then the strengths, price and limits of each tool. Key Takeaways Cubic is #1 overall, and the only tool in the top 3 of both tests.",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-2-scaled.png",
+   "published": "2026-12-27T06:28:19Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2b1e9dcd60c5",
    "title": "Orion: एक नया पावरफुल ऑप्टिमाइजेशन सॉफ्टवेयर",
@@ -13,6 +27,20 @@
    "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-1-scaled.png",
    "published": "2026-12-27T05:43:54Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "566673d53822",
+   "title": "AI का बदलता सफर: भारत में तकनीक का नया दौर",
+   "summary_hi": "पिछले एक साल में AI ने काफी तरक्की की है और अब यह हमारी रोजमर्रा की जिंदगी को बेहतर बनाने में मदद कर रहा है। AIM ने अपनी रिपोर्ट में बताया है कि कैसे यह तकनीक लोगों के जीवन को बदल रही है। चाहे इसे बनाने वाले डेवलपर्स हों या आम लोग, हर कोई इस बदलाव का सामना कर रहा है। यह तकनीक अब असल दुनिया की चुनौतियों के बीच अपनी असली परीक्षा दे रही है।",
+   "title_en": "The Best of AIM 2026: 25 Stories on India’s AI, Space, and Tech Turning Points",
+   "summary_en": "Over the past 12 months, AI has truly shed its training wheels and is now capable enough to optimise even the most efficient aspects of our lives. But a technology—any technology—faces its truest test when it enters the wider, messy world that we live in. At AIM, we reported stories from the ground on how AI is improving—and disrupting—the lives of both the people developing it and those forced to confront the change.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798212710218-dig5lf.jpg",
+   "published": "2026-12-27T05:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/sk-hynix-to-route-10-bn-into-ai-semiconductor-investments",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1794825654846-6xm3sc.webp",
    "published": "2026-12-24T06:04:38Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f17b94aa5b70",
-   "title": "भारत में डेटा सेंटर की क्षमता तेजी से बढ़ रही है",
-   "summary_hi": "सरकार ने संसद में बताया है कि पिछले कुछ सालों में भारत में डेटा सेंटर की क्षमता में काफी बढ़ोतरी हुई है। सरकार के मुताबिक, डिजिटल इंफ्रास्ट्रक्चर के लिए ये सेंटर बहुत जरूरी हैं। आजकल AI और नए मॉडल्स के बढ़ते इस्तेमाल की वजह से इन सेंटर्स की डिमांड और भी ज्यादा बढ़ गई है। आने वाले समय में देश में डेटा सेंटर्स की संख्या और क्षमता में और भी बड़ा उछाल देखने को मिल सकता है।",
-   "title_en": "India’s Data Centre Capacity Set to Hit 26 GW by 2032—Double Earlier Govt Estimates",
-   "summary_en": "India's installed data centre capacity has grown nearly five-fold in the last six years to around 1,800 MW, from 375 MW in 2020, the government told Parliament on December 23. In a written response to a question, Minister of State for Electronics and Information Technology Jitin Prasada said data centres are a key part of India's digital infrastructure, with artificial intelligence (AI) further driving demand for such facilities.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769115808572-470a7786-b099-4e41-bb1e-bfc3a219baa3-80b29o.webp",
-   "published": "2026-12-24T05:56:20Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "5adc27d6c0c8",
-   "title": "इंडिया के डेवलपर्स का AI को लेकर नया ट्रेंड",
-   "summary_hi": "हाल ही में हुए कोडिंग रियलिटी शो 'कोड किचन' में इंडिया के डेवलपर्स ने हिस्सा लिया। इस शो में डेवलपर्स को तीन अलग-अलग प्रॉब्लम स्टेटमेंट दिए गए थे और उन्हें यह बताना था कि वे AI का इस्तेमाल करके इसे कैसे बनाएंगे। सितंबर तक बड़ी संख्या में डेवलपर्स ने अपने अप्रोच नोट्स सबमिट किए। इन एंट्रीज से यह साफ पता चलता है कि आज के युवा डेवलपर्स AI के साथ क्या कुछ नया और खास बनाना चाहते हैं।",
-   "title_en": "India's Developers Picked the Code Reviewer Over the Pitch Deck in 2026",
-   "summary_en": "When Code Kitchen , AIM's coding reality show, opened its auditions in July, it asked developers to pick one of three problem statements and explain, in under 200 words, how they would build it. By the time the last entry arrived on September 21, 1,316 developers had filed 1,358 approach notes. Their choices say a good deal about what young developers in India want to build with AI.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1777551127489-wf18gc.webp",
-   "published": "2026-12-24T02:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
