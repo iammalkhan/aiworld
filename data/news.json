@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T20:27:29Z",
+ "updated": "2026-12-28T21:23:46Z",
  "sample": false,
  "items": [
+  {
+   "id": "c7432ebaf234",
+   "title": "AI स्टार्टअप्स के लिए जरूरी सबक",
+   "summary_hi": "आजकल OpenAI और Anthropic जैसी बड़ी कंपनियां नए मार्केट्स में तेजी से फैल रही हैं। ऐसे में AI स्टार्टअप शुरू करने वाले फाउंडर्स के लिए कॉम्पिटिशन बढ़ गया है। इस बढ़ते कॉम्पिटिशन के बीच साल 2027 में टिके रहने और सफलता पाने के लिए एक वेंचर कैपिटलिस्ट और दो टेक एग्जीक्यूटिव्स ने पांच खास सबक शेयर किए हैं। ये टिप्स उन लोगों के लिए बहुत काम के हैं जो अपना AI मॉडल और डेटा का काम आगे बढ़ाना चाहते हैं।",
+   "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "summary_en": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+   "published": "2026-12-28T20:33:01Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9607c7caf493",
    "title": "AI कोडिंग में बेहतर रिजल्ट के लिए सटीक निर्देश जरूरी",
@@ -279,6 +293,20 @@
    "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798441739446-gqwwh3.webp",
    "published": "2026-12-28T08:57:23Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "89a3a6fec923",
+   "title": "क्या वर्ड-गेम से AI को कंट्रोल किया जा सकता है?",
+   "summary_hi": "परप्लेक्सिटी ने फ्रंटियर AI मॉडल्स की क्षमता को मापने का एक नया तरीका पेश किया है। हालांकि, यह सुनने में जितना आसान लगता है, असल में उतना नहीं है। क्या एक वर्ड-गेम के जरिए AI को कंट्रोल में रखा जा सकता है? जब ओपन-एआई ने अपना ओ-वन मॉडल लॉन्च किया था, तो वह कोडिंग और मैथ्स की जटिल समस्याओं को सुलझाने में जीपीटी-4ओ से काफी बेहतर साबित हुआ था। अब इसी तरह के मॉडल्स की टेस्टिंग पर चर्चा तेज हो गई है।",
+   "title_en": "Can a word-guessing game keep AI under control?",
+   "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. Can a word-guessing game keep AI under control? Aditya Mehta 12:55 AM PST · December 28, 2026 When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "published": "2026-12-28T08:55:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
    "published": "2026-12-26T09:34:32Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a51ec884f9df",
-   "title": "Mistral 5 Nano की परफॉरमेंस में बड़ा सुधार",
-   "summary_hi": "Mistral कंपनी ने अपने कोडिंग एजेंट Vibe के लिए एक नया अपडेट जारी किया है। इस अपडेट के बाद Mistral 5 Nano मॉडल की परफॉरमेंस में काफी सुधार देखने को मिला है। आर्टिफिशियल एनालिसिस कोडिंग एजेंट इंडेक्स में इस मॉडल के स्कोर में बढ़त दर्ज की गई है। यह अपडेट कोडिंग से जुड़े कामों में AI की क्षमता को बेहतर बनाने में मदद करता है। कंपनी के इस कदम से डेवलपर्स को अपने काम में काफी आसानी होने की उम्मीद है।",
-   "title_en": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "summary_en": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder . An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
-   "published": "2026-12-26T09:34:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "92c6fb9e355c",
-   "title": "AI मॉडल अब बिना सोर्स कोड के बना रहे हैं पॉपुलर सॉफ्टवेयर",
-   "summary_hi": "रिसर्चर्स ने एक खास टेस्ट में 11 AI मॉडल को बिना सोर्स कोड के पॉपुलर ओपन-सोर्स सॉफ्टवेयर को क्लोन करने का काम दिया। इस दौरान Claude और GPT जैसे मॉडल्स ने कई ऐप्स को दोबारा बनाने की कोशिश की। हालांकि ये AI मॉडल अभी भी बारीकियों में गलती कर रहे हैं, लेकिन भविष्य में ये महंगे सॉफ्टवेयर सब्सक्रिप्शन का एक सस्ता विकल्प बन सकते हैं। यह तकनीक सॉफ्टवेयर बनाने के तरीके में बड़ा बदलाव ला सकती है।",
-   "title_en": "Researchers test AI agents on cloning popular open-source software without source code",
-   "summary_en": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions.",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
-   "published": "2026-12-26T08:12:33Z",
    "likes": 0,
    "hi_src": "gemini"
   }
