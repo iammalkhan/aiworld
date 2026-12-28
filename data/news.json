@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T11:07:27Z",
+ "updated": "2026-12-28T11:59:56Z",
  "sample": false,
  "items": [
+  {
+   "id": "31f965e96376",
+   "title": "क्या AI आपकी नौकरी छीन लेगा? डीपमाइंड की रिसर्च में हुआ बड़ा खुलासा",
+   "summary_hi": "गूगल डीपमाइंड के रिसर्चर्स का कहना है कि आज के AI मॉडल अकेले काम करने में तो बहुत अच्छे हैं, लेकिन एक साथ मिलकर काम करने में इन्हें काफी परेशानी होती है। इसी वजह से अभी तक AI ने इकोनॉमी को पूरी तरह नहीं बदला है। इंसान अपनी टीम के साथ मिलकर बेहतर काम कर सकते हैं, जिसे मोजेक इंटेलिजेंस कहा गया है। हालांकि, जब AI आपस में तालमेल बिठाना सीख जाएगा, तो कंपनियों और नौकरियों में बड़े बदलाव आ सकते हैं।",
+   "title_en": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "summary_en": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly.",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
+   "published": "2026-12-28T11:11:06Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "b71f5bfb1126",
+   "title": "ब्लॉक कंपनी में छंटनी का असर",
+   "summary_hi": "फिनटेक कंपनी ब्लॉक में काम करने वाले इवान उरेना-वाल्डेस को उस समय नौकरी से निकाल दिया गया जब वह एक कैंडिडेट का इंटरव्यू ले रहे थे। कंपनी के सीईओ जैक डॉर्सी ने ईमेल के जरिए बड़े पैमाने पर छंटनी की घोषणा की थी। इवान करीब चार साल से इस कंपनी के साथ जुड़े हुए थे। फरवरी 2026 में हुई इस अचानक छंटनी से पूरी कंपनी में हड़कंप मच गया और कई कर्मचारियों को अपनी नौकरी से हाथ धोना पड़ा।",
+   "title_en": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
+   "summary_en": "Ivan Ureña-Valdes was in the middle of interviewing a candidate for a data analyst position at fintech company Block when he got a ping on his phone. A colleague was asking if he was okay. The entire company was reeling from the fallout after CEO Jack Dorsey announced mass layoffs in an email. Ureña-Valdes, who had worked at the company for nearly four years, was laid off in February 2026.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798019720147-bsry7m.jpg",
+   "published": "2026-12-28T11:05:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ca56ab2e3f04",
    "title": "AI एजेंट्स और पियर रिव्यू से साइंस में स्टैटिस्टिकल तरीके हो रहे हैं स्टैंडर्ड",
@@ -27,6 +55,20 @@
    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
    "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
    "published": "2026-12-28T10:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "5f555cb43c15",
+   "title": "डिसीजन मॉडल क्या है और यह कैसे काम करता है",
+   "summary_hi": "डिसीजन मॉडल एक खास तरह का AI मॉडल है जो पहले से तय किए गए विकल्पों में से सही जवाब चुनता है। यह टेक्स्ट लिखने के बजाय हर विकल्प के लिए एक प्रोबेबिलिटी देता है। आप इसे कॉन्टेक्स्ट और सवाल देते हैं, जिसके बाद आपका सॉफ्टवेयर इन नंबर्स के आधार पर काम करता है। इस कैटेगरी की शुरुआत टाइपसेफ AI के जेव लॉन्च करने से हुई थी। इसके बाद ओपन AI, माइक्रोसॉफ्ट, गूगल और एनवीडिया जैसी कंपनियों ने भी अपने मॉडल पेश किए।",
+   "title_en": "What Is a Decision Model? How It Works, Best Models and Limits",
+   "summary_en": "A decision model is an AI model that picks from answers you define in advance. It returns a probability for each option instead of writing text. You supply the context, a question and the allowed answers. Your software then acts on the numbers. The category took shape in September 2026, when TypeSafe AI released Jev. OpenAI, Microsoft, Google, NVIDIA, Cloudflare and others followed within 3 months.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
+   "published": "2026-12-28T09:55:58Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
    "published": "2026-12-25T10:15:53Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8ff300d6f933",
-   "title": "AI डिटेक्टर्स को चकमा देने के लिए आए नए टेक्स्ट मॉडल",
-   "summary_hi": "Slashy Labs और EcoGPT ने तीन नए मॉडल के साथ AI राइटिंग की रेस को बढ़ावा दिया है. इनमें से दो मॉडल AI द्वारा जनरेटेड टेक्स्ट को रीराइट करते हैं ताकि वह इंसान का लिखा लगे. तीसरा मॉडल उन्हें पकड़ने की कोशिश करता है. EcoGPT दोनों तरफ से खेल रहा है, लेकिन किसी भी कंपनी के शानदार सक्सेस रेट की अभी तक इंडिपेंडेंटली पुष्टि नहीं की गई है. यह खबर The Decoder पर छपी थी.",
-   "title_en": "New text models aim to fool AI detectors into thinking a human wrote the text",
-   "summary_en": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
-   "published": "2026-12-25T09:20:41Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6d578a182cf6",
-   "title": "Google Deepmind के नए बेंचमार्क के मुताबिक टॉप AI एजेंट्स भी रोजमर्रा के करीब एक तिहाई टास्क मिस कर रहे हैं",
-   "summary_hi": "Google Deepmind ने MultiVerse नाम का नया बेंचमार्क पेश किया है. यह Gmail, Slack और 33 दूसरी सर्विसेज की नकल पर 12 AI मॉडल्स को रोजमर्रा के टास्क पर टेस्ट करता है. इस टेस्ट में GPT-6 Astra मॉडल करीब 70 परसेंट सफलता दर के साथ सबसे आगे रहा है. हालांकि, इसमें लगभग 30 परसेंट प्रयास फेल हो जाते हैं. ऐसा इसलिए होता है क्योंकि AI एजेंट्स काम के दौरान यूजर्स से मिसिंग जानकारी नहीं मांगते हैं.",
-   "title_en": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "summary_en": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
-   "published": "2026-12-25T08:00:10Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7731e1de1442",
-   "title": "AI की दुनिया में लीडरशिप को लेकर बड़े बदलाव",
-   "summary_hi": "पिछले कुछ सालों से AI की दुनिया में टैलेंट और लीडरशिप को लेकर काफी हलचल मची हुई है। साल 2026 इस मामले में काफी चर्चा में रहा है। इस साल NVIDIA कंपनी में बड़े बदलाव देखने को मिले। AI बूम का चेहरा माने जाने वाले जेन्सेन हुआंग ने अचानक अपनी कंपनी से इस्तीफा दे दिया था। हालांकि, हैरान करने वाली बात यह रही कि वे केवल 11 दिनों के बाद ही वापस अपनी कंपनी में लौट आए।",
-   "title_en": "Out, Back, Gone: The AI Leadership Shocks of 2026",
-   "summary_en": "Talent wars, leadership shake-ups and shock exits have run through the last four years of AI buildout, and 2026 supplied more than its share. It will be long remembered as the year NVIDIA was shaken to the top, and the year Jensen Huang, the face of the AI boom, resigned from the company he co-founded and returned to it 11 days later.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798114318130-vqys88.jpg",
-   "published": "2026-12-25T05:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
