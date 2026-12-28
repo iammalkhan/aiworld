@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T04:02:35Z",
+ "updated": "2026-12-28T05:16:03Z",
  "sample": false,
  "items": [
+  {
+   "id": "dc81bd19d603",
+   "title": "AI कंपनियों के IPO का जलवा",
+   "summary_hi": "इस साल दो बड़ी कंपनियों ने IPO के मामले में नया रिकॉर्ड बनाया है। जून में SpaceX ने इतिहास का सबसे बड़ा IPO पेश किया था। इसके पांच महीने बाद ही AI कंपनी Anthropic ने उससे भी बड़ा रिकॉर्ड बना लिया। AI के इस विकास में वेंचर कैपिटल का बहुत बड़ा हाथ रहा है। इन कंपनियों ने AI मॉडल, इंफ्रास्ट्रक्चर और इनोवेशन के लिए भारी मात्रा में फंड जुटाया है, जिससे मार्केट में AI का दबदबा साफ नजर आ रहा है।",
+   "title_en": "Three Markets, Three Playbooks: How US, China, India AI IPOs Fared in 2026",
+   "summary_en": "This year, two companies broke the exact same record. In June, SpaceX became the largest initial public offering (IPO) in history, raising $75 billion on listing. Five months later, Anthropic broke that record by raising an additional $6 billion. AI’s progress has been definitive, and much of that push came from venture capital, with funds infusing billions upon billions into innovation and iteration, supporting infrastructure and stretching valuations.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798006332452-nls7ao.jpg",
+   "published": "2026-12-28T03:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "e540bf833707",
    "title": "मशीन लर्निंग डेवलपर्स समिट अब हैदराबाद और बेंगलुरु दोनों शहरों में होगा",
@@ -825,20 +839,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-24T13:08:03Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ec3aab4dd015",
-   "title": "क्या स्पेस में बनेंगे डेटा सेंटर?",
-   "summary_hi": "आजकल हर कोई डेटा सेंटर के पास रहने से परेशान है। लोग अपने घरों के पास इन्हें नहीं चाहते, लेकिन सबको ज्यादा कंप्यूट पावर की जरूरत भी है। इस समस्या का एक अनोखा समाधान सामने आया है। अब कंपनियां डेटा सेंटर्स को अंतरिक्ष में भेजने पर विचार कर रही हैं। अगर डेटा सेंटर ऑर्बिट में होंगे, तो किसी को भी उनसे परेशानी नहीं होगी। यह आइडिया उन जगहों के लिए है जहां कोई नहीं रहता है।",
-   "title_en": "The night sky is not your server farm",
-   "summary_en": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved.",
-   "category": "मॉडल्स",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-24T12:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
