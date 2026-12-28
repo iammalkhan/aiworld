@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T16:34:01Z",
+ "updated": "2026-12-28T17:40:14Z",
  "sample": false,
  "items": [
+  {
+   "id": "aea31ecc2c9a",
+   "title": "MCP क्या है और यह कैसे काम करता है",
+   "summary_hi": "Model Context Protocol यानी MCP एक ओपन स्टैंडर्ड है जो AI ऐप्स को अलग-अलग टूल्स और डेटा से जोड़ता है। इसमें आप एक बार सिस्टम को MCP सर्वर के रूप में तैयार करते हैं और फिर कोई भी AI ऐप इसे इस्तेमाल कर सकता है। साल 2026 में इसमें काफी बदलाव आए हैं। जुलाई की नई स्पेसिफिकेशन में सेशन और हैंडशेक को हटा दिया गया है। इसलिए पुराने गाइड अब काम नहीं करते और वे गलत जानकारी दे सकते हैं।",
+   "title_en": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "summary_en": "The Model Context Protocol (MCP) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server. Any AI app that speaks MCP can then use it. MCP changed a lot in 2026. The July 28 specification removed sessions and the opening handshake. Many older guides describe a protocol that no longer works that way.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
+   "published": "2026-12-28T16:51:35Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "4489be778a72",
    "title": "2027 के रेजोल्यूशन पूरे करने में AI करेगा आपकी मदद",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
    "published": "2026-12-26T08:00:06Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4b87dd4e0421",
-   "title": "AI का अजीब कंटेंट सोशल मीडिया पर छाया",
-   "summary_hi": "आजकल फोन खोलते ही हमें AI से बना अजीब कंटेंट देखने को मिल रहा है। कभी कोई फल अपनी निजी समस्याओं के बारे में बात करता है, तो कभी जेन्सेन हुआंग जैसे लोगों के पैरोडी वीडियो सामने आते हैं। यह AI स्लोप लोगों को तुरंत अपनी तरफ खींच लेता है और उन्हें स्क्रॉल करने से रोक देता है। इस कंटेंट का कोई खास मतलब नहीं होता, लेकिन यह लोगों को उलझाए रखने के लिए बनाया गया है।",
-   "title_en": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds",
-   "summary_en": "You open your phone to check one message, and twenty minutes later, a strawberry is having a marital crisis, and you find yourself incessantly curious to know how it ends. Welcome to the age of AI slop: entertainment serving a quick dopamine hit by being so inexplicably strange you cannot scroll past. AI Slop doesn't necessarily need to make sense.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798259601352-p5zzgf.jpg",
-   "published": "2026-12-26T06:11:09Z",
    "likes": 0,
    "hi_src": "gemini"
   }
