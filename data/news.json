@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T01:55:32Z",
+ "updated": "2026-12-28T02:58:07Z",
  "sample": false,
  "items": [
+  {
+   "id": "e540bf833707",
+   "title": "मशीन लर्निंग डेवलपर्स समिट अब हैदराबाद और बेंगलुरु दोनों शहरों में होगा",
+   "summary_hi": "मशीन लर्निंग डेवलपर्स समिट यानी MLDS का नौवां एडिशन इस बार दो शहरों में आयोजित किया जा रहा है। पहले यह इवेंट सिर्फ बेंगलुरु में होता था, लेकिन अब यह हैदराबाद और बेंगलुरु दोनों जगह होगा। समिट के दौरान AI पर चर्चा होगी, साथ ही AI एक्सपो और AI अवार्ड्स का आयोजन भी किया जाएगा। हैदराबाद और बेंगलुरु में होने वाले इस दो दिवसीय इवेंट में डेवलपर्स और AI एक्सपर्ट्स हिस्सा लेंगे और लेटेस्ट टेक्नोलॉजी पर बात करेंगे।",
+   "title_en": "Two Cities, One Summit: MLDS 2027 Heads to Hyderabad and Bengaluru",
+   "summary_en": "The Machine Learning Developers Summit (MLDS) has been a Bengaluru event for most of its life. Its ninth edition will not be. MLD S 2027 opens at The Golkonda Resorts in Hyderabad on 4 and 5 March and moves to NIMHANS Convention Centre in Bengaluru on 16 and 17 March, twelve days later. Each city gets a two-day conference, an AI expo and the AI Awards.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/mlds-2027-hyderabad-bengaluru-two-cities-one-summit",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-mlds-2027.webp",
+   "published": "2026-12-28T02:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "d6bd9e18a2ae",
+   "title": "2026 में भारतीय AI जगत की 26 बड़ी खबरें",
+   "summary_hi": "साल 2026 में AI की दुनिया में बहुत कुछ हुआ। AIM ने इस साल की 26 सबसे जरूरी खबरें चुनी हैं, जो पूरे साल की कहानी बताती हैं। इन खबरों को इसलिए चुना गया क्योंकि इन्होंने इंडस्ट्री में बड़ा बदलाव किया। इस साल भारतीय IT कंपनियों ने यह समझने में बिताया कि AI उनके बिजनेस मॉडल को कैसे बदल रहा है। अब कंपनियां यह देख रही हैं कि लोगों के काम के घंटों के बजाय AI का इस्तेमाल कैसे किया जाए।",
+   "title_en": "26 Indian AI Moments That Defined 2026, From SaaSpocalypse to Sovereign Models",
+   "summary_en": "AIM published thousands of stories in 2026. If you read only 26 of them, these are the ones that explain the year. We picked them for what they changed, not for how many people read them, and kept them in order so the year reads as one story. Three threads run through it. Indian IT spent the year working out what AI does to a business built on billing for people's time.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/26-indian-ai-stories-that-defined-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767093653064-32f3fd09-7d53-4034-95cf-54260656288c-plen3.webp",
+   "published": "2026-12-28T01:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "e35e23761066",
    "title": "बेंगलुरु में होगा डेटा इंजीनियरिंग समिट 2027",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-24T12:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3b815b00820d",
-   "title": "Google ने साइबर सुरक्षा के लिए नया AI मॉडल Gemini Helium लॉन्च किया",
-   "summary_hi": "Google ने साइबर सुरक्षा को बेहतर बनाने के लिए अपना नया AI मॉडल Gemini Helium पेश किया है। यह मॉडल एक साथ कई सब-एजेंट्स को मैनेज कर सकता है। कंपनी का कहना है कि यह मॉडल कम खर्च में सुरक्षा खामियों को ठीक करने में काफी कारगर है। फिलहाल, इस AI मॉडल का एक्सेस केवल फेयरविंड प्रोग्राम के जरिए ही सीमित लोगों को दिया गया है। यह नया टूल साइबर हमलों से निपटने के लिए काफी मददगार साबित हो सकता है।",
-   "title_en": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "summary_en": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-   "published": "2026-12-24T11:46:27Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "cbec020d0617",
-   "title": "भारत सरकार ने 23 डीप टेक प्रोजेक्ट्स को दी मंजूरी",
-   "summary_hi": "मिनिस्ट्री ऑफ साइंस एंड टेक्नोलॉजी के तहत अनुसंधान नेशनल रिसर्च फाउंडेशन ने रिसर्च, डेवलपमेंट और इनोवेशन स्कीम के दूसरे चरण के लिए 23 प्रोजेक्ट्स को मंजूरी दे दी है। इन प्रोजेक्ट्स के लिए भारी फंड जारी किया गया है। ये प्रोजेक्ट्स ह्यूमेनॉइड रोबोटिक्स, इंडिजिनस AI, सर्जिकल रोबोटिक्स, बैटरी टेक्नोलॉजी और क्वांटम कम्युनिकेशन जैसे एडवांस क्षेत्रों पर आधारित हैं। सरकार का यह कदम देश में नई टेक्नोलॉजी और इनोवेशन को बढ़ावा देने के लिए उठाया गया है।",
-   "title_en": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
-   "summary_en": "The Anusandhan National Research Foundation, under the Ministry of Science and Technology, has cleared 23 projects under the second cohort of its Research, Development and Innovation (RDI) Scheme. The Investment Committee has approved ₹1,214.33 crore in funding across these projects, CNBC reported. The projects span several technology areas, including humanoid robotics, indigenous AI, surgical robotics, battery technologies, and quantum communication.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768662172364-9f59ae28-b3ce-44bc-8845-7dd13a326151-fdphn.webp",
-   "published": "2026-12-24T11:28:38Z",
    "likes": 0,
    "hi_src": "gemini"
   }
