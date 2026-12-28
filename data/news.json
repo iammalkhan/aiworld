@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T11:59:56Z",
+ "updated": "2026-12-28T13:09:06Z",
  "sample": false,
  "items": [
+  {
+   "id": "ceb80ababb20",
+   "title": "AI की वजह से लिखित दुनिया पर से टूटा लोगों का भरोसा",
+   "summary_hi": "आजकल AI की राइटिंग हर जगह मौजूद है. यह फैनफिक्शन वेबसाइट्स से लेकर बड़े न्यूज़पेपर्स के ओपिनियन पेजों तक में दिख रही है. यह उन लिटरेरी जर्नल्स और मैगजीन्स में भी है जिनके बारे में आपने सुना हो या न सुना हो. पब्लिशर्स उन बुक्स को वापस ले रहे हैं जिनके ऑथर्स पर AI यूज़ करने के पक्के आरोप हैं. साथ ही, लिटरेरी प्राइज उन कहानियों को मिल रहे हैं जो लार्ज लैंग्वेज मॉडल्स से जनरेट या असिस्ट हैं.",
+   "title_en": "The year AI broke our faith in the written world",
+   "summary_en": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.",
+   "category": "कंपनियां",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-28T12:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "2a115ce16c31",
+   "title": "Google Ad Manager में AI एजेंट्स पर लगेगी रोक",
+   "summary_hi": "जनवरी 2027 से Google अपने Ad Manager प्लेटफॉर्म पर AI एजेंट्स और ऑटोनॉमस ब्राउजर्स की एक्सेस पर पाबंदी लगाने जा रहा है। अब इन टूल्स को इस्तेमाल करने के लिए कंपनी से परमिशन लेनी होगी। Google Ads में पहले से ही इस तरह के नियम लागू हैं। हालांकि, कंपनी ने यह साफ किया है कि AI एजेंट्स पर पूरी तरह से बैन नहीं लगाया गया है। यह बदलाव सुरक्षा और बेहतर मैनेजमेंट के लिए किया जा रहा है।",
+   "title_en": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "summary_en": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
+   "category": "सेफ्टी",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+   "published": "2026-12-28T11:45:23Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "31f965e96376",
    "title": "क्या AI आपकी नौकरी छीन लेगा? डीपमाइंड की रिसर्च में हुआ बड़ा खुलासा",
@@ -27,6 +55,20 @@
    "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798019720147-bsry7m.jpg",
    "published": "2026-12-28T11:05:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "806a33ca54b7",
+   "title": "Anthropic ने Claude डेस्कटॉप से हटाया जासूसी करने वाला फीचर",
+   "summary_hi": "Anthropic कंपनी ने अपने Claude डेस्कटॉप ऐप से एक खास फीचर को बंद कर दिया है। डेवलपर्स ने पाया था कि यह फीचर कंप्यूटर का डेटा, नेटवर्क सेटिंग्स और यूजर की एक्टिविटी जैसी कई जानकारी ट्रैक कर सकता था। कंपनी के इंजीनियर ने सोशल मीडिया पर पुष्टि की है कि इसे 'Umber Finch' नाम दिया गया था। यह फीचर सिर्फ कुछ चुनिंदा अकाउंट्स पर टेस्टिंग के लिए इस्तेमाल किया जा रहा था, जिसे अब हटा दिया गया है।",
+   "title_en": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+   "summary_en": "Anthropic has disabled a device-inspection mechanism embedded in Claude Desktop after developers discovered that it could query more than 150 system attributes, including hardware identifiers, network configurations, security settings, and user activity indicators. Addy Osmani, who works on Claude Code at Anthropic, confirmed in a post on X on December 27 that the mechanism, internally named Umber Finch, was part of a test conducted on some Claude Desktop accounts.",
+   "category": "मॉडल्स",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787916785299-2ai6du.webp",
+   "published": "2026-12-28T10:47:11Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
    "published": "2026-12-25T14:32:20Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c1091c55604d",
-   "title": "एनवीडिया के फाउंडर जेन्सेन हुआंग की वापसी",
-   "summary_hi": "एनवीडिया के बोर्ड ने जेन्सेन हुआंग को वापस कंपनी की कमान सौंप दी है। हालांकि, कुछ लोगों को यह फैसला सही नहीं लग रहा था और उन्हें यह एक खराब आईडिया लगा। खुद हुआंग भी कंपनी में वापस आने के लिए काफी उत्सुक थे। उन्होंने अपने इस्तीफे पर पछतावा भी जताया था। जब वह पहले दिन ऑफिस पहुंचे, तो कंपनी के सभी कर्मचारियों ने उनका बहुत शानदार स्वागत किया। अब देखना होगा कि उनकी वापसी से कंपनी को क्या फायदा मिलता है।",
-   "title_en": "Jensen Huang and the dark side of the founder myth",
-   "summary_en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back.",
-   "category": "सब",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-25T12:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "50d532ed965d",
-   "title": "साल 2026 में AI के बड़े बदलाव",
-   "summary_hi": "साल 2026 में AI ने सिर्फ टेक्स्ट या फोटो बनाने से आगे बढ़कर बड़े काम किए हैं। अब AI ने गणित और बायोलॉजी जैसे मुश्किल क्षेत्रों में ऐसी खोजें की हैं, जिन्हें सुलझाने में पहले सालों लग जाते थे। पहले AI में गलत जानकारी देने की समस्या थी, लेकिन अब नए मल्टी-एजेंट रीजनिंग और लीन प्रोग्रामिंग भाषा की मदद से हर लॉजिक को चेक किया जा सकता है। इससे AI का इस्तेमाल अब बहुत भरोसेमंद और सटीक हो गया है।",
-   "title_en": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
-   "summary_en": "In 2026, AI moved past generating text, images, and code to tackle problems that took specialists years, decades—even centuries—to solve. It contributed to mathematical discoveries and assisted in biological research. It helped unveil breakthroughs that we mere mortals may take years, even decades, to process. Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming language that checks every single logical step of a proof, changed everything.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798180226341-nxpbrp.jpg",
-   "published": "2026-12-25T11:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "23b3088b2063",
-   "title": "मीटिंग के बाद फाइल एडिट करने में AI अभी भी फेल है",
-   "summary_hi": "अलीबाबा के रिसर्चर्स ने एक स्टडी में चेक किया कि क्या AI एजेंट्स मीटिंग वीडियो देखकर उसमें चर्चा की गई फाइल बदलाव खुद कर सकते हैं। इस टेस्ट में सबसे अच्छे AI मॉडल भी लगभग हर बार फेल हो गए, जबकि इंसानों ने ये काम आसानी से पूरे कर लिए। रिसर्चर्स का कहना है कि ऑफिस के रोजमर्रा के कामों के लिए AI एजेंट्स अभी पूरी तरह भरोसेमंद नहीं हैं और उन्हें बेहतर होने में अभी काफी लंबा समय लगेगा।",
-   "title_en": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-   "summary_en": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
-   "published": "2026-12-25T10:15:53Z",
    "likes": 0,
    "hi_src": "gemini"
   }
