@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T22:23:25Z",
+ "updated": "2026-12-28T23:23:08Z",
  "sample": false,
  "items": [
+  {
+   "id": "a5afb46d3620",
+   "title": "2027 में AI के कारण बढ़ सकती है सिक्योरिटी से जुड़ी चुनौतियां",
+   "summary_hi": "AI ने अभी तक नौकरियां खत्म नहीं की हैं, लेकिन यह जूनियर प्रोग्रामर्स के काम को प्रभावित कर रहा है। हालांकि, इससे कंस्ट्रक्शन और साइबर सिक्योरिटी के क्षेत्र में नए मौके बन रहे हैं। साल 2027 तक AI के कारण कंपनियों के लिए सिक्योरिटी होल्स को फिक्स करने की जिम्मेदारी बढ़ सकती है। टेक सेक्टर में पहले ही काफी छंटनी देखी गई है, लेकिन अब AI के कारण सुरक्षा से जुड़ी नई चुनौतियां सामने आ रही हैं जिन्हें ठीक करना जरूरी होगा।",
+   "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "summary_en": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. AI’s gift to workers in 2027 could be more security holes to patch Connie Loizos 2:30 PM PST · December 28, 2026 The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs .",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+   "published": "2026-12-28T22:30:28Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "d1fd86929d84",
    "title": "टोकन फैक्ट्री क्या है और यह कैसे काम करती है",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
    "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
    "published": "2026-12-26T10:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "53f9a842be80",
-   "title": "Tencent ने लॉन्च किया नया AI मॉडल Hy4.1 Flash",
-   "summary_hi": "Tencent कंपनी ने अपना नया ओपन-वेट AI मॉडल Hy4.1 Flash लॉन्च कर दिया है। इस मॉडल को खास तौर पर ऑफिस के काम और कंप्यूटर के इस्तेमाल के लिए बनाया गया है। कंपनी का दावा है कि यह मॉडल ऑफिस से जुड़े कामों में Deepseek के लगभग बराबर ही परफॉर्म करता है, लेकिन इसे चलाने का खर्च काफी कम है। यह नया मॉडल उन लोगों के लिए काफी मददगार साबित हो सकता है जो ऑफिस के डेटा पर काम करते हैं।",
-   "title_en": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "summary_en": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder . Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
-   "published": "2026-12-26T09:48:43Z",
    "likes": 0,
    "hi_src": "gemini"
   }
