@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T13:09:06Z",
+ "updated": "2026-12-28T14:19:47Z",
  "sample": false,
  "items": [
+  {
+   "id": "535832d7115b",
+   "title": "साल 2026 में सिक्योरिटी की दुनिया पूरी तरह बदल गई",
+   "summary_hi": "साल 2026 में सिक्योरिटी से जुड़ी बड़ी खबरें पूरी तरह AI पर आधारित रहीं। कई मामलों में AI सिस्टम को ही हैक किया गया, जबकि कुछ जगहों पर AI ने ऐसी कमियां ढूंढने में मदद की जो पहले मुमकिन नहीं थीं। हालांकि, AI की वजह से साइबर हमले भी बहुत तेजी से होने लगे। इसके अलावा, सिक्योरिटी में AI के इस्तेमाल को लेकर काफी ज्यादा चर्चा और दिखावा भी देखने को मिला, जो पहले कभी नहीं हुआ था।",
+   "title_en": "2026 was the year that AI changed security forever",
+   "summary_en": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack.",
+   "category": "सब",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+   "published": "2026-12-28T13:00:38Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "a99654489733",
+   "title": "क्या अब ईमेल का काम AI संभालेगा?",
+   "summary_hi": "ईमेल मैनेज करना एक बहुत ही थका देने वाला काम बन गया है। लोग बार-बार ईमेल डिलीट करके या अनसब्सक्राइब करके थक चुके हैं, लेकिन ईमेल फिर से वापस आ जाते हैं। अब ऐसा लग रहा है कि इस काम को इंसानों के बजाय AI या रोबोट्स को सौंप देना चाहिए। अगर हम ईमेल खत्म नहीं कर सकते, तो कम से कम इस काम को पूरी तरह से AI मॉडल पर छोड़ देना ही बेहतर विकल्प है।",
+   "title_en": "I’m ready to hand my inbox over to AI",
+   "summary_en": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-28T13:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "ceb80ababb20",
    "title": "AI की वजह से लिखित दुनिया पर से टूटा लोगों का भरोसा",
@@ -13,6 +41,20 @@
    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-28T12:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "24aa254149a0",
+   "title": "AI की रेस आखिर किस तरफ जा रही है?",
+   "summary_hi": "आजकल हर तरफ AI की रेस के बारे में चर्चा हो रही है। इस रेस के नाम पर कंपनियां बहुत सारा पैसा खर्च कर रही हैं और नए मॉडल बना रही हैं। कई बार इस चक्कर में सेफ्टी स्टैंडर्ड्स को भी नजरअंदाज किया जा रहा है। हैरानी की बात यह है कि खुद इसे बनाने वाले लोग भी मानते हैं कि इस टेक्नोलॉजी से इंसानियत को खतरा हो सकता है। फिर भी इसकी रफ्तार कम नहीं हो रही है।",
+   "title_en": "The AI race to where?",
+   "summary_en": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity.",
+   "category": "सेफ्टी",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-28T12:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
    "published": "2026-12-25T19:35:47Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "c606270bcd8c",
-   "title": "Nvidia का नया टूल कोड से बनाएगा 3D सीन",
-   "summary_hi": "Nvidia की टीम ने एक नया ओपन-सोर्स AI एजेंट 'nano-code2video' पेश किया है। यह टूल कोड को सीधे Blender में एडिट करने लायक 3D सीन्स में बदल देता है। कंपनी ने एक रैली रेसिंग का डेमो भी दिखाया है जिसमें टायर फिजिक्स का इस्तेमाल हुआ है। फिलहाल इस प्रोसेस में काफी समय और पैसा खर्च होता है, लेकिन कंपनी अब 'nano-skill' नाम के नए फीचर पर काम कर रही है ताकि इस AI का इस्तेमाल सस्ता और आसान हो सके।",
-   "title_en": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "summary_en": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
-   "published": "2026-12-25T18:45:28Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3a27f28c632a",
-   "title": "नीदरलैंड की अदालत ने मेटा के AI स्मार्ट ग्लास की बिक्री पर लगाई रोक",
-   "summary_hi": "नीदरलैंड की एक अदालत ने मेटा को अपने AI स्मार्ट ग्लास की बिक्री तुरंत बंद करने का आदेश दिया है। कोर्ट ने कंपनी को इन ग्लासेस से रिकॉर्ड किए गए डेटा को AI ट्रेनिंग के लिए इस्तेमाल करने से भी मना कर दिया है। अदालत का कहना है कि इन ग्लासेस का डिजाइन ऐसा है कि लोगों को पता चले बिना उनकी वीडियो रिकॉर्डिंग हो सकती है, जो प्राइवेसी नियमों का उल्लंघन है। आदेश न मानने पर कंपनी को भारी जुर्माना भरना पड़ सकता है।",
-   "title_en": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-   "summary_en": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply.",
-   "category": "कंपनियां",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
-   "published": "2026-12-25T14:43:05Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "305b6cba958e",
-   "title": "ChatGPT आपके डेटा का इस्तेमाल कैसे करता है?",
-   "summary_hi": "OpenAI ने बताया है कि ChatGPT आपके पर्सनल डेटा का इस्तेमाल करके सर्च रिजल्ट्स को बेहतर बनाता है। अगर आपने मेमोरी फीचर बंद भी कर दिया है, तब भी आपकी लोकेशन, पुरानी बातचीत और दूसरे सर्च इंजन के डेटा का असर आपके जवाबों पर पड़ता है। अगर आप चाहते हैं कि आपको एकदम न्यूट्रल जवाब मिलें, तो आपको टेम्परेरी चैट का इस्तेमाल करना होगा। कंपनी के मुताबिक, ये चीजें तय करती हैं कि AI आपको कौन सी जानकारी दिखाएगा।",
-   "title_en": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "summary_en": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder .",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
-   "published": "2026-12-25T14:32:20Z",
    "likes": 0,
    "hi_src": "gemini"
   }
