@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T00:13:11Z",
+ "updated": "2026-12-28T01:55:32Z",
  "sample": false,
  "items": [
+  {
+   "id": "e35e23761066",
+   "title": "बेंगलुरु में होगा डेटा इंजीनियरिंग समिट 2027",
+   "summary_hi": "डेटा इंजीनियरिंग समिट का छठा एडिशन 13 और 14 मई 2027 को बेंगलुरु में आयोजित किया जाएगा। इस बार यह इवेंट निमहंस कन्वेंशन सेंटर में होगा। समिट की थीम 'द एजेंटिक डेटा स्टैक' रखी गई है। पिछले साल के समिट में मिली जानकारी और फीडबैक के आधार पर ही इस बार की थीम को चुना गया है। यह इवेंट डेटा और एआई से जुड़े प्रोफेशनल्स के लिए एक खास मौका होगा।",
+   "title_en": "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme",
+   "summary_en": "The Data Engineering Summit (DES) will hold its sixth edition on May 13 and 14, 2027, in Bengaluru. It moves to a new venue, the NIMHANS Convention Centre, after the 2026 edition at the Radisson Blu. The theme is \"The Agentic Data Stack\". The theme follows from what the summit heard in 2026.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/des-2027-preview-bengaluru-agentic-data-stack",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-des-2027.webp",
+   "published": "2026-12-28T00:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9c96e181c491",
    "title": "ट्रंप की रिपब्लिकन पार्टी को चेतावनी, चिप एक्सपोर्ट बिल से ताइवान पर हमले का खतरा",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768662172364-9f59ae28-b3ce-44bc-8845-7dd13a326151-fdphn.webp",
    "published": "2026-12-24T11:28:38Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f64d86b78b75",
-   "title": "Anthropic के ग्रांट प्रोग्राम को लेकर नई शर्तें",
-   "summary_hi": "AI कंपनी Anthropic अपने रिसर्च ग्रांट प्रोग्राम के लिए आवेदन करने वालों से एक खास शर्त मानवा रही है। इसके तहत अगर कंपनी का अपना काम और रिसर्चर का काम आपस में मिलता-जुलता है, तो रिसर्चर कंपनी पर कोई दावा नहीं कर पाएंगे। कंपनी ने साफ किया है कि वे किसी भी फील्ड में अपना काम जारी रखने के लिए स्वतंत्र हैं। AI इंडस्ट्री में भरोसे को लेकर चल रही बहस के बीच यह मामला चर्चा में है।",
-   "title_en": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-   "summary_en": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requires Claude grant applicants to waive claims over similar independent research appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-   "published": "2026-12-24T11:23:16Z",
    "likes": 0,
    "hi_src": "gemini"
   }
