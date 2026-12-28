@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T05:16:03Z",
+ "updated": "2026-12-28T06:40:29Z",
  "sample": false,
  "items": [
+  {
+   "id": "7e6ede063183",
+   "title": "मीशो के ज्यादातर इंजीनियरिंग काम अब AI एजेंट्स संभाल रहे हैं",
+   "summary_hi": "मीशो ने अपने सॉफ्टवेयर डेवलपमेंट प्रोसेस में AI एजेंट्स को पूरी तरह शामिल कर लिया है। कंपनी अब इंजीनियरिंग, डेटा साइंस, सिक्योरिटी और बिजनेस ऑपरेशंस के लिए इनका इस्तेमाल कर रही है। कंपनी का कहना है कि AI के इस्तेमाल से उनके काम की रफ्तार काफी बढ़ गई है। अब जो फीचर्स पहले कई हफ्तों में तैयार होते थे, वे अब कुछ ही दिनों में बनकर तैयार हो जाते हैं। कंपनी के अंदर एक्सपेरिमेंट्स की संख्या में भी काफी बढ़ोतरी हुई है।",
+   "title_en": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+   "summary_en": "Meesho has made AI agents the default in its software development process, expanding their use across engineering, data science, security, and business operations. In its Q2 FY27 shareholders’ letter, the company said engineering output, measured through its internal productivity score, increased 171% between March and September 2026. The number of experiments conducted during the period rose 73%, while features that previously took two to three weeks to ship can now be delivered in days.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768662049018-c019ecbf-519f-4a19-aa86-331d25045dbc-m0ywwq.webp",
+   "published": "2026-12-28T05:18:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "dc81bd19d603",
    "title": "AI कंपनियों के IPO का जलवा",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-1-scaled.png",
    "published": "2026-12-24T13:59:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ef080b5efb91",
-   "title": "Meta के कर्मचारियों को पता था कि AI के जवाब पब्लिशर्स का ट्रैफिक कम कर सकते हैं.",
-   "summary_hi": "Entrepreneur मैगजीन और Meta के कॉपीराइट केस की एक फाइलिंग सामने आई है. जेसन किंट द्वारा एनालाइज की गई अनरेडैक्टेड फाइलिंग में Meta के कर्मचारियों का जिक्र है. वे चर्चा कर रहे थे कि उनके AI मॉडल्स उन वेबसाइट्स के लिए रिस्क हैं जिनसे वे ट्रेन हो रहे हैं. AI के जवाबों से पब्लिशर्स का ट्रैफिक कम हो सकता है. एक कर्मचारी ने माना कि वे बिना फायदा शेयर किए उनके कंटेंट का फायदा उठा रहे हैं.",
-   "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "summary_en": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-24T13:08:03Z",
    "likes": 0,
    "hi_src": "gemini"
   }
