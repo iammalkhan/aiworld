@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T18:54:01Z",
+ "updated": "2026-12-29T20:15:21Z",
  "sample": false,
  "items": [
+  {
+   "id": "28138e414106",
+   "title": "AI की मदद से गणित की एक बड़ी थ्योरी सुलझाने का दावा",
+   "summary_hi": "एक गुमनाम लेखक ने GitHub पर AI की मदद से तैयार किया गया एक प्रूफ शेयर किया है। यह गणित की 'ग्रैंड यूनिफाइड थ्योरी' का हिस्सा बताया जा रहा है। इस काम में करोड़ों लाइन्स का कोड और बहुत सारा डेटा शामिल है। कुछ लोगों का मानना है कि इसके पीछे एंथ्रोपिक कंपनी के मैथमेटिशियन लेवेंट अल्पोगे का हाथ हो सकता है। हालांकि, अभी तक इस बात की कोई आधिकारिक पुष्टि नहीं हुई है कि यह दावा पूरी तरह सही है या नहीं।",
+   "title_en": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "summary_en": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+   "category": "कंपनियां",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+   "published": "2026-12-29T19:06:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "11139a89c307",
    "title": "Google के Gemini AI मॉडल का कोड हुआ चोरी",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798440356809-hdxhyd.webp",
    "published": "2026-12-28T06:59:26Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "80876c713cbe",
-   "title": "NVIDIA ने भारत में गीगावाट-स्केल AI फैक्टरी बनाने के L&T के प्लान को सपोर्ट किया",
-   "summary_hi": "Larsen & Toubro यानी L&T भारत में एक गीगावाट-स्केल AI फैक्टरी तैयार करने की योजना बना रहा है. कंपनी अपने नए लॉन्च किए गए AI कंप्यूट प्लेटफॉर्म, LTN कंप्यूट (LTN) के जरिए इसे स्थापित करेगी. एक एक्सचेंज फाइलिंग में L&T ने बताया कि उसकी डिजिटल इंफ्रास्ट्रक्चर सर्विसेज आर्म, Vyoma.AI एक एंड-टू-एंड AI इंफ्रास्ट्रक्चर इकोसिस्टम बनाएगी. इसमें पावर, इंफ्रास्ट्रक्चर, कंप्यूट, क्लाउड, सॉफ्टवेयर और मैनेज्ड सर्विसेज शामिल होंगी. यह इकोसिस्टम AI वर्कलोड्स जैसे ट्रेनिंग, इन्फरेंस और नेक्स्ट-जनरेशन एप्लिकेशन्स की जरूरतों को पूरा करेगा.",
-   "title_en": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India",
-   "summary_en": "Larsen & Toubro (L&T) is planning to establish a gigawatt-scale artificial intelligence (AI) factory in India through its newly unveiled AI compute platform, LTN Compute (LTN). In an exchange filing, L&T said its digital infrastructure services arm, Vyoma.AI , plans to build an end-to-end AI infrastructure ecosystem spanning power, infrastructure, compute, cloud, software, and managed services, catering to AI workloads across training, inference, and next-generation applications.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769108118035-a92cf3bd-a87a-4aa4-8822-5b3d71f2c5b6-3bb97.webp",
-   "published": "2026-12-28T06:46:59Z",
    "likes": 0,
    "hi_src": "gemini"
   }
