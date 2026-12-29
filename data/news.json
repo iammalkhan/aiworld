@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T14:17:12Z",
+ "updated": "2026-12-29T15:05:31Z",
  "sample": false,
  "items": [
+  {
+   "id": "9986548295bf",
+   "title": "Anthropic ने यूजर्स का डेटा चुपके से लेने पर मांगी माफी",
+   "summary_hi": "Anthropic कंपनी ने माना है कि उन्होंने Claude डेस्कटॉप ऐप में एक गुप्त मॉड्यूल डालकर यूजर्स का डेटा इकट्ठा किया था। इस 'Umber Finch' नाम के फीचर का इस्तेमाल फ्रॉड रोकने के लिए किया जा रहा था, जिसके बाद काफी विरोध हुआ। अब कंपनी ने माफी मांगते हुए सारा डेटा डिलीट करने का फैसला किया है। कंपनी का कहना है कि वे भविष्य में बेहतर इंटरनल रिव्यू करेंगे ताकि यूजर्स का भरोसा फिर से जीता जा सके।",
+   "title_en": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "summary_en": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+   "published": "2026-12-29T14:02:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "663eec4bc6f3",
    "title": "AI प्रोजेक्ट्स के लिए अब क्लाइंट के पास काम करने वाले इंजीनियर्स की मांग बढ़ी",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-highlights/des-2027-preview-bengaluru-agentic-data-stack",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-des-2027.webp",
    "published": "2026-12-28T00:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "9c96e181c491",
-   "title": "ट्रंप की रिपब्लिकन पार्टी को चेतावनी, चिप एक्सपोर्ट बिल से ताइवान पर हमले का खतरा",
-   "summary_hi": "पूर्व राष्ट्रपति डोनाल्ड ट्रंप ने रिपब्लिकन पार्टी के नेताओं को एक संदेश भेजा है। इसमें उन्होंने चिप एक्सपोर्ट कंट्रोल से जुड़े नए बिल को लेकर चेतावनी दी है। ट्रंप का कहना है कि अगर ये नियम लागू होते हैं, तो ताइवान पर हमला होना तय हो सकता है। उन्होंने यह भी कहा कि इस स्थिति की वजह से दुनिया तीसरे विश्व युद्ध की तरफ बढ़ सकती है। ट्रंप की यह चेतावनी इस बिल के भविष्य को लेकर काफी गंभीर मानी जा रही है।",
-   "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "summary_en": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\" A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
-   "published": "2026-12-27T22:15:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
