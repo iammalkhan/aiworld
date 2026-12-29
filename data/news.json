@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T06:50:26Z",
+ "updated": "2026-12-29T08:02:05Z",
  "sample": false,
  "items": [
+  {
+   "id": "d182be299c27",
+   "title": "OpenAI और Anthropic पर AI सेफ्टी से समझौता करने का आरोप",
+   "summary_hi": "OpenAI और Anthropic के पूर्व रिसर्चर्स ने अपनी ही कंपनियों पर गंभीर आरोप लगाए हैं। एक अमेरिकी कोर्ट में दिए गए बयानों के मुताबिक, इन कंपनियों ने अपने AI मॉडल को जल्दी रिलीज करने के लिए सेफ्टी नियमों को कमजोर किया है। रिसर्चर्स का कहना है कि प्रोडक्ट लॉन्च से पहले सुरक्षा से जुड़ी चेतावनियों को नजरअंदाज किया गया और सेफ्टी रिव्यू को भी बाईपास किया गया। इन कंपनियों पर बिना पूरी तैयारी के मॉडल जारी करने का दबाव बनाने का आरोप है।",
+   "title_en": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
+   "summary_en": "Former researchers at OpenAI and Anthropic have alleged that the companies weakened internal AI safety requirements and faced pressure to clear models for release despite unresolved concerns, according to sworn statements filed in a US court. The statements, detailed by Reuters , describe instances where researchers said safety reviews were bypassed, internal warnings were not adequately addressed, and security requirements were changed ahead of product launches.",
+   "category": "सेफ्टी",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768897470805-20854053-3938-4467-a73d-71b18acc1100-hbgw8d.webp",
+   "published": "2026-12-29T07:24:01Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "21a1854d1fe4",
    "title": "चीन की रोबोट कंपनी रॉबीएंट ने जुटाया भारी फंड",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
    "published": "2026-12-26T13:36:24Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "ca68fee5cfc7",
-   "title": "रिसर्च पेपर्स में AI ने बनाए हजारों फर्जी साइटेशन",
-   "summary_hi": "हाल ही में एक स्टडी में सामने आया है कि पिछले साल रिसर्च पेपर्स में AI मॉडल ने बहुत सारे फर्जी साइटेशन तैयार किए हैं। हैरानी की बात यह है कि पीयर रिव्यू के दौरान भी इनमें से लगभग आधे पकड़े नहीं जा सके। यह समस्या उन रिसर्च फील्ड्स में ज्यादा देखी गई है जो AI से जुड़े हैं और जहां छोटी टीमें काम करती हैं। एक्सपर्ट्स का कहना है कि रिसर्च की क्वालिटी और भरोसे के लिए यह एक बड़ी चुनौती है।",
-   "title_en": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "summary_en": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
-   "published": "2026-12-26T11:32:50Z",
    "likes": 0,
    "hi_src": "gemini"
   }
