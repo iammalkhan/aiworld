@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-29T22:47:23Z",
+ "updated": "2026-12-29T23:46:05Z",
  "sample": false,
  "items": [
+  {
+   "id": "f8c877cc7fa4",
+   "title": "मेटा के AI चीफ का बड़ा बयान",
+   "summary_hi": "मेटा के AI चीफ अलेक्जेंड्र वांग ने एक इवेंट में कहा कि उनकी कंपनी और बाकी कंपनियां जो AI मॉडल बना रही हैं, वे एक दिन इंसानों की काबिलियत से आगे निकल जाएंगे। उन्होंने यह भी कहा कि भविष्य में ऐसी सोसाइटी होगी जहां इंसानों को काम करने की जरूरत नहीं पड़ेगी। उनका मानना है कि AI का विकास बहुत तेजी से हो रहा है और यह आने वाले समय में इंसानी क्षमताओं को पीछे छोड़ देगा।",
+   "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "summary_en": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times .",
+   "category": "रिसर्च",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-29T22:44:41Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "6216952429ee",
+   "title": "Telegram ने अपना नया TinyASR मॉडल लॉन्च किया",
+   "summary_hi": "Telegram ने अपना नया TinyASR मॉडल पेश किया है, जिसे अब Apache 2.0 लाइसेंस के तहत उपलब्ध कराया गया है। यह एक खास स्पीच रिकग्निशन मॉडल है जो कई भाषाओं को सपोर्ट करता है। इसकी सबसे बड़ी खूबी यह है कि यह बिना इंटरनेट के फोन, लैपटॉप और ब्राउज़र पर काम कर सकता है। यह मॉडल काफी छोटा है, जिससे इसे डाउनलोड करना आसान है। लंबी फाइल्स को प्रोसेस करने के लिए इसमें स्लाइडिंग विंडो तकनीक का इस्तेमाल किया गया है।",
+   "title_en": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+   "summary_en": "Telegram has moved TinyASR to Apache 2.0 . TinyASR is an on-device speech recognition library and model collection from Telegram covering 75 languages and script variants. Each language pack is a 30 to 38 MiB download that runs offline on phones, laptops and browsers. TL;DR Size: 30 to 38 MiB per language pack, about 60M parameters . Context length does not apply; long files stream through a sliding window.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-4-scaled.png",
+   "published": "2026-12-29T22:26:25Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9228559bb965",
    "title": "XPeng की कारों से ज्यादा मुनाफा कमा सकते हैं उनके ह्यूमनॉइड रोबोट्स",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
    "published": "2026-12-28T08:55:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7e9200ce538e",
-   "title": "भारतीय बैंकों पर साइबर हमलों के बीच एक्सिस बैंक में सिक्योरिटी इंसिडेंट",
-   "summary_hi": "भारतीय बैंकों को टारगेट करने वाले साइबर हमलों के बीच एक्सिस बैंक में भी साइबर सिक्योरिटी इंसिडेंट सामने आया है. मुंबई स्थित इस प्राइवेट सेक्टर बैंक ने रविवार, 27 दिसंबर की देर रात स्टॉक एक्सचेंज फाइलिंग में इसकी जानकारी दी. बैंक ने बताया कि इंसिडेंट का पता चलते ही तुरंत जरूरी कदम उठाए गए. फिलहाल डिटेल्ड असेसमेंट चल रहा है, लेकिन शुरुआती असेसमेंट के मुताबिक बैंक के ऑपरेशन्स और बिजनेस पर कोई असर नहीं पड़ा है.",
-   "title_en": "Axis Bank Becomes Latest Target as AI-Driven Cyberattacks Hit Indian Lenders",
-   "summary_en": "Axis Bank has detected a cybersecurity incident, becoming the latest lender to report a security threat amid a series of cyber incidents targeting Indian banks. In a stock exchange filing late Sunday, December 27, the Mumbai-based private sector bank said it had promptly initiated precautionary and remedial measures upon detecting the incident. \"While a detailed assessment is currently underway, based on the preliminary assessment, there is no impact on the bank's operations/business continuity,\" Axis Bank said in the filing.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/indian-banks-face-cyber-threat-wave-axis-bank-latest-to-report-security-incident",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797421772941-51sjgo.webp",
-   "published": "2026-12-28T08:51:28Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "88249d2632e6",
-   "title": "सिंगापुर ने चिप स्मगलिंग मामले में क्लाउड कंपनी Megaspeed पर लगाए आरोप",
-   "summary_hi": "सिंगापुर ने क्लाउड कंप्यूटिंग कंपनी Megaspeed International पर दो केस दर्ज किए हैं. यह मामला Superphi कंपनी को NVIDIA चिप्स वाले 576 सर्वर गैर-कानूनी तरीके से भेजने से जुड़ा है, जिनकी कीमत लगभग 161.84 मिलियन डॉलर है. 28 दिसंबर को लगे आरोपों के मुताबिक Megaspeed ने Aperia International के साथ मिलकर इस आपराधिक सामान का ट्रांसफर किया. इसमें 142.8 मिलियन डॉलर के 512 डेल सर्वर (NVIDIA H800 चिप्स वाले) और 19.04 मिलियन डॉलर के 64 असूस सर्वर शामिल हैं.",
-   "title_en": "Singapore Draws First Blood in NVIDIA Chip-Smuggling Probe, Charging Megaspeed",
-   "summary_en": "Singapore has charged cloud computing company Megaspeed International with two offences linked to the alleged illegal transfer of 576 servers containing NVIDIA chips, valued at approximately $161.84 million, to another company, Superphi. The charges, filed on December 28, allege that Megaspeed conspired with Aperia International to transfer equipment that represented proceeds of criminal conduct. The servers included 512 Dell machines containing NVIDIA H800 chips, valued at $142.8 million, and 64 Asus servers worth approximately $19.04 million.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1777371044207-lacbjb.webp",
-   "published": "2026-12-28T07:07:04Z",
    "likes": 0,
    "hi_src": "gemini"
   }
