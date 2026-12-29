@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-29T16:02:18Z",
+ "updated": "2026-12-29T17:04:55Z",
  "sample": false,
  "items": [
+  {
+   "id": "7bb400675315",
+   "title": "Nvidia का AI स्टार्टअप्स में बड़ा निवेश",
+   "summary_hi": "पिछले कुछ सालों में Nvidia ने अपनी बढ़ती कमाई का इस्तेमाल करके 100 से ज्यादा AI स्टार्टअप्स में निवेश किया है। कंपनी ने AI लैब्स से लेकर रोबोटिक्स तक कई क्षेत्रों में पैसा लगाया है। साल 2023 के बाद से Nvidia ने कई बड़ी कंपनियों पर दांव लगाया है। आज के समय में कोई भी दूसरी कंपनी AI क्रांति का फायदा Nvidia की तरह नहीं उठा पाई है। यह कंपनी अब लगातार नई टेक्नोलॉजी और स्टार्टअप्स को सपोर्ट कर रही है।",
+   "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "summary_en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments. Nvidia’s biggest startup bets since 2023, from AI labs to robots Amanda Silberling Marina Temkin 8:05 AM PST · December 29, 2026 No company has capitalized on the AI revolution more dramatically than Nvidia.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+   "published": "2026-12-29T16:05:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "bb7cf6f444d2",
+   "title": "2027 में AI का इस्तेमाल होगा सस्ता, लेकिन बनाना होगा महंगा",
+   "summary_hi": "AI के इन्वेस्टर्स और फाउंडर्स का मानना है कि साल 2027 तक AI का इस्तेमाल करना काफी सस्ता हो जाएगा। हालांकि, इसे बनाना और इसके लिए इंफ्रास्ट्रक्चर तैयार करना पहले से ज्यादा महंगा हो सकता है। इससे AI कंपनियों के बीच कॉम्पिटिशन का तरीका पूरी तरह बदल जाएगा। साथ ही, बड़ी AI लैब्स पर अपनी प्राइसिंग को लेकर काफी दबाव बढ़ेगा। इन बदलावों को देखते हुए अब इन्वेस्टर्स भी यह तय कर रहे हैं कि उन्हें अपना पैसा कहां लगाना चाहिए।",
+   "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
+   "summary_en": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "category": "कंपनियां",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+   "published": "2026-12-29T15:45:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9986548295bf",
    "title": "Anthropic ने यूजर्स का डेटा चुपके से लेने पर मांगी माफी",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798006332452-nls7ao.jpg",
    "published": "2026-12-28T03:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e540bf833707",
-   "title": "मशीन लर्निंग डेवलपर्स समिट अब हैदराबाद और बेंगलुरु दोनों शहरों में होगा",
-   "summary_hi": "मशीन लर्निंग डेवलपर्स समिट यानी MLDS का नौवां एडिशन इस बार दो शहरों में आयोजित किया जा रहा है। पहले यह इवेंट सिर्फ बेंगलुरु में होता था, लेकिन अब यह हैदराबाद और बेंगलुरु दोनों जगह होगा। समिट के दौरान AI पर चर्चा होगी, साथ ही AI एक्सपो और AI अवार्ड्स का आयोजन भी किया जाएगा। हैदराबाद और बेंगलुरु में होने वाले इस दो दिवसीय इवेंट में डेवलपर्स और AI एक्सपर्ट्स हिस्सा लेंगे और लेटेस्ट टेक्नोलॉजी पर बात करेंगे।",
-   "title_en": "Two Cities, One Summit: MLDS 2027 Heads to Hyderabad and Bengaluru",
-   "summary_en": "The Machine Learning Developers Summit (MLDS) has been a Bengaluru event for most of its life. Its ninth edition will not be. MLD S 2027 opens at The Golkonda Resorts in Hyderabad on 4 and 5 March and moves to NIMHANS Convention Centre in Bengaluru on 16 and 17 March, twelve days later. Each city gets a two-day conference, an AI expo and the AI Awards.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-highlights/mlds-2027-hyderabad-bengaluru-two-cities-one-summit",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-mlds-2027.webp",
-   "published": "2026-12-28T02:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d6bd9e18a2ae",
-   "title": "2026 में भारतीय AI जगत की 26 बड़ी खबरें",
-   "summary_hi": "साल 2026 में AI की दुनिया में बहुत कुछ हुआ। AIM ने इस साल की 26 सबसे जरूरी खबरें चुनी हैं, जो पूरे साल की कहानी बताती हैं। इन खबरों को इसलिए चुना गया क्योंकि इन्होंने इंडस्ट्री में बड़ा बदलाव किया। इस साल भारतीय IT कंपनियों ने यह समझने में बिताया कि AI उनके बिजनेस मॉडल को कैसे बदल रहा है। अब कंपनियां यह देख रही हैं कि लोगों के काम के घंटों के बजाय AI का इस्तेमाल कैसे किया जाए।",
-   "title_en": "26 Indian AI Moments That Defined 2026, From SaaSpocalypse to Sovereign Models",
-   "summary_en": "AIM published thousands of stories in 2026. If you read only 26 of them, these are the ones that explain the year. We picked them for what they changed, not for how many people read them, and kept them in order so the year reads as one story. Three threads run through it. Indian IT spent the year working out what AI does to a business built on billing for people's time.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/26-indian-ai-stories-that-defined-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767093653064-32f3fd09-7d53-4034-95cf-54260656288c-plen3.webp",
-   "published": "2026-12-28T01:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
