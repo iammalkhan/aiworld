@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T20:59:12Z",
+ "updated": "2026-12-29T21:55:06Z",
  "sample": false,
  "items": [
+  {
+   "id": "9228559bb965",
+   "title": "XPeng की कारों से ज्यादा मुनाफा कमा सकते हैं उनके ह्यूमनॉइड रोबोट्स",
+   "summary_hi": "XPeng कंपनी के सीईओ शियाओपेंग हे का मानना है कि आने वाले कुछ सालों में उनका ह्यूमनॉइड रोबोटिक्स बिजनेस उनकी कार कंपनी से भी ज्यादा मुनाफा कमा सकता है। चीन की यह इलेक्ट्रिक व्हीकल कंपनी अब रोबोट्स पर बड़ा दांव लगा रही है। कंपनी को उम्मीद है कि उनका रोबोटिक्स का काम कारों के बिजनेस से भी बड़ा हो जाएगा। सीईओ के मुताबिक, यह बदलाव लोगों की सोच से कहीं ज्यादा जल्दी देखने को मिल सकता है।",
+   "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "summary_en": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. XPeng CEO says humanoid robots could become more profitable than its cars Kate Park 12:15 PM PST · December 29, 2026 Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+   "published": "2026-12-29T20:15:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "28138e414106",
    "title": "AI की मदद से गणित की एक बड़ी थ्योरी सुलझाने का दावा",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1777371044207-lacbjb.webp",
    "published": "2026-12-28T07:07:04Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b481446da111",
-   "title": "AI मेमोरी में सैमसंग को पछाड़ने के लिए SK hynix ने 8-लेयर HBM4E का मास प्रोडक्शन शुरू किया",
-   "summary_hi": "साउथ कोरियन सेमीकंडक्टर कंपनी SK hynix ने अपनी नेक्स्ट-जनरेशन हाई-बैंडविड्थ मेमोरी HBM4E का डेवलपमेंट पूरा कर लिया है और इसका मास प्रोडक्शन शुरू कर दिया है. कंपनी का शुरुआती रोलआउट 8-हाई 32GB कॉन्फ़िगरेशन पर फोकस करेगा ताकि AI इंफ्रास्ट्रक्चर के लिए कस्टमर्स की बदलती जरूरतों को पूरा किया जा सके. नया HBM4E प्रति पिन 16Gbps से अधिक डेटा प्रोसेसिंग स्पीड प्रदान करता है. इसके साथ ही, यह पिछली HBM4 जनरेशन के मुकाबले 20% से ज्यादा पावर एफिशिएंसी बेहतर बनाता है.",
-   "title_en": "SK hynix Starts Mass-Producing 8-Layer HBM4E to Beat Samsung in AI Memory",
-   "summary_en": "South Korean semiconductor maker SK hynix has completed development of its next-generation high-bandwidth memory (HBM4E) and has begun mass production. The initial rollout will focus on the 8-High 32GB configuration to address changing customer requirements for AI infrastructure . The new HBM4E delivers data processing speeds exceeding 16Gbps per pin and improves power efficiency by more than 20% compared with the previous HBM4 generation.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798440356809-hdxhyd.webp",
-   "published": "2026-12-28T06:59:26Z",
    "likes": 0,
    "hi_src": "gemini"
   }
