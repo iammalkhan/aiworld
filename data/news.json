@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T17:59:54Z",
+ "updated": "2026-12-29T18:54:01Z",
  "sample": false,
  "items": [
+  {
+   "id": "11139a89c307",
+   "title": "Google के Gemini AI मॉडल का कोड हुआ चोरी",
+   "summary_hi": "Google ने बताया है कि एक हैकर ने कंपनी के कर्मचारी के क्रेडेंशियल्स का इस्तेमाल करके उनके टेस्टिंग एनवायरनमेंट में सेंध लगाई है। इस हमले में हैकर ने Gemini 4 Hydrogen और Gemini 4 Carbon मॉडल का कोड चुरा लिया है। हालांकि, कंपनी का कहना है कि किसी भी यूजर का डेटा सुरक्षित है और उसे एक्सेस नहीं किया गया है। अब Google बाकी AI कंपनियों के साथ मिलकर इस तरह के खतरों से निपटने के लिए काम कर रहा है।",
+   "title_en": "Hacker steals code from two of Google's Gemini AI models",
+   "summary_en": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "published": "2026-12-29T17:35:23Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "7bb400675315",
    "title": "Nvidia का AI स्टार्टअप्स में बड़ा निवेश",
@@ -27,6 +41,34 @@
    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
    "published": "2026-12-29T15:45:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "17a126bdef40",
+   "title": "गूगल के साल 2026 के बड़े AI अपडेट्स",
+   "summary_hi": "गूगल ने साल 2026 में किए गए अपने साठ बड़े AI अनाउंसमेंट्स की एक लिस्ट जारी की है। इस टाइमलाइन में हर महीने के हिसाब से कंपनी के सभी बड़े लॉन्च की जानकारी दी गई है। इसमें जेमिनी 4, जेमिनी ओमनी और पिक्सेल 11 जैसे कई नए प्रॉडक्ट्स और मॉडल्स शामिल हैं। गूगल ने बताया है कि कैसे उनके नए AI मॉडल्स और डिवाइसेज ने पूरे साल काम किया है। आप इस लिस्ट में कंपनी के सभी बड़े अपडेट्स देख सकते हैं।",
+   "title_en": "60 of our biggest announcements in 2026",
+   "summary_en": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "category": "मॉडल्स",
+   "source": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+   "published": "2026-12-29T15:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "8f5e311dbe36",
+   "title": "दिसंबर 2026 में गूगल के लेटेस्ट AI अपडेट्स",
+   "summary_hi": "गूगल ने दिसंबर 2026 में अपने लेटेस्ट AI अपडेट्स की जानकारी दी है। कंपनी ने अपने AI मॉडल और टेक्नोलॉजी में कई नए बदलाव किए हैं। इन अपडेट्स का मकसद यूजर्स के अनुभव को और बेहतर बनाना है। गूगल लगातार अपने डेटा और सिस्टम को अपग्रेड कर रहा है ताकि लोगों को लेटेस्ट फीचर्स मिल सकें। अगर आप गूगल के AI टूल्स का इस्तेमाल करते हैं, तो ये बदलाव आपके लिए काफी काम के साबित हो सकते हैं।",
+   "title_en": "The latest AI news we announced in December 2026",
+   "summary_en": "Here are Google’s latest AI updates from December 2026 \"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --card-draw-percent{inherits:false;initial-value:.1%;syntax:\" \"}@property --card-border-gradient-angle{inherits:false;initial-value:83deg;syntax:\" \"}@property --gradient-angle{inherits:false;initial-value:145deg;syntax:\" \"}@property --card-color-1{inherits:false;initial-value:#4285f4;syntax:\" \"}@property --card-color-2{inherits:false;initial-value:#ea4335;syntax:\" \"}@property --card-color-3{inherits:false;initial-value:#fbbc04;syntax:\" \"}@property --card-color-4{inherits:false;initial-value:#34a853;syntax:\" \"}@layer base, legacy, legacy-overrides, tokens, components, pages, themes;@layer base{html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;font-family:sans-serif}body{display:flex;flex-direction:column;margin:0;min-height:100vh;overflow-x:hidden}article,details,footer,header,main,nav,section,summary{display:block}sup,video{vertical-align:initial}video{display:inline-block}a{background:0 0}a:active,a:hover,main{outline:0}b{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;font-weight:700}h1{font-size:2em}small{font-size:80%}sup{font-size:75%;line-height:0;position:relative;top:-.5em}img{border:0}svg:not(:root){overflow:hidden}hr{box-sizing:initial;height:0}button,input,select{color:inherit;font:inherit;margin:0}button{-webkit-appearance:button;-moz-appearance:button;appearance:button;cursor:pointer;overflow:visible}button,select{text-transform:none}button[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{-webkit-hyphens:none;hyphens:none;line-height:normal}input[type=search]{-webkit-appearance:textfield;-moz-appearance:textfield;appearance:textfield;box-sizing:initial}input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}div,form,h1,h2,h3,h4,li,ol,p,ul{margin:0;padding:0}[data-loading]{filter:blur(6px);transition:all .4s ease-in}[slot]{display:none}*,.uni-page,:after,:before{box-sizing:border-box}.uni-page{margin-inline:auto;max-width:1440px;max-width:var(--grid-max-width,1440px);padding-inline:16px;padding-inline:var(--grid-margin,16px);width:100%}.uni-page--fullbleed{max-width:none;padding-inline:0}.uni-grid{grid-gap:12px;grid-gap:var(--grid-gap,16px);display:grid;gap:12px;gap:var(--grid-gap,16px);grid-template-columns:repeat(4,minmax(0,1fr));grid-template-columns:repeat(var(--grid-columns,4),minmax(0,1fr));width:100%}[class*=uni-grid__col--span-]{grid-column-end:span 4;grid-column-end:span var(--grid-columns,4)}.uni-grid__col--span-4{grid-column-end:span 4}.uni-grid__col--span-12{grid-column-end:span 12}@media(min-width:481px){.uni-grid__col--span-6-tablet{grid-column-end:span 6}.uni-grid__col--span-8-tablet{grid-column-end:span 8}.uni-grid__col--span-12-tablet{grid-column-end:span 12}.uni-grid__col--start-1-tablet{grid-column-start:1}.uni-grid__col--start-3-tablet{grid-column-start:3}}@media(min-width:1025px){.uni-grid__col--span-2-desktop{grid-column-end:span 2}.uni-grid__col--span-8-desktop{grid-column-end:span 8}.uni-grid__col--start-3-desktop{grid-column-start:3}}.uni-grid__col--layout-6{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-6{grid-column:4/span 6}}.uni-grid__col--layout-8{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-8{grid-column:3/span 8}}.site-content{flex:1 0 0}}@layer legacy{body,h1,h2,h3,h4{font-family:Google Sans,roboto,arial,helvetica}.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}p+p{margin-top:12px}@media(min-width:600px){.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){.h-c-copy,.rich-text,p{font-size:16px;letter-spacing:0;line-height:1.625}p+p{margin-top:16px}}hr{border:solid #dadce0;border-width:1px 0 0;clear:both;height:0;margin-bottom:19px;margin-top:20px}i{font-style:italic}b{font-weight:700}a{color:#1a73e8;-webkit-text-decoration:none;text-decoration:none}a:visited{color:#7b1fa2}a:focus,a:hover{-webkit-text-decoration:none;text-decoration:none}a:focus{background:#f1f3f4;outline:4px solid rgba(32,33,36,.06)}a img{border:0}ol,ul,ul li ul{margin-left:20px}ol,ul{list-style-position:outside;margin-bottom:20px}ul li ul{margin-bottom:0}li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}@media(min-width:600px){li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){li{font-size:16px;letter-spacing:0;line-height:1.625}}img{-ms-interpolation-mode:bicubic;display:inline-block;height:auto;max-width:100%;vertical-align:middle}select{width:100%}@media(min-width:600px){h1{font-size:38px;letter-spacing:0;line-height:1.1578947368}}@media(min-width:1024px){h1{font-size:56px;letter-spacing:-.5px;line-height:1.1785714286}}h2,h3,h4{font-size:24px;line-height:1.3333333333}@media(min-width:600px){h2{font-size:32px;letter-spacing:0;line-height:1.25}}@media(min-width:1024px){h2{font-size:44px;letter-spacing:-.5px;line-height:1.1818181818}}h3,h4{font-size:20px;line-height:1.4}@media(min-width:600px){h3{font-size:24px;letter-spacing:0;line-height:1.3333333333}}@media(min-width:1024px){h3{font-size:32px;letter-spacing:0;line-height:1.25}}h4{font-size:16px;line-height:1.625}@media(min-width:600px){h4{font-size:16px;letter-spacing:0;line-height:1.625}}@media(min-width:1024px){h4{font-size:22px;letter-spacing:0;line-height:1.3636363636}}a:focus .focusable{outline:1px dotted #212121;outline:5px auto -webkit-focus-ring-color}.rich-text>p{font-size:inherit;line-height:inherit}.uni-progressive-image--blur{filter:blur(4px)}h2{margin-bottom:20px}@media(min-width:1024px){h2{margin-bottom:40px}}h1,h2,h3,h4{-webkit-hyphens:manual;hyphens:manual}a:hover{cursor:pointer}a:focus,a:hover,a:visited{color:#174ea6}a:focus{background:0 0;border-radius:2px;outline:2px solid #174ea6;outline-offset:0}[slot]{display:none}.uni-component-spacing{margin-block-end:60px}@media(min-width:1024px){.uni-component-spacing{margin-block-end:80px}}.h-c-icon--social{fill:#202124;padding:2px;vertical-align:top}.h-c-icon--color-text{fill:#202124}a:visited.kw-button--high-emphasis{background-color:#1a73e8;color:#fff;display:block;padding:13px 24px 11px;text-align:center}a:visited.kw-button--high-emphasis:hover{background-color:#185abc;color:#fff}@media(forced-colors:active){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}@media(prefers-contrast:forced){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}a:visited.kw-button--high-emphasis:active{background-color:#185abc}a:hover .cta{color:#4285f4}a:hover .cta...",
+   "category": "सब",
+   "source": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+   "published": "2026-12-29T15:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769108118035-a92cf3bd-a87a-4aa4-8822-5b3d71f2c5b6-3bb97.webp",
    "published": "2026-12-28T06:46:59Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f17e5264cb81",
-   "title": "SpaceXAI ने C++ की मदद से AI मॉडल ट्रेनिंग को बनाया सुपरफास्ट",
-   "summary_hi": "एलन मस्क ने बताया है कि SpaceXAI अब अपने AI मॉडल को बहुत कम समय में ट्रेन कर सकती है। कंपनी ने इसके लिए खास C/C++ सॉफ्टवेयर का इस्तेमाल किया है, जिससे ट्रेनिंग का समय काफी कम हो गया है। पहले यही काम करने में कंपनी को कई महीने लग जाते थे। मस्क के मुताबिक, यह नई तकनीक और NVIDIA के GPUs की मदद से संभव हुआ है। इस नए सिस्टम से कंपनी का काम अब पहले से कहीं ज्यादा तेज हो गया है।",
-   "title_en": "Thanks to C++, SpaceXAI Can Train 3.6T AI Model in 20 Days",
-   "summary_en": "SpaceXAI can now train a 3.6-trillion-parameter looped AI model in about 20 days using 220,000 NVIDIA GB300 GPUs, Elon Musk said, crediting a custom C/C++ software stack for cutting training time from more than six months on the company's previous JAX-based system. In a December 25 post on X, Musk said the model uses a k=2 looped architecture and has a training horizon of approximately 130 trillion tokens.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769132440249-28f1fe14-dec5-4d22-a0f8-ccbd087bee0d-9w0xvr.webp",
-   "published": "2026-12-28T06:34:12Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7e6ede063183",
-   "title": "मीशो के ज्यादातर इंजीनियरिंग काम अब AI एजेंट्स संभाल रहे हैं",
-   "summary_hi": "मीशो ने अपने सॉफ्टवेयर डेवलपमेंट प्रोसेस में AI एजेंट्स को पूरी तरह शामिल कर लिया है। कंपनी अब इंजीनियरिंग, डेटा साइंस, सिक्योरिटी और बिजनेस ऑपरेशंस के लिए इनका इस्तेमाल कर रही है। कंपनी का कहना है कि AI के इस्तेमाल से उनके काम की रफ्तार काफी बढ़ गई है। अब जो फीचर्स पहले कई हफ्तों में तैयार होते थे, वे अब कुछ ही दिनों में बनकर तैयार हो जाते हैं। कंपनी के अंदर एक्सपेरिमेंट्स की संख्या में भी काफी बढ़ोतरी हुई है।",
-   "title_en": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
-   "summary_en": "Meesho has made AI agents the default in its software development process, expanding their use across engineering, data science, security, and business operations. In its Q2 FY27 shareholders’ letter, the company said engineering output, measured through its internal productivity score, increased 171% between March and September 2026. The number of experiments conducted during the period rose 73%, while features that previously took two to three weeks to ship can now be delivered in days.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768662049018-c019ecbf-519f-4a19-aa86-331d25045dbc-m0ywwq.webp",
-   "published": "2026-12-28T05:18:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dc81bd19d603",
-   "title": "AI कंपनियों के IPO का जलवा",
-   "summary_hi": "इस साल दो बड़ी कंपनियों ने IPO के मामले में नया रिकॉर्ड बनाया है। जून में SpaceX ने इतिहास का सबसे बड़ा IPO पेश किया था। इसके पांच महीने बाद ही AI कंपनी Anthropic ने उससे भी बड़ा रिकॉर्ड बना लिया। AI के इस विकास में वेंचर कैपिटल का बहुत बड़ा हाथ रहा है। इन कंपनियों ने AI मॉडल, इंफ्रास्ट्रक्चर और इनोवेशन के लिए भारी मात्रा में फंड जुटाया है, जिससे मार्केट में AI का दबदबा साफ नजर आ रहा है।",
-   "title_en": "Three Markets, Three Playbooks: How US, China, India AI IPOs Fared in 2026",
-   "summary_en": "This year, two companies broke the exact same record. In June, SpaceX became the largest initial public offering (IPO) in history, raising $75 billion on listing. Five months later, Anthropic broke that record by raising an additional $6 billion. AI’s progress has been definitive, and much of that push came from venture capital, with funds infusing billions upon billions into innovation and iteration, supporting infrastructure and stretching valuations.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798006332452-nls7ao.jpg",
-   "published": "2026-12-28T03:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
