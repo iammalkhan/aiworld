@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:05:31Z",
+ "updated": "2026-12-29T16:02:18Z",
  "sample": false,
  "items": [
   {
@@ -13,6 +13,20 @@
    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
    "published": "2026-12-29T14:02:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "91e4d69ff76f",
+   "title": "PlayStation पिछले कुछ महीनों से आपके पर्सनल डेटा पर AI ट्रेन कर रहा है",
+   "summary_hi": "Sony अपने PlayStation यूज़र्स के अकाउंट से ऑटोमैटिकली कलेक्ट किए गए पर्सनल डेटा का यूज़ पिछले कुछ महीनों से AI सिस्टम ट्रेन करने में कर रहा हो सकता है. कंपनी ने यूज़र्स को इसकी जानकारी सिर्फ पिछले हफ्ते दी. 26 दिसंबर को PlayStation ओनर्स, जिनमें Verge एडिटर Tom Warren भी शामिल हैं, को नोटिफिकेशन मिला. Sony की अपडेटेड प्राइवेसी पॉलिसी उसे आर्टिफिशियल इंटेलिजेंस और मशीन लर्निंग मॉडल्स को डेवलप और ट्रेन करने की परमिशन देती है.",
+   "title_en": "PlayStation has been training AI on your personal data for months",
+   "summary_en": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026.",
+   "category": "सेफ्टी",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-29T13:57:14Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/26-indian-ai-stories-that-defined-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767093653064-32f3fd09-7d53-4034-95cf-54260656288c-plen3.webp",
    "published": "2026-12-28T01:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e35e23761066",
-   "title": "बेंगलुरु में होगा डेटा इंजीनियरिंग समिट 2027",
-   "summary_hi": "डेटा इंजीनियरिंग समिट का छठा एडिशन 13 और 14 मई 2027 को बेंगलुरु में आयोजित किया जाएगा। इस बार यह इवेंट निमहंस कन्वेंशन सेंटर में होगा। समिट की थीम 'द एजेंटिक डेटा स्टैक' रखी गई है। पिछले साल के समिट में मिली जानकारी और फीडबैक के आधार पर ही इस बार की थीम को चुना गया है। यह इवेंट डेटा और एआई से जुड़े प्रोफेशनल्स के लिए एक खास मौका होगा।",
-   "title_en": "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme",
-   "summary_en": "The Data Engineering Summit (DES) will hold its sixth edition on May 13 and 14, 2027, in Bengaluru. It moves to a new venue, the NIMHANS Convention Centre, after the 2026 edition at the Radisson Blu. The theme is \"The Agentic Data Stack\". The theme follows from what the summit heard in 2026.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-highlights/des-2027-preview-bengaluru-agentic-data-stack",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-des-2027.webp",
-   "published": "2026-12-28T00:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
