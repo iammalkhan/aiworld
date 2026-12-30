@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T23:46:05Z",
+ "updated": "2026-12-30T00:45:26Z",
  "sample": false,
  "items": [
+  {
+   "id": "64ebc72ed8fe",
+   "title": "साल 2026 की सबसे बेहतरीन टेक स्टोरीज",
+   "summary_hi": "टेकक्रंच ने साल 2026 की अपनी पसंदीदा और सबसे खास खबरों की लिस्ट शेयर की है। इन स्टोरीज में साइबर सिक्योरिटी, डिफेंस, एआई, इलेक्ट्रिक गाड़ियां और ऑटोनॉमस व्हीकल्स जैसे विषय शामिल हैं। इसके अलावा वेंचर कैपिटल और क्लाइमेट टेक से जुड़ी खबरें भी इस लिस्ट का हिस्सा हैं। टीम ने काफी मेहनत और रिसर्च करके इन ओरिजिनल स्टोरीज को पब्लिश किया है, ताकि रीडर्स को टेक की दुनिया की अंदरूनी जानकारी मिल सके और वे बिजनेस को बेहतर समझ सकें।",
+   "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary_en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. We dug, we pestered, we published: our favorite scoops of 2026 Kirsten Korosec Zack Whittaker 3:23 PM PST · December 29, 2026 Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+   "published": "2026-12-29T23:23:56Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f8c877cc7fa4",
    "title": "मेटा के AI चीफ का बड़ा बयान",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798441739446-gqwwh3.webp",
    "published": "2026-12-28T08:57:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "89a3a6fec923",
-   "title": "क्या वर्ड-गेम से AI को कंट्रोल किया जा सकता है?",
-   "summary_hi": "परप्लेक्सिटी ने फ्रंटियर AI मॉडल्स की क्षमता को मापने का एक नया तरीका पेश किया है। हालांकि, यह सुनने में जितना आसान लगता है, असल में उतना नहीं है। क्या एक वर्ड-गेम के जरिए AI को कंट्रोल में रखा जा सकता है? जब ओपन-एआई ने अपना ओ-वन मॉडल लॉन्च किया था, तो वह कोडिंग और मैथ्स की जटिल समस्याओं को सुलझाने में जीपीटी-4ओ से काफी बेहतर साबित हुआ था। अब इसी तरह के मॉडल्स की टेस्टिंग पर चर्चा तेज हो गई है।",
-   "title_en": "Can a word-guessing game keep AI under control?",
-   "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. Can a word-guessing game keep AI under control? Aditya Mehta 12:55 AM PST · December 28, 2026 When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.",
-   "category": "मॉडल्स",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-   "published": "2026-12-28T08:55:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
