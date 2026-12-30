@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T12:56:14Z",
+ "updated": "2026-12-30T14:22:33Z",
  "sample": false,
  "items": [
+  {
+   "id": "d51c6d4f289c",
+   "title": "Alibaba ने नया AI मॉडल Qwen-Image-3.5 लॉन्च किया",
+   "summary_hi": "Alibaba ने अपना नया AI मॉडल Qwen-Image-3.5 पेश किया है। यह मॉडल इमेज बनाने और उन्हें एडिट करने के काम आता है। कंपनी का कहना है कि इस मॉडल की मदद से आप इमेज में सैकड़ों बार बदलाव कर सकते हैं, फिर भी उसकी डिटेल्स सुरक्षित रहती हैं। इसके अलावा, आप एक साथ दस रेफरेंस इमेज को जोड़ सकते हैं और सीधे ट्रांसपेरेंट बैकग्राउंड वाली फाइलें भी बना सकते हैं। यह नया टूल इमेज एडिटिंग को काफी आसान बनाता है।",
+   "title_en": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "summary_en": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png",
+   "published": "2026-12-30T13:26:54Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "1368b3172373",
    "title": "भारत के AI स्टार्टअप्स के लिए साल 2026 रहा खास",
@@ -13,6 +27,20 @@
    "url": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798632035696-oqpyqc.jpg",
    "published": "2026-12-30T12:14:18Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "8914a7e81871",
+   "title": "AI के लिए कैसा रहा पिछला साल",
+   "summary_hi": "साल 2026 AI के लिए काफी मुश्किल भरा रहा। इस दौरान AI सिक्योरिटी से जुड़ी कई बड़ी समस्याएं सामने आईं। अप्रैल के महीने से ही AI साइबर सिक्योरिटी को लेकर लगातार नई खबरें और खुलासे होने लगे थे। यह सिलसिला रुकने का नाम नहीं ले रहा था और हर हफ्ते या कुछ दिनों में कोई न कोई नया मामला सामने आ रहा था। इन सुरक्षा खतरों को रोकने के लिए कई लोग लगातार कोशिशों में जुटे रहे।",
+   "title_en": "The year AI hacked it all",
+   "summary_en": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-30T12:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798521635633-kamh0f.webp",
    "published": "2026-12-29T05:58:02Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "3142add249a9",
-   "title": "TSMC के चिप्स हो सकते हैं महंगे",
-   "summary_hi": "खबरों के मुताबिक, TSMC अपनी एडवांस चिप मैन्युफैक्चरिंग सर्विस के दाम बढ़ा सकती है। कंपनी साल 2027 की पहली तिमाही में यह बढ़ोतरी कर सकती है। AI चिप्स की बढ़ती डिमांड की वजह से कंपनी की मैन्युफैक्चरिंग क्षमता पूरी तरह इस्तेमाल हो रही है। जो ग्राहक अपनी मौजूदा लिमिट से ज्यादा हाई-परफॉर्मेंस कंप्यूटिंग ऑर्डर्स देंगे, उन्हें एक्स्ट्रा चार्ज देना पड़ सकता है। फिलहाल कंपनी की मैन्युफैक्चरिंग कैपेसिटी का काफी बड़ा हिस्सा पहले से ही इस्तेमाल किया जा रहा है।",
-   "title_en": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
-   "summary_en": "TSMC could raise prices for its advanced semiconductor manufacturing services by 5–10% in the first quarter of 2027. Industry reports indicate that customers seeking additional high-performance computing (HPC) orders beyond their existing commitments could also face extra charges. The reported increase comes as demand for AI chips pushes TSMC's manufacturing capacity towards full utilisation. An earlier report by DIGITIMES revealed that Taiwan’s foundry utilisation exceeded 90% by the end of 2026.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1775026490091-87okoe.webp",
-   "published": "2026-12-29T05:13:25Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d5b41dcab224",
-   "title": "गूगल ने अपने नए AI मॉडल्स में किए बदलाव",
-   "summary_hi": "गूगल डीपमाइंड ने अपने नए AI मॉडल्स कार्बन और नियॉन में क्रिप्ट एनालिसिस से जुड़े सुरक्षा फीचर्स जोड़े हैं। कंपनी का कहना है कि इसका मकसद लोगों को AI का इस्तेमाल करके क्रिप्टोग्राफी को तोड़ने से रोकना है। हालांकि, डेवलपर्स के लिए डिफेंसिव काम, पोस्ट-क्वांटम माइग्रेशन और पढ़ाई से जुड़ी रिक्वेस्ट पहले की तरह काम करती रहेंगी। यह बदलाव एक नई पॉलिसी और मॉडल-लेवल पर सुरक्षा बढ़ाने के लिए किया गया है ताकि डेटा को सुरक्षित रखा जा सके।",
-   "title_en": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-   "summary_en": "Google DeepMind has started rolling out Gemini cryptanalysis safeguards on its latest models, Carbon and Neon. The December 27 announcement says they aim to stop people using Gemini to break widely used cryptography. For developers, the practical question is which cryptography requests still work. Google team states defensive work, post-quantum migration and textbook study stay open. TL;DR What it is: A policy change and model-level safeguards.",
-   "category": "सेफ्टी",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-3-scaled.png",
-   "published": "2026-12-29T03:48:13Z",
    "likes": 0,
    "hi_src": "gemini"
   }
