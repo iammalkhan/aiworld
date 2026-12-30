@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T17:02:32Z",
+ "updated": "2026-12-30T18:00:14Z",
  "sample": false,
  "items": [
+  {
+   "id": "3ec2e464019b",
+   "title": "साउथ कोरिया में सरकारी कर्मचारियों को AI कॉल काटने की छूट",
+   "summary_hi": "साउथ कोरिया सरकार ने अपने कर्मचारियों के लिए नई गाइडलाइंस जारी की हैं। इसके तहत अब सरकारी कर्मचारी AI एजेंट्स की कॉल को बीच में ही काट सकते हैं। हाल के समय में AI आधारित एक खास ऐप का इस्तेमाल करने वालों की संख्या में काफी तेजी देखी गई है। इसी बढ़ते इस्तेमाल को देखते हुए सरकार ने कर्मचारियों को यह छूट दी है कि वे बिना किसी परेशानी के इन AI कॉल्स को डिस्कनेक्ट कर सकते हैं।",
+   "title_en": "When AI agents call, South Korea says it's OK to hang up",
+   "summary_en": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up appeared first on The Decoder .",
+   "category": "कंपनियां",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+   "published": "2026-12-30T16:38:56Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "932ab6afe653",
    "title": "ByteDance ने लॉन्च किया नया AI टूल SeedWorld",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1789034871617-pgn85e.webp",
    "published": "2026-12-29T08:48:10Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d182be299c27",
-   "title": "OpenAI और Anthropic पर AI सेफ्टी से समझौता करने का आरोप",
-   "summary_hi": "OpenAI और Anthropic के पूर्व रिसर्चर्स ने अपनी ही कंपनियों पर गंभीर आरोप लगाए हैं। एक अमेरिकी कोर्ट में दिए गए बयानों के मुताबिक, इन कंपनियों ने अपने AI मॉडल को जल्दी रिलीज करने के लिए सेफ्टी नियमों को कमजोर किया है। रिसर्चर्स का कहना है कि प्रोडक्ट लॉन्च से पहले सुरक्षा से जुड़ी चेतावनियों को नजरअंदाज किया गया और सेफ्टी रिव्यू को भी बाईपास किया गया। इन कंपनियों पर बिना पूरी तैयारी के मॉडल जारी करने का दबाव बनाने का आरोप है।",
-   "title_en": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
-   "summary_en": "Former researchers at OpenAI and Anthropic have alleged that the companies weakened internal AI safety requirements and faced pressure to clear models for release despite unresolved concerns, according to sworn statements filed in a US court. The statements, detailed by Reuters , describe instances where researchers said safety reviews were bypassed, internal warnings were not adequately addressed, and security requirements were changed ahead of product launches.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768897470805-20854053-3938-4467-a73d-71b18acc1100-hbgw8d.webp",
-   "published": "2026-12-29T07:24:01Z",
    "likes": 0,
    "hi_src": "gemini"
   }
