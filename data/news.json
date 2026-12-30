@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:07:53Z",
+ "updated": "2026-12-30T20:58:33Z",
  "sample": false,
  "items": [
   {
@@ -13,6 +13,20 @@
    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical.png",
    "published": "2026-12-30T18:17:47Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "89cf52738a1b",
+   "title": "Google ने अपना नया टूल SpannerCG ओपन-सोर्स किया",
+   "summary_hi": "Google Cloud ने SpannerCG नाम का एक कोड ग्राफ ओपन-सोर्स कर दिया है। इसे खास तौर पर AI कोडिंग एजेंट्स के लिए बनाया गया है ताकि वे फाइल्स सर्च करने के बजाय सीधे इस ग्राफ से जानकारी ले सकें। Google का कहना है कि एजेंट्स का काफी समय और डेटा कोड ढूंढने में खर्च होता है। कंपनी के अपने टेस्ट में इससे टोकन्स की खपत कम हुई है, हालांकि बाहरी टेस्ट्स में इसके नतीजे अभी मिले-जुले देखने को मिल रहे हैं।",
+   "title_en": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "summary_en": "Google Cloud has open-sourced SpannerCG , a code graph that AI coding agents query instead of searching files. It targets a real cost for developers. Google team states that agents often spend 40% to 60% of their turns and tokens just finding code. It reports up to 50% fewer tokens in its own tests. Early outside tests are far more mixed.",
+   "category": "सब",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-1-scaled.png",
+   "published": "2026-12-30T18:15:29Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
    "published": "2026-12-29T09:35:14Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "56c16406b0cf",
-   "title": "ट्रम्प के मेमो से भारत के GCCs पर असर पड़ सकता है",
-   "summary_hi": "दुनिया भर में AI के नुकसान और छंटनी के बीच भी भारत के ग्लोबल कैपेबिलिटी सेंटर्स तेजी से आगे बढ़ रहे हैं. इन सेंटर्स ने कई मल्टीनेशनल कंपनियों के कोर ऑपरेशंस को संभाला है. हालांकि, यह अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प को पसंद नहीं है. 24 दिसंबर के एक मेमो में ट्रम्प ने उन अमेरिकी कंपनियों पर सवाल उठाए हैं जो अपनी अकाउंटिंग, फाइनेंस, इंजीनियरिंग और लॉजिस्टिक्स ऑपरेशंस को विदेश, खासतौर पर भारत भेज रही हैं.",
-   "title_en": "Trump’s Memo Could Spark a Fire Sale of India’s Stalled GCCs",
-   "summary_en": "If there’s one sector that has been booming amid the wider AI doom and layoffs, it’s India’s global capability centres (GCCs), which have absorbed the core operations of several multinationals. However, that’s not to US President Donald Trump’s liking. In a December 24 memorandum, Trump called out American firms moving accounting, finance, engineering, and logistics operations overseas, specifically to India.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/gcc/trumps-memo-could-spark-a-fire-sale-of-indias-stalled-gccs",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798534198561-rh3evr.jpg",
-   "published": "2026-12-29T09:08:32Z",
    "likes": 0,
    "hi_src": "gemini"
   }
