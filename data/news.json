@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T09:05:13Z",
+ "updated": "2026-12-30T10:04:50Z",
  "sample": false,
  "items": [
+  {
+   "id": "6ddcdc6fd3b1",
+   "title": "माइक्रोसॉफ्ट के AI चीफ की चेतावनी, जल्द ही AI एजेंट्स चलाएंगे कंपनियां",
+   "summary_hi": "माइक्रोसॉफ्ट के AI सीईओ मुस्तफा सुलेमान का मानना है कि AI बहुत तेजी से आगे बढ़ रहा है और जल्द ही यह इंसानी इंटेलिजेंस को पीछे छोड़ सकता है। उन्होंने 2027 के लिए कई भविष्यवाणियां की हैं। इसमें वाइट-कॉलर नौकरियों के जाने, ह्यूमनॉइड रोबोट्स के आने और साइबर सुरक्षा के खतरों के बारे में बताया गया है। सबसे बड़ी बात यह है कि आने वाले समय में ऑटोनॉमस AI एजेंट्स अकेले ही बड़ी कंपनियों को चलाने में सक्षम हो सकते हैं।",
+   "title_en": "Microsoft AI Chief Predicts Warns Agents Could Soon Alone Run Companies",
+   "summary_en": "Microsoft AI CEO Mustafa Suleyman believes AI is advancing at a pace that could see it surpass human intelligence within the next 12 months. In a recent post on X, Suleyman outlined 15 predictions for AI in 2027, covering white-collar job losses, humanoid robots, cybersecurity threats, and the rise of autonomous AI agents.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1779106980436-27dww.webp",
+   "published": "2026-12-30T09:26:17Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "dbdfb69be2d5",
    "title": "Oracle ने OpenAI के Jalapeño चिप्स के लिए Broadcom से $15.7 बिलियन लोन का इंतजाम किया: रिपोर्ट",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798019720147-bsry7m.jpg",
    "published": "2026-12-28T11:05:18Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "806a33ca54b7",
-   "title": "Anthropic ने Claude डेस्कटॉप से हटाया जासूसी करने वाला फीचर",
-   "summary_hi": "Anthropic कंपनी ने अपने Claude डेस्कटॉप ऐप से एक खास फीचर को बंद कर दिया है। डेवलपर्स ने पाया था कि यह फीचर कंप्यूटर का डेटा, नेटवर्क सेटिंग्स और यूजर की एक्टिविटी जैसी कई जानकारी ट्रैक कर सकता था। कंपनी के इंजीनियर ने सोशल मीडिया पर पुष्टि की है कि इसे 'Umber Finch' नाम दिया गया था। यह फीचर सिर्फ कुछ चुनिंदा अकाउंट्स पर टेस्टिंग के लिए इस्तेमाल किया जा रहा था, जिसे अब हटा दिया गया है।",
-   "title_en": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
-   "summary_en": "Anthropic has disabled a device-inspection mechanism embedded in Claude Desktop after developers discovered that it could query more than 150 system attributes, including hardware identifiers, network configurations, security settings, and user activity indicators. Addy Osmani, who works on Claude Code at Anthropic, confirmed in a post on X on December 27 that the mechanism, internally named Umber Finch, was part of a test conducted on some Claude Desktop accounts.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787916785299-2ai6du.webp",
-   "published": "2026-12-28T10:47:11Z",
    "likes": 0,
    "hi_src": "gemini"
   }
