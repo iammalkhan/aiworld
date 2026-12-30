@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:45:26Z",
+ "updated": "2026-12-30T02:25:41Z",
  "sample": false,
  "items": [
   {
@@ -549,6 +549,20 @@
    "hi_src": "gemini"
   },
   {
+   "id": "89a3a6fec923",
+   "title": "क्या वर्ड-गेम से AI को कंट्रोल किया जा सकता है?",
+   "summary_hi": "परप्लेक्सिटी ने AI मॉडल्स की क्षमता को मापने का एक नया तरीका पेश किया है। यह सुनने में जितना आसान लगता है, असल में उतना है नहीं। क्या एक वर्ड-गेम के जरिए AI को कंट्रोल में रखा जा सकता है? जब ओपन-एआई ने साल 2024 में अपना o1 मॉडल लॉन्च किया था, तो वह जटिल मैथ और कोडिंग की समस्याओं को हल करने में GPT-4o से काफी बेहतर साबित हुआ था। अब इसी तरह के मॉडल्स की टेस्टिंग पर काम चल रहा है।",
+   "title_en": "Can a word-guessing game keep AI under control?",
+   "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. Can a word-guessing game keep AI under control? Aditya Mehta 1:27 PM PST · December 28, 2026 When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "published": "2026-12-28T21:27:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
    "id": "c7432ebaf234",
    "title": "AI स्टार्टअप्स के लिए जरूरी सबक",
    "summary_hi": "आजकल OpenAI और Anthropic जैसी बड़ी कंपनियां नए मार्केट्स में तेजी से फैल रही हैं। ऐसे में AI स्टार्टअप शुरू करने वाले फाउंडर्स के लिए कॉम्पिटिशन बढ़ गया है। इस बढ़ते कॉम्पिटिशन के बीच साल 2027 में टिके रहने और सफलता पाने के लिए एक वेंचर कैपिटलिस्ट और दो टेक एग्जीक्यूटिव्स ने पांच खास सबक शेयर किए हैं। ये टिप्स उन लोगों के लिए बहुत काम के हैं जो अपना AI मॉडल और डेटा का काम आगे बढ़ाना चाहते हैं।",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/09/konkurrenz_usa_china.png",
    "published": "2026-12-28T09:00:37Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f5403f780e27",
-   "title": "टेलीग्राम ने अपने नए स्पीच मॉडल किए ओपन-सोर्स",
-   "summary_hi": "टेलीग्राम ने TinyASR नाम का एक नया स्पीच रिकग्निशन टूल लॉन्च किया है। यह एक ओपन-सोर्स लाइब्रेरी है जिसके मॉडल काफी हल्के हैं। इन्हें स्मार्टफोन, डेस्कटॉप और वेब ब्राउज़र पर बिना क्लाउड के इस्तेमाल किया जा सकता है। ये मॉडल 75 भाषाओं को सपोर्ट करते हैं और Hugging Face पर उपलब्ध हैं। खास तकनीक की मदद से इनका साइज छोटा रखा गया है, फिर भी इनकी एक्यूरेसी काफी अच्छी है। ये मॉडल कुछ टेस्ट में OpenAI के विस्पर मॉडल से बेहतर साबित हुए हैं।",
-   "title_en": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
-   "summary_en": "Telegram has released TinyASR, a lightweight, open-source speech recognition library with quantised models weighing just 30–38 MiB per language. The models support 75 languages and are designed to run directly on smartphones, desktops and web browsers without relying on cloud infrastructure. Published on Hugging Fac e, TinyASR uses INT4 quantisation to reduce model size while retaining competitive transcription accuracy. Its benchmark results put it ahead of OpenAI's Whisper Tiny and Whisper Base on two English speech recognition datasets.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798441739446-gqwwh3.webp",
-   "published": "2026-12-28T08:57:23Z",
    "likes": 0,
    "hi_src": "gemini"
   }
