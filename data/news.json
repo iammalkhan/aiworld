@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T14:22:33Z",
+ "updated": "2026-12-30T15:08:55Z",
  "sample": false,
  "items": [
+  {
+   "id": "cbb9f8e25f6f",
+   "title": "Google के Gemini AI कोड चोरी मामले की जांच कर रही है FBI",
+   "summary_hi": "Google के Gemini AI मॉडल्स के कोड चोरी होने की खबर सामने आई है। रिपोर्ट्स के मुताबिक, हैकर्स ने कंपनी के दो नए AI मॉडल्स का डेटा चुरा लिया है। इस साइबर अटैक की जांच अब FBI कर रही है। Google इस मामले को सुलझाने के लिए एजेंसी के साथ मिलकर काम कर रहा है। हालांकि, अभी यह साफ नहीं हो पाया है कि हैकर्स ने असल में कितना डेटा चुराया है और इसका कितना असर पड़ा है।",
+   "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "summary_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
+   "category": "मॉडल्स",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-30T14:28:47Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "d51c6d4f289c",
    "title": "Alibaba ने नया AI मॉडल Qwen-Image-3.5 लॉन्च किया",
@@ -13,6 +27,20 @@
    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png",
    "published": "2026-12-30T13:26:54Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "14b2d5809146",
+   "title": "Nvidia की फंडिंग वाली AI कंपनियों के लिए मुश्किल समय",
+   "summary_hi": "Nvidia ने कई ऐसी कंपनियों में निवेश किया है जो उनके चिप्स खरीदकर दूसरी AI कंपनियों को रेंट पर देती हैं। इन्हें नियो-क्लाउड कहा जाता है। इन कंपनियों ने Nvidia के सपोर्ट से अपना बिजनेस खड़ा किया है। लेकिन अब खबर है कि साल 2027 में इन कंपनियों के लिए हालात मुश्किल हो सकते हैं। Nvidia ने CoreWeave, Lambda और Nebius जैसी कई कंपनियों में पैसा लगाया है। अब इन कंपनियों का भविष्य अनिश्चित नजर आ रहा है।",
+   "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "summary_en": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data.",
+   "category": "सब",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2026-12-30T13:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798524305441-puvk99.webp",
    "published": "2026-12-29T07:13:39Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d3c35ba41fb5",
-   "title": "युवाओं को नौकरी मिलने में आ रही दिक्कत, क्या सिर्फ AI जिम्मेदार है?",
-   "summary_hi": "एक नई स्टडी में यह बात सामने आई है कि युवाओं के लिए नौकरी के मौके पहले से ही कम हो रहे थे। लियोनार्डो कामाचो पेलेज की इस रिसर्च के मुताबिक, जिन कामों में AI का इस्तेमाल ज्यादा होता है, वहां युवाओं की भर्ती ChatGPT के आने से पहले ही कम होने लगी थी। यह स्टडी 2014 से 2025 के बीच के डेटा पर आधारित है। इससे साफ है कि युवाओं की बेरोजगारी के लिए सिर्फ AI को जिम्मेदार नहीं ठहराया जा सकता है।",
-   "title_en": "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study",
-   "summary_en": "Young workers were already losing employment opportunities in occupations highly exposed to artificial intelligence (AI) before ChatGPT entered the mainstream, according to a new study by independent researcher Leonardo Camacho Peláez. The study, titled The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT , analysed employment data across 294 US occupations between 2014 and 2025.",
-   "category": "रिसर्च",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769115199134-f75dbd6d-d601-417f-b0f3-0b98eb08fb01-8ux158.webp",
-   "published": "2026-12-29T06:23:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "21a1854d1fe4",
-   "title": "चीन की रोबोट कंपनी रॉबीएंट ने जुटाया भारी फंड",
-   "summary_hi": "चीन की कंपनी रॉबीएंट ने अपने ह्यूमनॉइड रोबोट बिजनेस को बढ़ाने के लिए बड़ी फंडिंग जुटाई है। इस कंपनी को एंट ग्रुप का सपोर्ट मिला है। कंपनी इस फंड का इस्तेमाल अपने AI मॉडल को बेहतर बनाने और रोबोट्स को मार्केट में उतारने के लिए करेगी। रॉबीएंट ने अपने काम को आगे बढ़ाने के लिए टी5 और लेजू रोबोटिक्स जैसी कंपनियों के साथ पार्टनरशिप भी की है। इससे चीन में ह्यूमनॉइड रोबोट्स बनाने की रेस और भी तेज हो गई है।",
-   "title_en": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
-   "summary_en": "China's Ant Group-backed humanoid robotics company Robbyant has raised 6 billion yuan (~$890 million) in a Series A funding round. More than 20 strategic and financial investors participated in the financing. Robbyant will use the proceeds to expand its humanoid business by advancing its foundation models and accelerating commercial deployment. The Shanghai-based embodied AI company has partnered with robot manufacturers Ti5 and Leju Robotics to support real-world deployment.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798521635633-kamh0f.webp",
-   "published": "2026-12-29T05:58:02Z",
    "likes": 0,
    "hi_src": "gemini"
   }
