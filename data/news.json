@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-30T10:04:50Z",
+ "updated": "2026-12-30T10:59:11Z",
  "sample": false,
  "items": [
+  {
+   "id": "609963d7f267",
+   "title": "हुवावे की कमाई 2026 में रिकॉर्ड स्तर पर पहुंचने की उम्मीद",
+   "summary_hi": "हुवावे टेक्नोलॉजीज को उम्मीद है कि 2026 में उनकी कमाई पहली बार 1 ट्रिलियन युआन के पार पहुंच जाएगी। कंपनी के रोटेटिंग चेयरमैन एरिक जू ने अपने नए साल के संदेश में यह जानकारी दी है। यह आंकड़ा कंपनी की पिछली कमाई के रिकॉर्ड से भी ज्यादा होगा। कंपनी का मानना है कि 2025 के मुकाबले उनकी ग्रोथ में काफी बढ़ोतरी देखने को मिलेगी। हुवावे का यह अनुमान कंपनी के भविष्य के बिजनेस प्लान के लिए काफी अहम माना जा रहा है।",
+   "title_en": "Huawei's 2026 Revenue Set to Hit Record $150 Billion",
+   "summary_en": "Huawei Technologies expects its 2026 revenue to exceed 1 trillion yuan (~$150 billion) for the first time, marking approximately 13.5% growth from 880.9 billion yuan in 2025. Rotating chairman Eric Xu announced the projection in his 2027 New Year message to employees. The figure would also surpass Huawei's previous revenue record of 891.4 billion yuan in 2020.",
+   "category": "मॉडल्स",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768999820309-b5ad5f1a-0a0d-42e2-b366-8c6c39cbb1ef-yklps4.webp",
+   "published": "2026-12-30T10:14:05Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "daeebf3a9982",
+   "title": "जिन डेटा साइंटिस्ट्स को अपने मैनेजर्स पर डाउट था, उन्हें कंपनी में अपने फ्यूचर पर भी शक था.",
+   "summary_hi": "2026 में भारत का डेटा और AI जॉब मार्केट बिजी रहा. बड़ी सर्विसेज फर्म्स ने नए डिप्लॉयमेंट रोल्स बनाए, वहीं स्टार्टअप्स ने सेम लोगों के लिए GCCs से कॉम्पिटिशन किया. AI ने हायरिंग का तरीका बदला, पर डिमांड अनइवन थी. AIM के मुताबिक टेक हायरिंग लौटी, जबकि GCCs पीछे रहे. भारत के IT यूनियन ने AI से जुड़े जॉब कट्स पर नेशनल रूल्स मांगे. ऐसे में एम्प्लॉयर्स का सवाल हायरिंग से ज्यादा ट्रेंड लोगों को रोके रखना था.",
+   "title_en": "Data Scientists Who Doubted Their Managers Doubted Their Future at the Firm Too",
+   "summary_en": "India's data and AI job market was busy in 2026. Big services firms built new deployment roles , startups competed with GCCs for the same people , and AI reshaped hiring itself . Demand was uneven. AIM found that tech hiring returned while GCCs held back , and India's IT union sought national rules on AI-linked job cuts . In that market, the question for employers was less how to hire than how to keep people they had already trained.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-bestfirm-managers.webp",
+   "published": "2026-12-30T09:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "6ddcdc6fd3b1",
    "title": "माइक्रोसॉफ्ट के AI चीफ की चेतावनी, जल्द ही AI एजेंट्स चलाएंगे कंपनियां",
@@ -811,34 +839,6 @@
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
    "published": "2026-12-28T11:45:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "31f965e96376",
-   "title": "क्या AI आपकी नौकरी छीन लेगा? डीपमाइंड की रिसर्च में हुआ बड़ा खुलासा",
-   "summary_hi": "गूगल डीपमाइंड के रिसर्चर्स का कहना है कि आज के AI मॉडल अकेले काम करने में तो बहुत अच्छे हैं, लेकिन एक साथ मिलकर काम करने में इन्हें काफी परेशानी होती है। इसी वजह से अभी तक AI ने इकोनॉमी को पूरी तरह नहीं बदला है। इंसान अपनी टीम के साथ मिलकर बेहतर काम कर सकते हैं, जिसे मोजेक इंटेलिजेंस कहा गया है। हालांकि, जब AI आपस में तालमेल बिठाना सीख जाएगा, तो कंपनियों और नौकरियों में बड़े बदलाव आ सकते हैं।",
-   "title_en": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-   "summary_en": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly.",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
-   "published": "2026-12-28T11:11:06Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b71f5bfb1126",
-   "title": "ब्लॉक कंपनी में छंटनी का असर",
-   "summary_hi": "फिनटेक कंपनी ब्लॉक में काम करने वाले इवान उरेना-वाल्डेस को उस समय नौकरी से निकाल दिया गया जब वह एक कैंडिडेट का इंटरव्यू ले रहे थे। कंपनी के सीईओ जैक डॉर्सी ने ईमेल के जरिए बड़े पैमाने पर छंटनी की घोषणा की थी। इवान करीब चार साल से इस कंपनी के साथ जुड़े हुए थे। फरवरी 2026 में हुई इस अचानक छंटनी से पूरी कंपनी में हड़कंप मच गया और कई कर्मचारियों को अपनी नौकरी से हाथ धोना पड़ा।",
-   "title_en": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
-   "summary_en": "Ivan Ureña-Valdes was in the middle of interviewing a candidate for a data analyst position at fintech company Block when he got a ping on his phone. A colleague was asking if he was okay. The entire company was reeling from the fallout after CEO Jack Dorsey announced mass layoffs in an email. Ureña-Valdes, who had worked at the company for nearly four years, was laid off in February 2026.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798019720147-bsry7m.jpg",
-   "published": "2026-12-28T11:05:18Z",
    "likes": 0,
    "hi_src": "gemini"
   }
