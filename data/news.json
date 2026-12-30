@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T06:28:12Z",
+ "updated": "2026-12-30T07:54:54Z",
  "sample": false,
  "items": [
+  {
+   "id": "a436c26cec93",
+   "title": "भारतीय AI के लिए साल 2026 रहा बेहद खास",
+   "summary_hi": "साल 2026 भारतीय AI के लिए एक बड़ा बदलाव लेकर आया है। इस साल भारत में AI इम्पैक्ट समिट का आयोजन हुआ, जिसमें दुनिया भर के लीडर्स और कई देशों के प्रमुख शामिल हुए। सरकार ने भी AI को बढ़ावा देने के लिए बजट में विदेशी कंपनियों को टैक्स में छूट दी है। साथ ही, सरकार अब अपने खुद के 20 AI मॉडल तैयार कर रही है और नेशनल डेटासेट यानी AIKosh का दायरा भी बढ़ा दिया गया है।",
+   "title_en": "The Architects of Indian AI: 11 Leaders Who Shaped a Landmark 2026",
+   "summary_en": "The year 2026 was transformational and significant for Indian AI across the board. The country hosted the India AI Impact Summit earlier this year, which drew over 250,000 attendees, global AI leaders, and even heads of state. Then there was the policy push. The Union Budget offered foreign AI infrastructure players a tax holiday to set up AI clusters. The central government has entrusted 20 indigenous foundational models for development and expanded the AIKosh national dataset.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798519337025-43fyt.webp",
+   "published": "2026-12-30T07:19:20Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "7e573fb69b2d",
    "title": "2027 में इंडियन AI की दिशा तय करने वाले 30 लोग",
@@ -825,20 +839,6 @@
    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
    "published": "2026-12-28T09:55:58Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "b29dfcc0743d",
-   "title": "Cyient के शेयरों में गिरावट, DLM यूनिट के गाइडेंस कम करने का असर",
-   "summary_hi": "इंजीनियरिंग और टेक्नोलॉजी कंपनी Cyient के शेयरों में भारी गिरावट देखने को मिली है। कंपनी की सब्सिडियरी Cyient DLM ने रॉ मटेरियल की कमी और सप्लाई चेन में दिक्कतों का हवाला देते हुए अपने रेवेन्यू ग्रोथ और मार्जिन गाइडेंस को कम कर दिया है। इस खबर के बाद Cyient DLM के शेयरों में भी बड़ी गिरावट आई और वे लोअर सर्किट पर पहुंच गए। मैन्युफैक्चरिंग बिजनेस का कंपनी के कुल रेवेन्यू में बड़ा हिस्सा है, जिससे निवेशकों की चिंता बढ़ गई है।",
-   "title_en": "Cyient’s AI Ambitions Face Earnings Test After DLM Unit Cuts Guidance",
-   "summary_en": "Engineering, technology and manufacturing company Cyient's shares fell nearly 7.8% intraday on December 28 after its subsidiary Cyient DLM cut its FY27 revenue growth and margin guidance, citing raw material shortages and supply-chain disruptions. Cyient DLM's shares crashed 20% and hit the lower circuit. The manufacturing business accounted for nearly 18% of the parent's consolidated revenue in Q2 FY27. In an exchange filing on December 24, Cyient DLM lowered its FY27 revenue growth guidance to 20–25%, from 25–30% earlier.",
-   "category": "कंपनियां",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/cyient-dlms-guidance-cut-puts-parent-cyients-earnings-in-focus",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1792746444248-remu5.webp",
-   "published": "2026-12-28T09:48:26Z",
    "likes": 0,
    "hi_src": "gemini"
   }
