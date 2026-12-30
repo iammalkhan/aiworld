@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T15:08:55Z",
+ "updated": "2026-12-30T16:04:02Z",
  "sample": false,
  "items": [
+  {
+   "id": "932ab6afe653",
+   "title": "ByteDance ने लॉन्च किया नया AI टूल SeedWorld",
+   "summary_hi": "ByteDance ने SeedWorld नाम का एक नया प्रोग्रामेबल वर्ल्ड मॉडल पेश किया है। यह AI टूल 4D दुनिया बनाने में मदद करता है, जिसमें साउंड, फिजिक्स और मेमोरी जैसी चीजें शामिल हैं। यूजर माउस, कीबोर्ड या अपनी आवाज से इसमें बदलाव कर सकते हैं। कंपनी का कहना है कि इस मॉडल की ट्रेनिंग से रोबोट्स को काम करने में मदद मिलती है। फिलहाल यह टूल अभी सिर्फ चुनिंदा कॉर्पोरेट पार्टनर्स के लिए ही उपलब्ध कराया गया है।",
+   "title_en": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "summary_en": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only.",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-e1798642166843.png",
+   "published": "2026-12-30T14:46:24Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "cbb9f8e25f6f",
    "title": "Google के Gemini AI कोड चोरी मामले की जांच कर रही है FBI",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768897470805-20854053-3938-4467-a73d-71b18acc1100-hbgw8d.webp",
    "published": "2026-12-29T07:24:01Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "d2f65f3889a0",
-   "title": "Tencent ने Enflame से खरीदे भारी मात्रा में AI चिप्स",
-   "summary_hi": "Tencent ने चीन की चिप बनाने वाली कंपनी Enflame से काफी बड़ी मात्रा में AI चिप्स और उससे जुड़ी सर्विसेज खरीदी हैं। यह खरीदारी साल के शुरुआती महीनों के दौरान की गई है। इस डील से पता चलता है कि Tencent अब अपने घरेलू चिप सप्लायर्स पर ज्यादा निर्भर हो रही है, क्योंकि अमेरिका की पाबंदियों के कारण एडवांस हार्डवेयर मिलना मुश्किल हो गया है। अब Enflame ने इस सप्लाई एग्रीमेंट को साल 2028 तक बढ़ाने का प्रस्ताव रखा है।",
-   "title_en": "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months",
-   "summary_en": "Tencent purchased 2.16 billion yuan (~$322 million) worth of AI chips and related services from Chinese chipmaker Enflame Technology between January and November 2026. The purchases accounted for 86.17% of Enflame's comparable sales during the period. The disclosure highlights Tencent's growing reliance on domestic AI chip suppliers as US restrictions limit China's access to advanced computing hardware. Enflame has proposed extending its supply arrangement with Tencent's affiliate through 2028.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798524305441-puvk99.webp",
-   "published": "2026-12-29T07:13:39Z",
    "likes": 0,
    "hi_src": "gemini"
   }
