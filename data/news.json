@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31T11:27:54Z",
+ "updated": "2026-12-31T12:22:40Z",
  "sample": false,
  "items": [
+  {
+   "id": "c3abe531a5a6",
+   "title": "Anthropic ने हैकर्स को रोका, सुरक्षा को बनाया अपनी प्राथमिकता",
+   "summary_hi": "इस हफ्ते Anthropic ने हैकर्स को अपने सिस्टम से दूर रखने में सफलता हासिल की है। कंपनी के CEO डारियो अमोदेई का कहना है कि इसमें किस्मत का भी बड़ा हाथ हो सकता है। अब कंपनी अपने बेहतरीन डेवलपर्स को सुरक्षा के काम में लगा रही है। अगले साल कंपनी के लिए सुरक्षा सबसे बड़ी प्राथमिकता होगी। अमोदेई का मानना है कि अगर हम अपने AI मॉडल को चोरी होने से नहीं बचा सकते, तो AI की रेस में आगे रहने का कोई फायदा नहीं है।",
+   "title_en": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "summary_en": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft.",
+   "category": "सब",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
+   "published": "2026-12-31T11:07:55Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "d7cb393fc217",
+   "title": "WIRED का 2026 न्यूज़ क्विज़: रोबोटिक डक से लेकर वायरल रैकून तक",
+   "summary_hi": "क्या आप जानना चाहते हैं कि इस साल टेक की दुनिया में क्या-क्या हुआ? यह साल टेक के मामले में काफी उथल-पुथल भरा रहा है। WIRED ने एक खास न्यूज़ क्विज़ तैयार किया है, जिसमें कुल 12 सवाल पूछे गए हैं। इन सवालों के जवाब देकर आप चेक कर सकते हैं कि आपने इस साल टेक की खबरों को कितनी बारीकी से फॉलो किया है। तो चलिए, देखते हैं कि आपको इस साल की टेक घटनाओं के बारे में कितनी जानकारी है।",
+   "title_en": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "summary_en": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "category": "सब",
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+   "published": "2026-12-31T11:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "d851ee321ded",
    "title": "Infosys का साइबर सिक्योरिटी बिज़नेस तेजी से बढ़ रहा है",
@@ -811,34 +839,6 @@
    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "published": "2026-12-29T13:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "26682ecdf4f2",
-   "title": "भारत में डेटा सेंटर की क्षमता तेजी से बढ़ेगी",
-   "summary_hi": "भारत में डेटा सेंटर की क्षमता आने वाले सालों में दोगुनी होने की उम्मीद है। रेटिंग एजेंसी ICRA के अनुसार, AI और क्लाउड सर्विसेज की बढ़ती डिमांड के कारण कंपनियां अपना विस्तार कर रही हैं। इस बड़े बदलाव के लिए भारी निवेश की जरूरत होगी। फिलहाल देश में डेटा सेंटर की क्षमता बढ़ रही है और साल 2029 तक यह काफी ज्यादा हो जाएगी। यह ग्रोथ डिजिटल इंडिया और नई टेक्नोलॉजी के बढ़ते इस्तेमाल को देखते हुए काफी अहम मानी जा रही है।",
-   "title_en": "India’s Data Centre Capacity to Double by 2029, Drawing ₹1.7 Lakh Cr: ICRA",
-   "summary_en": "India’s operational data centre capacity is expected to more than double to 3.9 GW by March 2029, requiring investments of ₹1.6–1.7 lakh crore, as rising demand for AI computing and cloud services drives expansion, rating agency ICRA said. The Ministry of Electronics and Information Technology (MeitY) puts India's current data centre capacity at around 1.8 GW . ICRA's assessment places operational capacity at 1.9 GW as of September 2026.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768894780870-02ad44a2-b2ca-4dc2-9ac6-aff7693e7667-ahn21e.webp",
-   "published": "2026-12-29T12:29:38Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "52d6ec774033",
-   "title": "भारत में बैंकों और NBFCs पर साइबर हमलों में भारी बढ़ोतरी",
-   "summary_hi": "भारत का बैंकिंग और फाइनेंशियल सेक्टर आजकल साइबर सुरक्षा की बड़ी चुनौतियों का सामना कर रहा है। डिजिटल बैंकिंग, AI और थर्ड-पार्टी टूल्स के बढ़ते इस्तेमाल के कारण ये खतरे बढ़ गए हैं। सरकार द्वारा राज्यसभा में दिए गए डेटा के मुताबिक, RBI के अंडर आने वाली कंपनियों ने साइबर हमलों की संख्या में काफी बढ़ोतरी दर्ज की है। पिछले साल के मुकाबले इस साल रिपोर्ट किए गए साइबर इंसिडेंट्स की संख्या दोगुनी से भी ज्यादा हो गई है।",
-   "title_en": "Cyber Losses at Indian Banks, NBFCs Surge 5.5x to ₹419 Cr in 2026",
-   "summary_en": "The banking and financial sector in India is currently facing a cybersecurity challenge amid rampant adoption of digital banking, AI, and third-party tools. The number of cybersecurity incidents reported by entities regulated by the Reserve Bank of India (RBI) more than doubled to 384 in 2026, as of December 21, compared to 181 incidents recorded in the whole of 2025, according to data shared by the government in the Rajya Sabha.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1780289593787-b4bau4.webp",
-   "published": "2026-12-29T12:19:05Z",
    "likes": 0,
    "hi_src": "gemini"
   }
