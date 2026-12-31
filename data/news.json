@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31T18:24:02Z",
+ "updated": "2026-12-31T19:28:41Z",
  "sample": false,
  "items": [
+  {
+   "id": "787488f77b6e",
+   "title": "AI की दुनिया में कई प्रोजेक्ट्स हुए फेल",
+   "summary_hi": "AI की दुनिया के लिए यह साल काफी मुश्किल रहा है। कई बड़ी कंपनियों के AI प्रोजेक्ट्स या तो बंद हो गए या उम्मीदों पर खरे नहीं उतरे। इसमें एप्पल का सिरी और ओपन AI का सुपर ऐप शामिल है। इसके अलावा, चैटबॉट प्लेटफॉर्म कैरेक्टर AI ने भी बैंकप्ट होने का फैसला लिया है। ऐसे कई स्टार्टअप्स और प्रोजेक्ट्स हैं जो इस साल फेल हो गए हैं। इन प्रोजेक्ट्स के बंद होने से AI इंडस्ट्री में काफी चर्चा है।",
+   "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "summary_en": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. The AI graveyard: a running list of projects and startups that didn’t make it Lauren Forristal TechCrunch Staff 10:30 AM PST · December 31, 2026 It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding.",
+   "category": "मॉडल्स",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+   "published": "2026-12-31T18:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "12ae03b2b92a",
+   "title": "CMU के नए तरीके से AI मॉडल की परफॉरमेंस में सुधार",
+   "summary_hi": "कार्नेगी मेलन यूनिवर्सिटी के रिसर्चर्स ने लेटेंट स्पेस प्रोग्रामिंग यानी LSP नाम का एक नया तरीका पेश किया है। यह तरीका AI मॉडल के काम करने के दौरान ही उसमें बदलाव कर सकता है। इसमें एक पावरफुल LLM कोड लिखकर मॉडल के इंटरनल स्टेट्स को बदलता है, जबकि मॉडल के वेट्स स्थिर रहते हैं। इस तकनीक के इस्तेमाल से MiniMax-H3 मॉडल की फिजिक्स से जुड़ी सवालों को हल करने की क्षमता काफी बढ़ गई है।",
+   "title_en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "summary_en": "Carnegie Mellon University (CMU) researchers have introduced Latent Space Programming (LSP). The method edits generative models while they generate. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen. On Physics-IQ Verified , the research team report that open-weight MiniMax-H3 rises from 39.8% to 64.9%. TL;DR What: LSP is a method. Its main base model, MiniMax-H3, has 33B dense parameters .",
+   "category": "रिसर्च",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/kzend4jqkik.jpg",
+   "published": "2026-12-31T17:58:14Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "b48775e7142e",
    "title": "मैथ्स के कठिन सवालों को हल कर रहा है AI",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
    "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
    "published": "2026-12-29T15:45:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "17a126bdef40",
-   "title": "गूगल के साल 2026 के बड़े AI अपडेट्स",
-   "summary_hi": "गूगल ने साल 2026 में किए गए अपने साठ बड़े AI अनाउंसमेंट्स की एक लिस्ट जारी की है। इस टाइमलाइन में हर महीने के हिसाब से कंपनी के सभी बड़े लॉन्च की जानकारी दी गई है। इसमें जेमिनी 4, जेमिनी ओमनी और पिक्सेल 11 जैसे कई नए प्रॉडक्ट्स और मॉडल्स शामिल हैं। गूगल ने बताया है कि कैसे उनके नए AI मॉडल्स और डिवाइसेज ने पूरे साल काम किया है। आप इस लिस्ट में कंपनी के सभी बड़े अपडेट्स देख सकते हैं।",
-   "title_en": "60 of our biggest announcements in 2026",
-   "summary_en": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-   "category": "मॉडल्स",
-   "source": "Google AI Blog",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
-   "published": "2026-12-29T15:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "8f5e311dbe36",
-   "title": "दिसंबर 2026 में गूगल के लेटेस्ट AI अपडेट्स",
-   "summary_hi": "गूगल ने दिसंबर 2026 में अपने लेटेस्ट AI अपडेट्स की जानकारी दी है। कंपनी ने अपने AI मॉडल और टेक्नोलॉजी में कई नए बदलाव किए हैं। इन अपडेट्स का मकसद यूजर्स के अनुभव को और बेहतर बनाना है। गूगल लगातार अपने डेटा और सिस्टम को अपग्रेड कर रहा है ताकि लोगों को लेटेस्ट फीचर्स मिल सकें। अगर आप गूगल के AI टूल्स का इस्तेमाल करते हैं, तो ये बदलाव आपके लिए काफी काम के साबित हो सकते हैं।",
-   "title_en": "The latest AI news we announced in December 2026",
-   "summary_en": "Here are Google’s latest AI updates from December 2026 \"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\" \"}@property --card-draw-percent{inherits:false;initial-value:.1%;syntax:\" \"}@property --card-border-gradient-angle{inherits:false;initial-value:83deg;syntax:\" \"}@property --gradient-angle{inherits:false;initial-value:145deg;syntax:\" \"}@property --card-color-1{inherits:false;initial-value:#4285f4;syntax:\" \"}@property --card-color-2{inherits:false;initial-value:#ea4335;syntax:\" \"}@property --card-color-3{inherits:false;initial-value:#fbbc04;syntax:\" \"}@property --card-color-4{inherits:false;initial-value:#34a853;syntax:\" \"}@layer base, legacy, legacy-overrides, tokens, components, pages, themes;@layer base{html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;font-family:sans-serif}body{display:flex;flex-direction:column;margin:0;min-height:100vh;overflow-x:hidden}article,details,footer,header,main,nav,section,summary{display:block}sup,video{vertical-align:initial}video{display:inline-block}a{background:0 0}a:active,a:hover,main{outline:0}b{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;font-weight:700}h1{font-size:2em}small{font-size:80%}sup{font-size:75%;line-height:0;position:relative;top:-.5em}img{border:0}svg:not(:root){overflow:hidden}hr{box-sizing:initial;height:0}button,input,select{color:inherit;font:inherit;margin:0}button{-webkit-appearance:button;-moz-appearance:button;appearance:button;cursor:pointer;overflow:visible}button,select{text-transform:none}button[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input{-webkit-hyphens:none;hyphens:none;line-height:normal}input[type=search]{-webkit-appearance:textfield;-moz-appearance:textfield;appearance:textfield;box-sizing:initial}input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}div,form,h1,h2,h3,h4,li,ol,p,ul{margin:0;padding:0}[data-loading]{filter:blur(6px);transition:all .4s ease-in}[slot]{display:none}*,.uni-page,:after,:before{box-sizing:border-box}.uni-page{margin-inline:auto;max-width:1440px;max-width:var(--grid-max-width,1440px);padding-inline:16px;padding-inline:var(--grid-margin,16px);width:100%}.uni-page--fullbleed{max-width:none;padding-inline:0}.uni-grid{grid-gap:12px;grid-gap:var(--grid-gap,16px);display:grid;gap:12px;gap:var(--grid-gap,16px);grid-template-columns:repeat(4,minmax(0,1fr));grid-template-columns:repeat(var(--grid-columns,4),minmax(0,1fr));width:100%}[class*=uni-grid__col--span-]{grid-column-end:span 4;grid-column-end:span var(--grid-columns,4)}.uni-grid__col--span-4{grid-column-end:span 4}.uni-grid__col--span-12{grid-column-end:span 12}@media(min-width:481px){.uni-grid__col--span-6-tablet{grid-column-end:span 6}.uni-grid__col--span-8-tablet{grid-column-end:span 8}.uni-grid__col--span-12-tablet{grid-column-end:span 12}.uni-grid__col--start-1-tablet{grid-column-start:1}.uni-grid__col--start-3-tablet{grid-column-start:3}}@media(min-width:1025px){.uni-grid__col--span-2-desktop{grid-column-end:span 2}.uni-grid__col--span-8-desktop{grid-column-end:span 8}.uni-grid__col--start-3-desktop{grid-column-start:3}}.uni-grid__col--layout-6{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-6{grid-column:4/span 6}}.uni-grid__col--layout-8{grid-column:1/-1}@media(min-width:1025px){.uni-grid__col--layout-8{grid-column:3/span 8}}.site-content{flex:1 0 0}}@layer legacy{body,h1,h2,h3,h4{font-family:Google Sans,roboto,arial,helvetica}.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}p+p{margin-top:12px}@media(min-width:600px){.h-c-copy,.rich-text,p{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){.h-c-copy,.rich-text,p{font-size:16px;letter-spacing:0;line-height:1.625}p+p{margin-top:16px}}hr{border:solid #dadce0;border-width:1px 0 0;clear:both;height:0;margin-bottom:19px;margin-top:20px}i{font-style:italic}b{font-weight:700}a{color:#1a73e8;-webkit-text-decoration:none;text-decoration:none}a:visited{color:#7b1fa2}a:focus,a:hover{-webkit-text-decoration:none;text-decoration:none}a:focus{background:#f1f3f4;outline:4px solid rgba(32,33,36,.06)}a img{border:0}ol,ul,ul li ul{margin-left:20px}ol,ul{list-style-position:outside;margin-bottom:20px}ul li ul{margin-bottom:0}li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}@media(min-width:600px){li{font-size:14px;letter-spacing:.25px;line-height:1.7142857143}}@media(min-width:1024px){li{font-size:16px;letter-spacing:0;line-height:1.625}}img{-ms-interpolation-mode:bicubic;display:inline-block;height:auto;max-width:100%;vertical-align:middle}select{width:100%}@media(min-width:600px){h1{font-size:38px;letter-spacing:0;line-height:1.1578947368}}@media(min-width:1024px){h1{font-size:56px;letter-spacing:-.5px;line-height:1.1785714286}}h2,h3,h4{font-size:24px;line-height:1.3333333333}@media(min-width:600px){h2{font-size:32px;letter-spacing:0;line-height:1.25}}@media(min-width:1024px){h2{font-size:44px;letter-spacing:-.5px;line-height:1.1818181818}}h3,h4{font-size:20px;line-height:1.4}@media(min-width:600px){h3{font-size:24px;letter-spacing:0;line-height:1.3333333333}}@media(min-width:1024px){h3{font-size:32px;letter-spacing:0;line-height:1.25}}h4{font-size:16px;line-height:1.625}@media(min-width:600px){h4{font-size:16px;letter-spacing:0;line-height:1.625}}@media(min-width:1024px){h4{font-size:22px;letter-spacing:0;line-height:1.3636363636}}a:focus .focusable{outline:1px dotted #212121;outline:5px auto -webkit-focus-ring-color}.rich-text>p{font-size:inherit;line-height:inherit}.uni-progressive-image--blur{filter:blur(4px)}h2{margin-bottom:20px}@media(min-width:1024px){h2{margin-bottom:40px}}h1,h2,h3,h4{-webkit-hyphens:manual;hyphens:manual}a:hover{cursor:pointer}a:focus,a:hover,a:visited{color:#174ea6}a:focus{background:0 0;border-radius:2px;outline:2px solid #174ea6;outline-offset:0}[slot]{display:none}.uni-component-spacing{margin-block-end:60px}@media(min-width:1024px){.uni-component-spacing{margin-block-end:80px}}.h-c-icon--social{fill:#202124;padding:2px;vertical-align:top}.h-c-icon--color-text{fill:#202124}a:visited.kw-button--high-emphasis{background-color:#1a73e8;color:#fff;display:block;padding:13px 24px 11px;text-align:center}a:visited.kw-button--high-emphasis:hover{background-color:#185abc;color:#fff}@media(forced-colors:active){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}@media(prefers-contrast:forced){a:visited.kw-button--high-emphasis:hover{border:2px solid #1a73e8}}a:visited.kw-button--high-emphasis:active{background-color:#185abc}a:hover .cta{color:#4285f4}a:hover .cta...",
-   "category": "सब",
-   "source": "Google AI Blog",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
-   "published": "2026-12-29T15:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
