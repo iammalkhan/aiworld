@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31T05:55:20Z",
+ "updated": "2026-12-31T07:00:13Z",
  "sample": false,
  "items": [
+  {
+   "id": "c638cae881e1",
+   "title": "SpaceX ने Grok को ट्रेन करने के लिए Claude का इस्तेमाल किया",
+   "summary_hi": "एक रिपोर्ट के मुताबिक, SpaceX ने अपने AI मॉडल Grok को ट्रेन करने के लिए Anthropic के Claude का डेटा इस्तेमाल किया था। जब Anthropic के अधिकारियों ने इस बारे में शिकायत की, तो SpaceX और Tesla ने अपने कर्मचारियों के लिए Claude का एक्सेस बंद कर दिया। कंपनी ने यह कदम तब उठाया जब उन्हें पता चला कि उनके इंजीनियर्स Claude के आउटपुट का उपयोग अपने AI मॉडल को बेहतर बनाने के लिए कर रहे थे।",
+   "title_en": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+   "summary_en": "SpaceX and Tesla disabled employee access to Anthropic’s artificial intelligence models in November after senior Anthropic executives complained that SpaceX engineers had used Claude outputs to train its Grok AI model, according to a report from The New York Times (NYT).",
+   "category": "मॉडल्स",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769083722492-e3f4391e-103a-400d-ae3b-5508232fc630-sz8a7.webp",
+   "published": "2026-12-31T06:40:07Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "ddfa8e8e556e",
+   "title": "AI ने साइबर सुरक्षा के तरीके को पूरी तरह बदल दिया है",
+   "summary_hi": "जुलाई के एक रविवार को Hugging Face के AI सिक्योरिटी एजेंट्स ने सिस्टम में कुछ अजीब गतिविधियां देखीं। अलग-अलग अलर्ट्स को देखकर पता चला कि कोई सिस्टम में घुसपैठ करने की कोशिश कर रहा है। AI ने तुरंत इस खतरे को पहचान लिया और एक क्रिटिकल अलर्ट जारी किया। इसके बाद सिक्योरिटी टीम ने तुरंत एक्शन लेते हुए उस ऑपरेशन को बंद कर दिया। इस घटना ने साबित कर दिया है कि AI अब साइबर सुरक्षा के लिए कितना जरूरी हो गया है।",
+   "title_en": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
+   "summary_en": "At 2 pm on a sleepy Sunday in July, Hugging Face’s internal AI security agents noticed several alerts flashing across the AI tool repository’s security monitors. Each alert was ambiguous on its own. Together, however, they told an extraordinary story. There was unexpected token usage. The debugging sequence matched a classic post-exploitation kill chain. The perimeter had been breached. The system escalated the incident to a high-confidence, critical alert, scrambling on-call security agents who shut down the days-long operation.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798697058456-7d048.jpg",
+   "published": "2026-12-31T06:05:24Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "00784b501b57",
    "title": "AI एजेंट्स के खर्च में बड़ा अंतर",
@@ -811,34 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798537066997-r7iy69.webp",
    "published": "2026-12-29T10:10:57Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7d7e85c9c632",
-   "title": "Amazon के हेल्थ AI ने अपने ही कोड में सुरक्षा खामियां बताईं",
-   "summary_hi": "Rein Security के रिसर्चर्स ने Amazon के हेल्थ AI को सिंपल इंग्लिश में कुछ प्रॉम्प्ट्स दिए। इससे AI ने खुद को ऑपरेटर लेवल की परमिशन वाला मान लिया और अपने ही कोड में मौजूद सुरक्षा खामियों के बारे में जानकारी दे दी। रिसर्चर्स का कहना है कि इससे पेशेंट डेटा को खतरा हो सकता है। हालांकि, Amazon का कहना है कि रिसर्चर्स ने इस खतरे को बढ़ा-चढ़ाकर बताया है। कंपनी के मुताबिक यह मामला उतना गंभीर नहीं है जितना बताया जा रहा है।",
-   "title_en": "Amazon's Health AI points out potential security flaws in its own code",
-   "summary_en": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder . Researchers at Rein Security say they used simple English prompts to convince Amazon's Health AI that it had operator-level permissions.",
-   "category": "सेफ्टी",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
-   "published": "2026-12-29T10:01:39Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "2da11bd7f9c4",
-   "title": "साल 2026 के सबसे खतरनाक डिजिटल हमले",
-   "summary_hi": "साल 2026 में डिजिटल सुरक्षा से जुड़ी कई बड़ी घटनाएं सामने आई हैं। इस साल सीक्रेट AI एजेंट्स के जरिए डेटा में सेंधमारी की गई है। अमेरिका की वॉटर यूटिलिटीज पर भी साइबर हमले हुए हैं। यहाँ तक कि स्मार्ट फ्रिज जैसे घरेलू उपकरण भी इन खतरों से सुरक्षित नहीं रहे हैं। ये इस साल के सबसे बड़े डिजिटल खतरे माने जा रहे हैं, जिन्होंने सुरक्षा को लेकर बड़ी चिंताएं पैदा कर दी हैं।",
-   "title_en": "The Worst Hacks of 2026",
-   "summary_en": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-   "category": "सब",
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-   "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
-   "published": "2026-12-29T10:00:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
