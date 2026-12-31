@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31T19:28:41Z",
+ "updated": "2026-12-31T20:23:42Z",
  "sample": false,
  "items": [
+  {
+   "id": "a1e8725328a2",
+   "title": "AI अब बना रहा है अजीबोगरीब मैथ",
+   "summary_hi": "AI अब खुद से नए आइडियाज पर काम कर रहा है। हाल ही में OpenAI ने अपने AI एजेंट्स को मैथ और कंप्यूटर साइंस में नई खोज करने के लिए छोड़ दिया था। अब ये AI ऐसे मैथ के तरीके ढूंढ रहा है जो एक्सपर्ट्स को भी काफी अजीब लग रहे हैं। कंपनी का मानना है कि AI अब खुद से ऐसी चीजें सोच पा रहा है जो पहले मुमकिन नहीं थीं। यह तकनीक भविष्य में बड़े बदलाव ला सकती है।",
+   "title_en": "AI is coming up with math that even experts find strange",
+   "summary_en": "AI may be coming up with ideas of its own now, including a strange new kind of math. AI is coming up with math that even experts find strange Connie Loizos 11:27 AM PST · December 31, 2026 AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+   "published": "2026-12-31T19:27:58Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "787488f77b6e",
    "title": "AI की दुनिया में कई प्रोजेक्ट्स हुए फेल",
@@ -825,20 +839,6 @@
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
    "published": "2026-12-29T16:05:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bb7cf6f444d2",
-   "title": "2027 में AI का इस्तेमाल होगा सस्ता, लेकिन बनाना होगा महंगा",
-   "summary_hi": "AI के इन्वेस्टर्स और फाउंडर्स का मानना है कि साल 2027 तक AI का इस्तेमाल करना काफी सस्ता हो जाएगा। हालांकि, इसे बनाना और इसके लिए इंफ्रास्ट्रक्चर तैयार करना पहले से ज्यादा महंगा हो सकता है। इससे AI कंपनियों के बीच कॉम्पिटिशन का तरीका पूरी तरह बदल जाएगा। साथ ही, बड़ी AI लैब्स पर अपनी प्राइसिंग को लेकर काफी दबाव बढ़ेगा। इन बदलावों को देखते हुए अब इन्वेस्टर्स भी यह तय कर रहे हैं कि उन्हें अपना पैसा कहां लगाना चाहिए।",
-   "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
-   "summary_en": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
-   "published": "2026-12-29T15:45:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
