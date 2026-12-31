@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31T08:25:10Z",
+ "updated": "2026-12-31T09:29:41Z",
  "sample": false,
  "items": [
+  {
+   "id": "7ac4dc65714d",
+   "title": "अलीबाबा ने नए Qwen-Audio-4 वॉइस मॉडल लॉन्च किए",
+   "summary_hi": "अलीबाबा की Qwen टीम ने तीन नए वॉइस मॉडल पेश किए हैं। इनमें Qwen-Audio-4-Live रियल-टाइम बातचीत के लिए है, Qwen-Audio-4-ASR बातों को टेक्स्ट में बदलता है और Qwen-Audio-4-TTS टेक्स्ट से आवाज बनाता है। ये सभी मॉडल केवल अलीबाबा की होस्टेड API पर काम करते हैं। कंपनी ने इनका कोई भी डाउनलोड करने वाला वर्जन या वेट्स जारी नहीं किए हैं, इसलिए इन्हें अपने कंप्यूटर पर चलाना फिलहाल मुमकिन नहीं है। यह सर्विस इस्तेमाल करने के लिए पैसे देने होंगे।",
+   "title_en": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "summary_en": "Alibaba’s Qwen team has released Qwen-Audio-4 , a series of 3 hosted speech models. Qwen-Audio-4-Live handles real-time conversation, Qwen-Audio-4-ASR transcribes, and Qwen-Audio-4-TTS generates speech. An active Live session costs $0.00065 per second , or $0.039 per minute. TL;DR Size: Live accepts 64K max input ; the TTS page lists 1M context . Runs on: Alibaba’s hosted API only. We found no downloadable weights, so no local GPU or quantized option.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-2-scaled.png",
+   "published": "2026-12-31T08:32:43Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "3a6de6379d2f",
+   "title": "आंध्र प्रदेश में स्टूडेंट्स और स्टार्टअप्स को ₹100 प्रति घंटे में मिलेंगे NVIDIA H100 GPUs",
+   "summary_hi": "आंध्र प्रदेश ने एक नई पहल शुरू की है, जिसके तहत स्टूडेंट्स, स्टार्टअप्स और रिसर्चर्स को NVIDIA H100 GPUs सिर्फ ₹100 प्रति घंटे में मिलेंगे. 'AI Living Labs' नाम की इस पहल से यूज़र्स बिना हार्डवेयर खरीदे और मेंटेन किए रिज़र्व्ड GPU कंप्यूटिंग कैपेसिटी किराये पर ले सकते हैं. इससे स्टूडेंट्स, छोटे स्टार्टअप्स और इंडिपेंडेंट डेवलपर्स को हाई-परफॉर्मेस कंप्यूटिंग इंफ्रास्ट्रक्चर का एक्सेस मिलेगा, जिसे खरीदना और ऑपरेट करना आमतौर पर बहुत महंगा होता है.",
+   "title_en": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour",
+   "summary_en": "Andhra Pradesh has launched an initiative offering students, startups and researchers access to NVIDIA H100 graphics processing units ( GPUs ) for ₹100 an hour. The initiative, called AI Living Labs, will allow users to rent reserved GPU computing capacity without having to buy and maintain the hardware themselves. The move gives students, smaller startups, and independent developers access to high-performance computing infrastructure, which can otherwise be expensive to procure and operate.",
+   "category": "रिसर्च",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767091548101-032a99ea-5d88-4dbc-814a-3379167eacdc-prztyt.webp",
+   "published": "2026-12-31T06:50:43Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "c638cae881e1",
    "title": "SpaceX ने Grok को ट्रेन करने के लिए Claude का इस्तेमाल किया",
@@ -27,6 +55,20 @@
    "url": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798697058456-7d048.jpg",
    "published": "2026-12-31T06:05:24Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "656eeec69177",
+   "title": "CES 2027: सैमसंग, इंटेल और LG के नए अपडेट्स",
+   "summary_hi": "CES 2027 इवेंट 6 से 9 जनवरी तक होने वाला है, जिसके मुख्य प्रेस इवेंट 4 और 5 जनवरी को होंगे। इस इवेंट में कई नई चीजें सामने आ सकती हैं, हालांकि कुछ जानकारी लीक और रिटेल लिस्टिंग पर आधारित है। LG ने अपने CLOiD होम रोबोट का नया वर्शन दिखाने की तैयारी की है, जो अब चल भी सकेगा। इस इवेंट में सैमसंग के ह्यूमनॉइड और इंटेल के नोवा लेक मॉडल को लेकर भी काफी चर्चा हो रही है।",
+   "title_en": "CES 2027: Samsung’s Rumoured Humanoid, Intel’s Nova Lake, and Every Big Leak So Far",
+   "summary_en": "CES 2027 runs from January 6 to 9, with the biggest press events on January 4 and 5. Some of what follows has been announced. Much of it comes from leaks, unnamed officials and retail listings, and could change or never appear. We have marked which is which. What Has Been Announced LG’s robot gets legs. LG will show a walking version of its CLOiD home robot on January 5, according to TVwithThinus.",
+   "category": "सब",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769125652595-ba320c29-cf33-4d61-9022-5322b1fffca5-0ea9vs.webp",
+   "published": "2026-12-31T03:39:00Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -797,48 +839,6 @@
    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
    "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
    "published": "2026-12-29T11:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "10afd5b548e5",
-   "title": "Coforge ने इंश्योरेंस सेक्टर के लिए लॉन्च किया नया एजेंटिक AI सॉल्यूशन",
-   "summary_hi": "Coforge ने इंश्योरेंस कंपनियों के लिए नया एजेंटिक AI सॉल्यूशन पेश किया है. यह प्रॉपर्टी, कैजुअल्टी और स्पेशलिटी इंश्योरेंस कंपनियों को नए राज्यों में विस्तार करने और नए इंश्योरेंस प्रोडक्ट्स लॉन्च करने में मदद करेगा. इसे एजेंटिक स्टेट एंड प्रोडक्ट रोलआउट कहा गया है, जो नए मार्केट्स में लॉन्च प्रोसेस के कुछ हिस्सों को ऑटोमेट करता है. इसका मकसद रेगुलेटरी कंट्रोल्स बनाए रखते हुए समय और खर्च कम करना है. यह जून 2026 में आए NEXA एजेंटिक AI प्लेटफॉर्म पर आधारित है.",
-   "title_en": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
-   "summary_en": "Coforge has launched an agentic AI solution to help property and casualty and speciality insurers expand into new states and introduce insurance products. Coforge calls the solution an agentic state and product rollout, designed to automate parts of the process of launching products in new markets. The company aims to reduce launch times and costs while maintaining regulatory controls. The offering builds on NEXA, Coforge's agentic AI platform for insurance, launched in June 2026.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798109856890-56p9tl.webp",
-   "published": "2026-12-29T10:28:11Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "4cbadad64a6e",
-   "title": "माइक्रोसॉफ्ट का नया प्रयोग: बिना बॉस के बेहतर काम कर रहे AI एजेंट्स",
-   "summary_hi": "माइक्रोसॉफ्ट के रिसर्चर्स ने एक नया तरीका टेस्ट किया है जिसमें AI एजेंट्स बिना किसी बॉस के काम करते हैं। इस तरीके में कोई भी AI एजेंट जरूरत पड़ने पर दूसरे साथी को खुद चुन सकता है। रिसर्च में देखा गया कि ऐसे फ्लेक्सिबल एजेंट्स ने फिक्स्ड टीम के मुकाबले बेहतर रिजल्ट दिए और इनका खर्च भी काफी कम आया। हालांकि, अभी भी यह बहस जारी है कि क्या काम के लिए इन AI एजेंट्स का इस्तेमाल करना सही है या नहीं।",
-   "title_en": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-   "summary_en": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate.",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
-   "published": "2026-12-29T10:16:13Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "bf757d0709ac",
-   "title": "सेरेब्रस कंपनी पर लगा निवेशकों को धोखा देने का आरोप",
-   "summary_hi": "सेरेब्रस सिस्टम्स नाम की कंपनी के खिलाफ अमेरिका में एक बड़ा केस दर्ज हुआ है। निवेशकों का आरोप है कि कंपनी ने अपने AI चिप्स की उम्र के बारे में गलत जानकारी दी थी। शिकायत में कहा गया है कि ये चिप्स कंपनी के दावे से काफी जल्दी खराब हो जाते हैं। कंपनी पर यह भी आरोप है कि उन्होंने अपनी कमाई को बेहतर दिखाने के लिए उपकरणों की लाइफ को बढ़ा-चढ़ाकर पेश किया था, जिससे निवेशकों को गुमराह किया गया।",
-   "title_en": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO",
-   "summary_en": "Cerebras Systems is facing a securities class action lawsuit over allegations that it misrepresented the lifespan of its wafer-scale AI processors in its May 2026 IPO . Filed on December 22 in the US District Court for the Northern District of California, the complaint alleged that the company's processors wear out faster than disclosed. It also claimed that Cerebras overstated equipment lifespans, thereby inflating its reported financial performance.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798537066997-r7iy69.webp",
-   "published": "2026-12-29T10:10:57Z",
    "likes": 0,
    "hi_src": "gemini"
   }
