@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T23:47:26Z",
+ "updated": "2026-12-31T00:47:38Z",
  "sample": false,
  "items": [
+  {
+   "id": "00784b501b57",
+   "title": "AI एजेंट्स के खर्च में बड़ा अंतर",
+   "summary_hi": "हाल ही में 15 अलग-अलग AI एजेंट्स का तुलनात्मक टेस्ट किया गया। इसमें पाया गया कि एक ही AI मॉडल का इस्तेमाल करने पर भी अलग-अलग कंपनियों के खर्च में काफी अंतर आता है। सबसे सस्ते और महंगे विकल्प के बीच बिल का अंतर चार गुना तक हो सकता है। रिसर्च में सामने आया कि प्रॉम्प्ट की लंबाई से बिल पर ज्यादा असर नहीं पड़ता, बल्कि काम के स्टेप्स बढ़ने से खर्च बढ़ जाता है। इनमें से ज्यादातर टूल्स ओपन सोर्स हैं।",
+   "title_en": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "summary_en": "Key Takeaways Codex CLI ranks 1st: lowest cost per solved task, at $0.94, and a sandbox by default. Across the same 5 models, the dearest harness here cost 1.7 times the cheapest. With 1 model fixed, the gap grew to 4.1 times. A big opening prompt did not predict a big bill. More steps did. 12 of the 15 are open source.",
+   "category": "मॉडल्स",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png",
+   "published": "2026-12-30T22:40:23Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "198378b60eb0",
    "title": "NEJM AI में अब रिव्यु के लिए AI का इस्तेमाल होगा",
@@ -825,20 +839,6 @@
    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
    "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
    "published": "2026-12-29T10:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dbeef7effb92",
-   "title": "OpenAI के Codex Cloud से अब ब्राउज़र में देखें iPhone ऐप्स का प्रीव्यू",
-   "summary_hi": "OpenAI ने Codex Cloud पेश किया है, जिससे आप अपने ब्राउज़र में ही iPhone और iPad ऐप्स को डेवलप और टेस्ट कर सकते हैं। इसके लिए आपको Xcode सेटअप करने की जरूरत नहीं है। यह फीचर ChatGPT Plus, Pro और Business यूजर्स के लिए उपलब्ध है। आप डेस्कटॉप या iPhone पर ऐप्स का लाइव प्रीव्यू देख सकते हैं। हालांकि, यह सुविधा Android या Apple Watch के लिए नहीं है और फाइनल इंस्टॉलेशन के लिए अभी भी Mac की जरूरत होगी।",
-   "title_en": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-   "summary_en": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder .",
-   "category": "सब",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
-   "published": "2026-12-29T09:35:14Z",
    "likes": 0,
    "hi_src": "gemini"
   }
