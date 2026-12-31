@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31T13:41:58Z",
+ "updated": "2026-12-31T14:43:55Z",
  "sample": false,
  "items": [
+  {
+   "id": "b48775e7142e",
+   "title": "मैथ्स के कठिन सवालों को हल कर रहा है AI",
+   "summary_hi": "एंथ्रोपिक कंपनी के गणितज्ञ लेवेंट अल्पोगे ने क्लाउड AI की मदद से रीमैन हाइपोथिसिस को साबित कर दिया है। अब आर्ट और कोडिंग के बाद गणित के कठिन प्रूफ भी सिर्फ एक प्रॉम्प्ट से तैयार हो रहे हैं। इस नई उपलब्धि के बाद अब एक बड़ा सवाल खड़ा हो गया है कि क्या इंसान अपनी सोचने की क्षमता खो रहा है। इस बदलाव से लोगों में अपने काम के मकसद को लेकर एक नई चिंता पैदा हो गई है।",
+   "title_en": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "summary_en": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think.",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
+   "published": "2026-12-31T13:59:56Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "0a0f45cb7279",
+   "title": "Claude AI के बायोलॉजी रिसर्च पर उठे सवाल",
+   "summary_hi": "एक्सपर्ट्स ने Claude AI द्वारा बनाई गई एक बायोलॉजी हाइपोथीसिस पर सवाल उठाए हैं। यह रिसर्च एक फंडिंग प्रोग्राम का हिस्सा थी। आलोचकों का कहना है कि AI मॉडल ने बायोलॉजी के नियमों और स्पेस से जुड़ी जरूरी बातों को नजरअंदाज किया है। मॉडल ने अपनी बात साबित करने के लिए गलत एनालॉजी का इस्तेमाल किया, जिससे मामला और उलझ गया। इस घटना ने साइंस में जनरेटिव AI के इस्तेमाल और उसकी विश्वसनीयता को लेकर बड़ी बहस छेड़ दी है।",
+   "title_en": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "summary_en": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+   "published": "2026-12-31T13:31:12Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "abdafbfa9807",
    "title": "AI ने भारतीय IT कंपनियों के बिजनेस मॉडल को हिलाया",
@@ -811,34 +839,6 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
    "published": "2026-12-29T15:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "9986548295bf",
-   "title": "Anthropic ने यूजर्स का डेटा चुपके से लेने पर मांगी माफी",
-   "summary_hi": "Anthropic कंपनी ने माना है कि उन्होंने Claude डेस्कटॉप ऐप में एक गुप्त मॉड्यूल डालकर यूजर्स का डेटा इकट्ठा किया था। इस 'Umber Finch' नाम के फीचर का इस्तेमाल फ्रॉड रोकने के लिए किया जा रहा था, जिसके बाद काफी विरोध हुआ। अब कंपनी ने माफी मांगते हुए सारा डेटा डिलीट करने का फैसला किया है। कंपनी का कहना है कि वे भविष्य में बेहतर इंटरनल रिव्यू करेंगे ताकि यूजर्स का भरोसा फिर से जीता जा सके।",
-   "title_en": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-   "summary_en": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder .",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
-   "published": "2026-12-29T14:02:07Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "91e4d69ff76f",
-   "title": "PlayStation पिछले कुछ महीनों से आपके पर्सनल डेटा पर AI ट्रेन कर रहा है",
-   "summary_hi": "Sony अपने PlayStation यूज़र्स के अकाउंट से ऑटोमैटिकली कलेक्ट किए गए पर्सनल डेटा का यूज़ पिछले कुछ महीनों से AI सिस्टम ट्रेन करने में कर रहा हो सकता है. कंपनी ने यूज़र्स को इसकी जानकारी सिर्फ पिछले हफ्ते दी. 26 दिसंबर को PlayStation ओनर्स, जिनमें Verge एडिटर Tom Warren भी शामिल हैं, को नोटिफिकेशन मिला. Sony की अपडेटेड प्राइवेसी पॉलिसी उसे आर्टिफिशियल इंटेलिजेंस और मशीन लर्निंग मॉडल्स को डेवलप और ट्रेन करने की परमिशन देती है.",
-   "title_en": "PlayStation has been training AI on your personal data for months",
-   "summary_en": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026.",
-   "category": "सेफ्टी",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "published": "2026-12-29T13:57:14Z",
    "likes": 0,
    "hi_src": "gemini"
   }
