@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-01T13:42:32Z",
+ "updated": "2027-01-01T14:39:51Z",
  "sample": false,
  "items": [
+  {
+   "id": "02e246413791",
+   "title": "SpaceXSI ने लॉन्च किया नया AI मॉडल Grok 5",
+   "summary_hi": "SpaceXSI ने अपना नया AI मॉडल Grok 5 बीटा में लॉन्च कर दिया है। यह मॉडल कोडिंग, इंजीनियरिंग और नॉलेज वर्क के लिए बनाया गया है। कंपनी का कहना है कि पुराने मॉडल के मुकाबले इसमें काफी सुधार हुआ है। हालांकि, अभी भी OpenAI और Anthropic के AI मॉडल्स इस रेस में आगे बने हुए हैं। यह नया अपडेट कंपनी के प्लेटफॉर्म पर काम को और बेहतर बनाने के लिए लाया गया है।",
+   "title_en": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "summary_en": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+   "published": "2027-01-01T13:23:51Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "c6fd94d5401c",
    "title": "2027 के नए टेक नियम",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1767125206583-5597fd6f-c4f5-4aa7-aaa2-e3d2986a7f90-80uhel.webp",
    "published": "2026-12-30T02:00:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "64ebc72ed8fe",
-   "title": "साल 2026 की सबसे बेहतरीन टेक स्टोरीज",
-   "summary_hi": "टेकक्रंच ने साल 2026 की अपनी पसंदीदा और सबसे खास खबरों की लिस्ट शेयर की है। इन स्टोरीज में साइबर सिक्योरिटी, डिफेंस, एआई, इलेक्ट्रिक गाड़ियां और ऑटोनॉमस व्हीकल्स जैसे विषय शामिल हैं। इसके अलावा वेंचर कैपिटल और क्लाइमेट टेक से जुड़ी खबरें भी इस लिस्ट का हिस्सा हैं। टीम ने काफी मेहनत और रिसर्च करके इन ओरिजिनल स्टोरीज को पब्लिश किया है, ताकि रीडर्स को टेक की दुनिया की अंदरूनी जानकारी मिल सके और वे बिजनेस को बेहतर समझ सकें।",
-   "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "summary_en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. We dug, we pestered, we published: our favorite scoops of 2026 Kirsten Korosec Zack Whittaker 3:23 PM PST · December 29, 2026 Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world.",
-   "category": "सब",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
-   "published": "2026-12-29T23:23:56Z",
    "likes": 0,
    "hi_src": "gemini"
   }
