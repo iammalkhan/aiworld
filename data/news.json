@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-01T18:17:17Z",
+ "updated": "2027-01-01T19:32:47Z",
  "sample": false,
  "items": [
+  {
+   "id": "141e9de57286",
+   "title": "सोशल मीडिया फीड पर कंट्रोल कैसे वापस पाएं",
+   "summary_hi": "सोशल मीडिया छोड़ना सुनने में आसान लगता है, लेकिन असल में यह काफी मुश्किल काम है। अगर आप सोशल मीडिया छोड़ना नहीं चाहते हैं, लेकिन अपनी फीड से परेशान हो चुके हैं, तो आप कुछ आसान कदम उठा सकते हैं। इन तरीकों से आप अपनी फीड को फिर से अपने हिसाब से सेट कर सकते हैं। इससे आप सोशल मीडिया का इस्तेमाल बेहतर तरीके से कर पाएंगे और अपनी पसंद का कंटेंट ही अपनी स्क्रीन पर देख पाएंगे।",
+   "title_en": "How to regain control of your feed if you’re sticking with social media",
+   "summary_en": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again. How to regain control of your feed if you’re sticking with social media Aisha Malik 10:00 AM PST · January 1, 2027 Quitting social media is easier said than done.",
+   "category": "सब",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+   "published": "2027-01-01T18:00:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "08aac68ad429",
    "title": "छुट्टियों के दौरान हैकर्स ने AI का इस्तेमाल कर किए कई साइबर हमले",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1779106980436-27dww.webp",
    "published": "2026-12-30T09:26:17Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "dbdfb69be2d5",
-   "title": "Oracle ने OpenAI के Jalapeño चिप्स के लिए Broadcom से $15.7 बिलियन लोन का इंतजाम किया: रिपोर्ट",
-   "summary_hi": "एक रिपोर्ट के मुताबिक, Oracle ने Broadcom से 15.7 बिलियन डॉलर तक का लोन लेने का इंतजाम किया है. इस पैसे से OpenAI के खास डिजाइन किए गए Jalapeño AI चिप्स खरीदे जाएंगे. इसके बाद Oracle इन चिप्स को ChatGPT बनाने वाली कंपनी OpenAI को लीज पर दे सकता है. इस डील के तहत Oracle चिप्स का मालिक बनेगा और OpenAI को इन्हें किराए पर देगा. 'The Information' की खबर के मुताबिक, कुल खरीदारी लोन से अधिक हो सकती है.",
-   "title_en": "Oracle Lines Up $15.7 Bn Broadcom Loan for OpenAI's Jalapeño Chips: Report",
-   "summary_en": "Oracle has reportedly arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom-designed Jalapeño AI chips, which it could then lease to the ChatGPT maker. Under the arrangement, Oracle could own the chips and lease them to OpenAI. The total value of the purchases could exceed the loan amount, The Information reported, citing people familiar with the deal.",
-   "category": "सेफ्टी",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769140818662-206b667d-3d7d-401f-a4ea-9cafa3e32b21-vfxgd.webp",
-   "published": "2026-12-30T08:05:14Z",
    "likes": 0,
    "hi_src": "gemini"
   }
