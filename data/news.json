@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-01T17:25:21Z",
+ "updated": "2027-01-01T18:17:17Z",
  "sample": false,
  "items": [
+  {
+   "id": "08aac68ad429",
+   "title": "छुट्टियों के दौरान हैकर्स ने AI का इस्तेमाल कर किए कई साइबर हमले",
+   "summary_hi": "हाल ही में छुट्टियों के दौरान कई सरकारी एजेंसियों और बिजनेस पर साइबर हमले हुए हैं। इसकी वजह से फ्रांस में पब्लिक सर्विस बंद करनी पड़ी और अमेरिका के कई राज्यों में इमरजेंसी लगानी पड़ी। माइक्रोसॉफ्ट की रिसर्च के मुताबिक, अब हैकर्स AI का इस्तेमाल करके बहुत सस्ते में और आसानी से हमले कर रहे हैं। हैकर्स ज्यादातर सिस्टम की पुरानी कमियों का फायदा उठाकर ये हमले अंजाम दे रहे हैं, जिससे सुरक्षा को बड़ा खतरा पैदा हो गया है।",
+   "title_en": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "summary_en": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need. The article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png",
+   "published": "2027-01-01T17:12:50Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "953292800cf8",
    "title": "Anthropic ने गलती से शेयर किया यूजर्स का डेटा",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769140818662-206b667d-3d7d-401f-a4ea-9cafa3e32b21-vfxgd.webp",
    "published": "2026-12-30T08:05:14Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "f8fe11c879bd",
-   "title": "Gemini 4 कोड लीक: Alphabet ने इन्वेस्टर्स को दी पहली साइबर चेतावनी",
-   "summary_hi": "गूगल की पेरेंट कंपनी Alphabet ने US SEC के पास एक फॉर्म 8-K फाइल किया है. रिपोर्ट के मुताबिक एक बाहरी अटैकर ने दो पब्लिकली उपलब्ध मॉडल्स, Gemini 4 Hydrogen और Gemini 4 Carbon का कोड कॉपी कर लिया है. Carbon मॉडल्स की चोरी ज्यादा चिंताजनक है, क्योंकि इसे सस्टेन्ड, मल्टी-स्टेप प्रॉब्लम सॉल्विंग के लिए बनाया गया है. इस मॉडल ने रियल-वर्ल्ड सॉफ्टवेयर कमियों को खोजने के लिए SEC-bench Pro पर 88.2% स्कोर किया था.",
-   "title_en": "Google’s Gemini 4 Breach Was Big Enough for Alphabet’s First Investor Cyber Warning",
-   "summary_en": "Alphabet, Google's parent company, has filed a Form 8-K with the US Securities and Exchange Commission (SEC), reporting that an external attacker copied code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. The theft of the Carbon family of models is more concerning as it is built for sustained, multi-step problem solving. It scored 88.2% on SEC-bench Pro to find real-world software vulnerabilities.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243488892-3425e581-828b-4d54-acc2-45f8cd5670b1-begmkg.webp",
-   "published": "2026-12-30T08:02:18Z",
    "likes": 0,
    "hi_src": "gemini"
   }
