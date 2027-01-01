@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:29:56Z",
+ "updated": "2027-01-01T16:28:48Z",
  "sample": false,
  "items": [
   {
@@ -13,6 +13,20 @@
    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
    "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
    "published": "2027-01-01T14:58:32Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "9395be85b53b",
+   "title": "Sabi ने पेश किया नया Nimbus-1 EEG चिप",
+   "summary_hi": "Sabi कंपनी ने Nimbus-1 नाम का एक नया EEG चिप पेश किया है। यह चिप बिना किसी जेल या सिर के संपर्क के बालों के जरिए दिमाग के सिग्नल को सेंस कर सकता है। इसके लिए सिर को शेव करने की भी जरूरत नहीं है। यह चिप ब्रेन-कंप्यूटर इंटरफेस बनाने वाले डेवलपर्स के लिए बहुत काम का है, क्योंकि यह पहनने योग्य डिवाइस बनाने में आने वाली सबसे बड़ी रुकावट को दूर करता है। यह एक कस्टम सेंसर ASIC है।",
+   "title_en": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+   "summary_en": "Sabi has published details of Nimbus-1, a non-contact EEG chip that senses brain signals through hair. It needs no gel, shaving or scalp contact. Its headline spec is 0.5 pF input capacitance , 40x lower than the Texas Instruments ADS1299. For developers of brain-computer interfaces, that targets the biggest obstacle to dense, wearable EEG. TL;DR Size: 1 custom sensor ASIC.",
+   "category": "सब",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+   "image": "https://www.marktechpost.com/wp-content/uploads/2027/01/sabi-nimbus-1-banner-1200x900-1.png",
+   "published": "2027-01-01T13:30:39Z",
    "likes": 0,
    "hi_src": "gemini"
   },
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1782821161300-gmc662.webp",
    "published": "2026-12-30T07:34:05Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a436c26cec93",
-   "title": "भारतीय AI के लिए साल 2026 रहा बेहद खास",
-   "summary_hi": "साल 2026 भारतीय AI के लिए एक बड़ा बदलाव लेकर आया है। इस साल भारत में AI इम्पैक्ट समिट का आयोजन हुआ, जिसमें दुनिया भर के लीडर्स और कई देशों के प्रमुख शामिल हुए। सरकार ने भी AI को बढ़ावा देने के लिए बजट में विदेशी कंपनियों को टैक्स में छूट दी है। साथ ही, सरकार अब अपने खुद के 20 AI मॉडल तैयार कर रही है और नेशनल डेटासेट यानी AIKosh का दायरा भी बढ़ा दिया गया है।",
-   "title_en": "The Architects of Indian AI: 11 Leaders Who Shaped a Landmark 2026",
-   "summary_en": "The year 2026 was transformational and significant for Indian AI across the board. The country hosted the India AI Impact Summit earlier this year, which drew over 250,000 attendees, global AI leaders, and even heads of state. Then there was the policy push. The Union Budget offered foreign AI infrastructure players a tax holiday to set up AI clusters. The central government has entrusted 20 indigenous foundational models for development and expanded the AIKosh national dataset.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798519337025-43fyt.webp",
-   "published": "2026-12-30T07:19:20Z",
    "likes": 0,
    "hi_src": "gemini"
   }
