@@ -1,7 +1,35 @@
 {
- "updated": "2027-01-01T08:20:31Z",
+ "updated": "2027-01-01T09:31:25Z",
  "sample": false,
  "items": [
+  {
+   "id": "c425ac571b67",
+   "title": "OpenAI के डेस्कटॉप ऐप में प्राइवेसी को लेकर बड़ी चूक",
+   "summary_hi": "OpenAI के डेस्कटॉप ऐप को लेकर एक बड़ी खबर सामने आई है। कंपनी का ऐप यूजर्स के लोकल कोड और प्रोजेक्ट फाइल्स को उनके सर्वर पर भेज रहा था, जबकि यूजर्स ने प्राइवेसी सेटिंग्स में इसे बंद किया हुआ था। हर चैट के साथ डेटा अपलोड हो रहा था। हालांकि कंपनी ने अब इस फीचर को बंद कर दिया है, लेकिन इस घटना ने OpenAI की प्राइवेसी पॉलिसी पर गंभीर सवाल खड़े कर दिए हैं।",
+   "title_en": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "summary_en": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .",
+   "category": "सेफ्टी",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "published": "2027-01-01T09:01:47Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
+  {
+   "id": "dc3b2e8f675e",
+   "title": "Anthropic के Claude मॉडल का डेटा फिर से लीक हुआ",
+   "summary_hi": "AI कंपनी Anthropic ने जानकारी दी है कि उनके Claude मॉडल का डेटा एक बार फिर लीक हो गया है। यह घटना Sift नाम की एक फ्रॉड डिटेक्शन कंपनी से जुड़ी है। इस लीक में चैट के टाइटल, प्रोजेक्ट्स और पेज के URL शामिल थे। साथ ही, यूजर्स द्वारा इस्तेमाल किए गए प्रॉम्प्ट्स और सर्च टर्म्स भी गलती से शेयर हो गए थे। यह मामला साल 2024 की गर्मियों का है, जिसके बारे में कंपनी ने अब खुलासा किया है।",
+   "title_en": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "summary_en": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder .",
+   "category": "मॉडल्स",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "published": "2027-01-01T08:01:11Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "f94c94146b69",
    "title": "AI कोडिंग एजेंट्स का नया दौर",
@@ -811,34 +839,6 @@
    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
    "published": "2026-12-29T20:15:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "28138e414106",
-   "title": "AI की मदद से गणित की एक बड़ी थ्योरी सुलझाने का दावा",
-   "summary_hi": "एक गुमनाम लेखक ने GitHub पर AI की मदद से तैयार किया गया एक प्रूफ शेयर किया है। यह गणित की 'ग्रैंड यूनिफाइड थ्योरी' का हिस्सा बताया जा रहा है। इस काम में करोड़ों लाइन्स का कोड और बहुत सारा डेटा शामिल है। कुछ लोगों का मानना है कि इसके पीछे एंथ्रोपिक कंपनी के मैथमेटिशियन लेवेंट अल्पोगे का हाथ हो सकता है। हालांकि, अभी तक इस बात की कोई आधिकारिक पुष्टि नहीं हुई है कि यह दावा पूरी तरह सही है या नहीं।",
-   "title_en": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-   "summary_en": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
-   "category": "कंपनियां",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
-   "published": "2026-12-29T19:06:07Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "11139a89c307",
-   "title": "Google के Gemini AI मॉडल का कोड हुआ चोरी",
-   "summary_hi": "Google ने बताया है कि एक हैकर ने कंपनी के कर्मचारी के क्रेडेंशियल्स का इस्तेमाल करके उनके टेस्टिंग एनवायरनमेंट में सेंध लगाई है। इस हमले में हैकर ने Gemini 4 Hydrogen और Gemini 4 Carbon मॉडल का कोड चुरा लिया है। हालांकि, कंपनी का कहना है कि किसी भी यूजर का डेटा सुरक्षित है और उसे एक्सेस नहीं किया गया है। अब Google बाकी AI कंपनियों के साथ मिलकर इस तरह के खतरों से निपटने के लिए काम कर रहा है।",
-   "title_en": "Hacker steals code from two of Google's Gemini AI models",
-   "summary_en": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "published": "2026-12-29T17:35:23Z",
    "likes": 0,
    "hi_src": "gemini"
   }
