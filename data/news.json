@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-01T04:58:38Z",
+ "updated": "2027-01-01T05:58:19Z",
  "sample": false,
  "items": [
+  {
+   "id": "f94c94146b69",
+   "title": "AI कोडिंग एजेंट्स का नया दौर",
+   "summary_hi": "पिछले दो दशकों में सॉफ्टवेयर ने पारंपरिक काम करने के तरीकों को पूरी तरह बदल दिया है। पहले अमेज़न और उबर जैसी कंपनियों ने बाज़ार में बड़ी क्रांति लाई थी। अब समय बदल गया है और AI का दौर आ गया है। कहा जा रहा है कि अब AI सॉफ्टवेयर इंडस्ट्री को बदल रहा है। पिछले साल एंथ्रोपिक कंपनी के सीईओ डारियो अमोदेई ने AI को लेकर एक बड़ी भविष्यवाणी की थी, जो अब सच होती दिख रही है।",
+   "title_en": "The Coming of Age for AI Coding Agents",
+   "summary_en": "Over the last two decades, structured software has disrupted traditional jobs. Amazon started as a digital bookstore. Uber went after regulated taxis. This prompted Marc Andreessen in 2011 to declare that “software is eating the world.” Now, AI is eating the software. Last March, Anthropic CEO Dario Amodei made a prediction that sounded almost implausible at the time.",
+   "category": "सेफ्टी",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798695880996-a62q.jpg",
+   "published": "2027-01-01T05:30:00Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "a1e8725328a2",
    "title": "AI अब बना रहा है अजीबोगरीब मैथ",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
    "published": "2026-12-29T17:35:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "7bb400675315",
-   "title": "Nvidia का AI स्टार्टअप्स में बड़ा निवेश",
-   "summary_hi": "पिछले कुछ सालों में Nvidia ने अपनी बढ़ती कमाई का इस्तेमाल करके 100 से ज्यादा AI स्टार्टअप्स में निवेश किया है। कंपनी ने AI लैब्स से लेकर रोबोटिक्स तक कई क्षेत्रों में पैसा लगाया है। साल 2023 के बाद से Nvidia ने कई बड़ी कंपनियों पर दांव लगाया है। आज के समय में कोई भी दूसरी कंपनी AI क्रांति का फायदा Nvidia की तरह नहीं उठा पाई है। यह कंपनी अब लगातार नई टेक्नोलॉजी और स्टार्टअप्स को सपोर्ट कर रही है।",
-   "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "summary_en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments. Nvidia’s biggest startup bets since 2023, from AI labs to robots Amanda Silberling Marina Temkin 8:05 AM PST · December 29, 2026 No company has capitalized on the AI revolution more dramatically than Nvidia.",
-   "category": "कंपनियां",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
-   "published": "2026-12-29T16:05:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
