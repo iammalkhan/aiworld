@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-01T21:22:53Z",
+ "updated": "2027-01-01T22:18:01Z",
  "sample": false,
  "items": [
+  {
+   "id": "51d23a277cd2",
+   "title": "Plaud AI का डेटा हुआ लीक",
+   "summary_hi": "अगर आप Plaud AI वॉइस रिकॉर्डर का इस्तेमाल करते हैं, तो यह खबर आपके लिए है। कंपनी ने जानकारी दी है कि उनके सिस्टम में डेटा ब्रीच हुआ है। एक हैकर ने आपकी प्राइवेट रिकॉर्डिंग, ट्रांसक्रिप्शन और AI समरी तक एक्सेस कर ली है। Plaud एक पॉपुलर AI वॉइस रिकॉर्डर और नोटटेकर ब्रांड है। कंपनी के मुताबिक, हैकर ने यूजर्स के निजी डेटा को हासिल कर लिया है, जिससे आपकी प्राइवेसी पर खतरा मंडरा रहा है।",
+   "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "summary_en": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales .",
+   "category": "कंपनियां",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "published": "2027-01-01T21:08:31Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "141e9de57286",
    "title": "सोशल मीडिया फीड पर कंट्रोल कैसे वापस पाएं",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-bestfirm-managers.webp",
    "published": "2026-12-30T09:30:00Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "6ddcdc6fd3b1",
-   "title": "माइक्रोसॉफ्ट के AI चीफ की चेतावनी, जल्द ही AI एजेंट्स चलाएंगे कंपनियां",
-   "summary_hi": "माइक्रोसॉफ्ट के AI सीईओ मुस्तफा सुलेमान का मानना है कि AI बहुत तेजी से आगे बढ़ रहा है और जल्द ही यह इंसानी इंटेलिजेंस को पीछे छोड़ सकता है। उन्होंने 2027 के लिए कई भविष्यवाणियां की हैं। इसमें वाइट-कॉलर नौकरियों के जाने, ह्यूमनॉइड रोबोट्स के आने और साइबर सुरक्षा के खतरों के बारे में बताया गया है। सबसे बड़ी बात यह है कि आने वाले समय में ऑटोनॉमस AI एजेंट्स अकेले ही बड़ी कंपनियों को चलाने में सक्षम हो सकते हैं।",
-   "title_en": "Microsoft AI Chief Predicts Warns Agents Could Soon Alone Run Companies",
-   "summary_en": "Microsoft AI CEO Mustafa Suleyman believes AI is advancing at a pace that could see it surpass human intelligence within the next 12 months. In a recent post on X, Suleyman outlined 15 predictions for AI in 2027, covering white-collar job losses, humanoid robots, cybersecurity threats, and the rise of autonomous AI agents.",
-   "category": "सब",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1779106980436-27dww.webp",
-   "published": "2026-12-30T09:26:17Z",
    "likes": 0,
    "hi_src": "gemini"
   }
