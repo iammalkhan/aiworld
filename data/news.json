@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T08:56:13Z",
+ "updated": "2027-01-02T09:50:07Z",
  "sample": false,
  "items": [
+  {
+   "id": "2ba360254c44",
+   "title": "बेंगलुरु के लोग गड्ढे ठीक करवाना चाहते हैं, अब उनके AI एजेंट्स BBMP को कॉल कर रहे हैं",
+   "summary_hi": "बेंगलुरु में गड्ढे ठीक करवाना या कचरा साफ करवाना सिर्फ शिकायत दर्ज करने से ज्यादा काम हो सकता है. लोगों को सही डिपार्टमेंट खोजना पड़ता है, अधिकारी के कांटेक्ट डिटेल्स ढूंढने पड़ते हैं, बार-बार कॉल करना पड़ता है और जवाब मिलने तक फॉलो-अप करना पड़ता है. अब कुछ लोग यह जिम्मेदारी AI असिस्टेंट्स को दे रहे हैं. लगभग पांच साल से बेंगलुरु में रह रहे व्योम भाटिया ने हाल ही में इस तरीके का एक्सपेरिमेंट किया है.",
+   "title_en": "Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP",
+   "summary_en": "Getting a pothole fixed or a garbage pile cleared in Bengaluru can take more than filing a complaint. Residents often have to identify the right department, find an official's contact details, make repeated calls, and keep following up until someone responds. Now, some are handing that responsibility to AI assistants. Vyom Bhatia, who has lived in Bengaluru for nearly five years, recently experimented with this approach.",
+   "category": "भारत",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798879396740-n3afjd.jpg",
+   "published": "2027-01-02T08:43:47Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "51d23a277cd2",
    "title": "Plaud AI का डेटा हुआ लीक",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png",
    "published": "2026-12-30T09:41:34Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "daeebf3a9982",
-   "title": "जिन डेटा साइंटिस्ट्स को अपने मैनेजर्स पर डाउट था, उन्हें कंपनी में अपने फ्यूचर पर भी शक था.",
-   "summary_hi": "2026 में भारत का डेटा और AI जॉब मार्केट बिजी रहा. बड़ी सर्विसेज फर्म्स ने नए डिप्लॉयमेंट रोल्स बनाए, वहीं स्टार्टअप्स ने सेम लोगों के लिए GCCs से कॉम्पिटिशन किया. AI ने हायरिंग का तरीका बदला, पर डिमांड अनइवन थी. AIM के मुताबिक टेक हायरिंग लौटी, जबकि GCCs पीछे रहे. भारत के IT यूनियन ने AI से जुड़े जॉब कट्स पर नेशनल रूल्स मांगे. ऐसे में एम्प्लॉयर्स का सवाल हायरिंग से ज्यादा ट्रेंड लोगों को रोके रखना था.",
-   "title_en": "Data Scientists Who Doubted Their Managers Doubted Their Future at the Firm Too",
-   "summary_en": "India's data and AI job market was busy in 2026. Big services firms built new deployment roles , startups competed with GCCs for the same people , and AI reshaped hiring itself . Demand was uneven. AIM found that tech hiring returned while GCCs held back , and India's IT union sought national rules on AI-linked job cuts . In that market, the question for employers was less how to hire than how to keep people they had already trained.",
-   "category": "भारत",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/ye26-events/feat-bestfirm-managers.webp",
-   "published": "2026-12-30T09:30:00Z",
    "likes": 0,
    "hi_src": "gemini"
   }
