@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T09:50:07Z",
+ "updated": "2027-01-02T10:46:45Z",
  "sample": false,
  "items": [
+  {
+   "id": "7b0182bc125b",
+   "title": "AI दुनिया पर कब्ज़ा नहीं करेगा: गूगल डीपमाइंड रिसर्चर",
+   "summary_hi": "गूगल डीपमाइंड के रिसर्चर सेबस्टियन क्रियर का कहना है कि हमें AI को एक दुश्मन की तरह नहीं देखना चाहिए। इसे एक ऐसे रिसोर्स की तरह इस्तेमाल करना चाहिए जिसे हम कंट्रोल कर सकें। AI मॉडल के दिमाग को समझने के बजाय, हमें इंजीनियरिंग के पुराने तरीकों का इस्तेमाल करना चाहिए। इसमें काम को बांटना, एक्सेस को लिमिट करना और सिस्टम पर नज़र रखना शामिल है। इस तरह हम AI से जुड़े रिस्क को आसानी से मैनेज कर सकते हैं।",
+   "title_en": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+   "summary_en": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what systems do. The article Why AI isn't out to take over the world, according to a Google Deepmind researcher appeared first on The Decoder .",
+   "category": "रिसर्च",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_as_resource.jpg",
+   "published": "2027-01-02T09:46:41Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "2ba360254c44",
    "title": "बेंगलुरु के लोग गड्ढे ठीक करवाना चाहते हैं, अब उनके AI एजेंट्स BBMP को कॉल कर रहे हैं",
@@ -825,20 +839,6 @@
    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
    "published": "2026-12-30T10:08:23Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "e747567b479a",
-   "title": "Meta AI चीफ के बयान पर सफाई",
-   "summary_hi": "Meta के AI चीफ अलेक्जेंडर वांग ने एक प्राइवेट मीटिंग में कहा था कि AI के सामने इंसान काफी स्टुपिड हैं और भविष्य में AI लोगों की जगह ले लेगा। उन्होंने यह भी कहा कि कुछ बड़ी AI कंपनियां पूरी ग्लोबल इकोनॉमी को कंट्रोल करेंगी। अब वांग ने सफाई दी है कि उनके ये कमेंट्स सिर्फ एक थॉट एक्सपेरिमेंट थे। उन्होंने बताया कि यह बहस जानबूझकर सबसे खराब हालातों यानी वर्स्ट-केस सिनेरियो पर फोकस करने के लिए की गई थी।",
-   "title_en": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-   "summary_en": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios.",
-   "category": "रिसर्च",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png",
-   "published": "2026-12-30T09:41:34Z",
    "likes": 0,
    "hi_src": "gemini"
   }
