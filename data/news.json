@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T13:35:27Z",
+ "updated": "2027-01-02T14:24:22Z",
  "sample": false,
  "items": [
+  {
+   "id": "30bb2668fb4a",
+   "title": "गूगल डीपमाइंड ने AI एजेंट्स की सुरक्षा के लिए नया सिस्टम बनाया है.",
+   "summary_hi": "आजकल डेवलपर्स AI एजेंट्स की हर रिक्वेस्ट को बिना सोचे-समझे अप्रूव कर देते हैं, जो रिस्की हो सकता है। इसे रोकने के लिए गूगल डीपमाइंड ने एक नया सिक्योरिटी ओवरसाइट एजेंट बनाया है। यह सिस्टम फिक्स्ड रूल्स और एक पावरफुल लैंग्वेज मॉडल का इस्तेमाल करके AI के हर एक्शन को चेक करता है। यह नया टूल किसी भी रिस्की एक्शन को लेने से पहले उसे रिव्यू करता है, जिससे कंपनी के डेटा और सिस्टम को सुरक्षित रखा जा सके।",
+   "title_en": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+   "summary_en": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them. The article Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks appeared first on The Decoder .",
+   "category": "सेफ्टी",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/google_deepmind-scaled.png",
+   "published": "2027-01-02T13:14:11Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "9e63bbfa2981",
    "title": "चीन का नया AI कानून ओपन-सोर्स डेवलपर्स को देगा सुरक्षा",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769243180705-4152b25a-d734-4ef1-8173-b8d39855c7a8-uqnpjs.webp",
    "published": "2026-12-30T10:35:19Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "609963d7f267",
-   "title": "हुवावे की कमाई 2026 में रिकॉर्ड स्तर पर पहुंचने की उम्मीद",
-   "summary_hi": "हुवावे टेक्नोलॉजीज को उम्मीद है कि 2026 में उनकी कमाई पहली बार 1 ट्रिलियन युआन के पार पहुंच जाएगी। कंपनी के रोटेटिंग चेयरमैन एरिक जू ने अपने नए साल के संदेश में यह जानकारी दी है। यह आंकड़ा कंपनी की पिछली कमाई के रिकॉर्ड से भी ज्यादा होगा। कंपनी का मानना है कि 2025 के मुकाबले उनकी ग्रोथ में काफी बढ़ोतरी देखने को मिलेगी। हुवावे का यह अनुमान कंपनी के भविष्य के बिजनेस प्लान के लिए काफी अहम माना जा रहा है।",
-   "title_en": "Huawei's 2026 Revenue Set to Hit Record $150 Billion",
-   "summary_en": "Huawei Technologies expects its 2026 revenue to exceed 1 trillion yuan (~$150 billion) for the first time, marking approximately 13.5% growth from 880.9 billion yuan in 2025. Rotating chairman Eric Xu announced the projection in his 2027 New Year message to employees. The figure would also surpass Huawei's previous revenue record of 891.4 billion yuan in 2020.",
-   "category": "मॉडल्स",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
-   "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768999820309-b5ad5f1a-0a0d-42e2-b366-8c6c39cbb1ef-yklps4.webp",
-   "published": "2026-12-30T10:14:05Z",
    "likes": 0,
    "hi_src": "gemini"
   }
