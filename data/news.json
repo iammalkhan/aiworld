@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T11:43:04Z",
+ "updated": "2027-01-02T12:19:29Z",
  "sample": false,
  "items": [
+  {
+   "id": "9e63bbfa2981",
+   "title": "चीन का नया AI कानून ओपन-सोर्स डेवलपर्स को देगा सुरक्षा",
+   "summary_hi": "चीन एक नया AI कानून ला रहा है, जिसका मकसद देश की AI इंडस्ट्री को बढ़ावा देना है। इस कानून के तहत ओपन-सोर्स डेवलपर्स को कुछ कानूनी जिम्मेदारियों से राहत मिलेगी। साथ ही, इमरजेंसी के समय अधिकारियों के पास AI सिस्टम को बंद करने की पावर होगी। हालांकि, इस कानून में अभी भी कॉपीराइट और AI ट्रेनिंग से जुड़े कई जरूरी सवालों के जवाब साफ नहीं हैं। यह कदम चीन की टेक्नोलॉजी पॉलिसी में एक बड़ा बदलाव माना जा रहा है।",
+   "title_en": "China's proposed AI law would protect open-source developers from liability",
+   "summary_en": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered. The article China's proposed AI law would protect open-source developers from liability appeared first on The Decoder .",
+   "category": "सेफ्टी",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_china_wireframe.jpg",
+   "published": "2027-01-02T11:21:22Z",
+   "likes": 0,
+   "hi_src": "gemini"
+  },
   {
    "id": "7b0182bc125b",
    "title": "AI दुनिया पर कब्ज़ा नहीं करेगा: गूगल डीपमाइंड रिसर्चर",
@@ -825,20 +839,6 @@
    "url": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768999820309-b5ad5f1a-0a0d-42e2-b366-8c6c39cbb1ef-yklps4.webp",
    "published": "2026-12-30T10:14:05Z",
-   "likes": 0,
-   "hi_src": "gemini"
-  },
-  {
-   "id": "a72ab4bb1dfd",
-   "title": "गूगल के जेमिनी एआई कोड की चोरी",
-   "summary_hi": "गूगल ने बताया है कि किसी ने कर्मचारी के क्रेडेंशियल्स का गलत इस्तेमाल करके कंपनी के टेस्टिंग एनवायरनमेंट में सेंध लगाई। इस दौरान जेमिनी 4 हाइड्रोजन और जेमिनी 4 कार्बन का कोड चोरी हो गया है। कंपनी का कहना है कि किसी भी यूजर का डेटा चोरी नहीं हुआ है। गूगल ने अब दूसरी एआई कंपनियों से साथ मिलकर काम करने की अपील की है ताकि भविष्य में ऐसे साइबर हमलों से बचा जा सके और सुरक्षा को बेहतर बनाया जा सके।",
-   "title_en": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-   "summary_en": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.",
-   "category": "मॉडल्स",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "published": "2026-12-30T10:08:23Z",
    "likes": 0,
    "hi_src": "gemini"
   }
